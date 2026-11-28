@@ -2769,5 +2769,168 @@
     "igMediaId": "18143433238726637",
     "postedAt": "2026-11-27T18:56:36.974Z",
     "storiesPosted": 5
+  },
+  {
+    "id": "8c5889c5",
+    "topic": "O erro invisível no WhatsApp: mandar textão de tabela de preços em vez de focar na primeira pergunta",
+    "angle": "Aponta como enviar orçamentos longos friamente afasta o paciente que quer apenas tirar uma dúvida rápida, mostrando a abordagem correta.",
+    "pillar": "erros",
+    "niche": "clínicas e consultórios",
+    "format": "carousel",
+    "post": {
+      "label": "ERRO DE ATENDIMENTO",
+      "hook": "Você manda **textão de preço** no WhatsApp e espanta o paciente",
+      "sub": "O erro silencioso no primeiro atendimento que afasta quem quer apenas tirar uma dúvida rápida.",
+      "script": "Você manda **textão de preço** no WhatsApp e espanta o paciente | O erro que afasta quem só quer tirar uma dúvida rápida | Como responder com foco na primeira pergunta | O erro comum x a abordagem que converte em agendamento | Um sistema integrado resolve seu primeiro atendimento em segundos | Responda rápido e garanta seu próximo paciente",
+      "caption": "Quem procura uma clínica ou consultório no WhatsApp geralmente está com pressa, dor ou ansiedade. Se a primeira resposta for um bloco gigante de texto com tabela de preços, exames e procedimentos frios, o paciente simplesmente trava e some.\n\nO erro invisível é tentar explicar tudo de uma vez antes de entender o que a pessoa realmente precisa. Quem pergunta o valor de uma consulta quer saber se cabe no bolso, mas precisa sentir segurança antes de fechar.\n\nA abordagem correta é simples: responda diretamente à pergunta sobre o preço e devolva com uma pergunta acolhedora para entender o caso ou a urgência. Só depois apresente as opções.\n\nOrganizar esse fluxo no atendimento evita que a sua recepção perca tempo digitando textões repetitivos e impede que o paciente busque a concorrente que respondeu mais rápido.",
+      "hashtags": [
+        "gestaodeclinicas",
+        "atendimentonowhatsapp",
+        "clinicasmedicas",
+        "consultorioodontologico",
+        "atendimentoclinica"
+      ],
+      "cta": "Chame no WhatsApp para estruturar seu atendimento",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "PRIMEIRO CONTATO",
+          "title": "O paciente quer **conversar**, não ler um manual de preços",
+          "body": "Enviar blocos gigantes de texto logo no início assusta quem busca uma resposta rápida e humana."
+        },
+        {
+          "kind": "versus",
+          "title": "A abordagem no chat",
+          "bad": {
+            "label": "RUIM",
+            "text": "Mandar tabela completa com 20 linhas de valores e regras."
+          },
+          "good": {
+            "label": "BOM",
+            "text": "Responder o valor direto e perguntar qual é a principal queixa."
+          },
+          "tip": {
+            "label": "REGRA DE OURO",
+            "text": "Diálogo gera conexão, tabela fria gera silêncio e abandono."
+          },
+          "why": "Porque o paciente decide pelo acolhimento antes de decidir pelo preço."
+        },
+        {
+          "kind": "numbered",
+          "n": 1,
+          "title": "Como ajustar a resposta",
+          "body": "Crie modelos curtos de mensagem para a sua recepção usar no dia a dia.",
+          "card": {
+            "label": "FOCO",
+            "text": "Primeiro resolva a dúvida, depois ofereça o agendamento."
+          }
+        }
+      ],
+      "bridge": {
+        "title": "Automatize seu atendimento no WhatsApp",
+        "text": "Um sistema sob medida centraliza as conversas da clínica, agiliza respostas e impede que sua recepção perca pacientes no chat."
+      }
+    },
+    "media": [
+      "out/8c5889c5/slide-01.jpg",
+      "out/8c5889c5/slide-02.jpg",
+      "out/8c5889c5/slide-03.jpg",
+      "out/8c5889c5/slide-04.jpg",
+      "out/8c5889c5/slide-05.jpg",
+      "out/8c5889c5/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-11-28T17:29:25.452Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 5 minutos para conferir se o seu site passa confiança imediata para um novo cliente",
+        "pillar": "checklist",
+        "niche": "clínicas e consultórios",
+        "angle": "Lista rápida de autoavaliação focada nos elementos visuais e de contato que o paciente procura logo nos primeiros segundos de acesso.",
+        "score": 9.7
+      },
+      {
+        "topic": "O que a OAB permite e proíbe na hora de usar vídeos curtos para explicar direitos nas redes",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Orientações claras e descomplicadas sobre limites éticos de publicidade jurídica em plataformas digitais para evitar penalidades.",
+        "score": 9.6
+      },
+      {
+        "topic": "Pare de focar em curtidas: por que engajamento alto não paga boleto no final do mês",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Posição forte e contrária ao senso comum de agências de redes sociais, defendendo o foco total em conversão e captação direta de leads.",
+        "score": 9.5
+      },
+      {
+        "topic": "Como testar a velocidade do seu site pelo celular em 1 minuto de graça",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Passo a passo prático para o dono usar uma ferramenta gratuita e descobrir se a lentidão da página está espantando os clientes antes de carregar.",
+        "score": 9.4
+      },
+      {
+        "topic": "Imagine este cenário: um cliente decide investir em energia solar no domingo à noite, pesquisa no celular e não acha sua empresa",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cenário hipotético para fazer o gestor refletir sobre quanto faturamento ele perde por não estar posicionado 24 horas onde o comprador procura.",
+        "score": 9.4
+      },
+      {
+        "topic": "Buscas no ChatGPT batendo recordes: o que muda para o seu negócio e o que configurar hoje",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz o crescimento das consultas em inteligência artificial para uma ação prática que o dono precisa ter em sua página institucional.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mito ou verdade: 'Postar todo dia no Instagram substitui ter um perfil otimizado no Google Meu Negócio'?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Derruba a crença de que redes sociais bastam, explicando que quem busca estética com pressa vai direto ao mapa do Google.",
+        "score": 9.2
+      },
+      {
+        "topic": "Link na bio do Instagram ou Landing Page própria: qual escolher para fechar mais contratos?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara as duas opções e mostra em qual cenário exato o link direto para o site converte muito mais que uma árvore de links genérica.",
+        "score": 9.1
+      },
+      {
+        "topic": "Como as IAs leem a sua página para decidir se recomendam sua empresa na resposta ao usuário",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Explica em linguagem simples os critérios que os robôs de busca usam para extrair dados técnicos do seu site e indicar seu negócio solar.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-8c5889c5",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/8c5889c5/story-01.jpg",
+        "out/8c5889c5/story-02.jpg",
+        "out/8c5889c5/story-03.jpg",
+        "out/8c5889c5/story-04.jpg",
+        "out/8c5889c5/story-05.jpg"
+      ]
+    },
+    "messageId": 230
   }
 ]
