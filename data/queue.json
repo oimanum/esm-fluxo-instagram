@@ -2839,7 +2839,7 @@
       "out/8c5889c5/slide-05.jpg",
       "out/8c5889c5/slide-06.jpg"
     ],
-    "status": "publishing",
+    "status": "posted",
     "createdAt": "2026-11-28T17:29:25.452Z",
     "alternatives": [
       {
@@ -2931,6 +2931,8 @@
         "out/8c5889c5/story-05.jpg"
       ]
     },
-    "messageId": 230
+    "messageId": 230,
+    "igMediaId": "18056705015598158",
+    "postedAt": "2026-11-28T18:20:40.790Z"
   }
 ]
