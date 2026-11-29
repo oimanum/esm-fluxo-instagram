@@ -2935,5 +2935,137 @@
     "igMediaId": "18056705015598158",
     "postedAt": "2026-11-28T18:20:40.790Z",
     "storiesPosted": 5
+  },
+  {
+    "id": "5635f082",
+    "topic": "Como o ChatGPT e ferramentas de IA decidem qual empresa recomendar quando alguém pede indicação de serviço",
+    "angle": "Explica em linguagem simples que a IA varre a web atrás de artigos técnicos, menções em sites e dados públicos para formar recomendações, ignorando o Instagram.",
+    "pillar": "bastidor",
+    "niche": "advocacia",
+    "format": "carousel",
+    "post": {
+      "label": "COMO FUNCIONA A IA",
+      "hook": "Quando pedem indicação de advogado na IA, **seu escritório nunca aparece**",
+      "sub": "Entenda o que o ChatGPT lê na web para indicar um profissional.",
+      "script": "Quando pedem indicação de advogado na IA, seu escritório nunca aparece | O ChatGPT não abre o feed do Instagram para recomendar um advogado | O que a IA analisa na web | Seu escritório fora das recomendações da IA? | Clique no link da bio para posicionar seu escritório",
+      "caption": "Se um potencial cliente abrir o ChatGPT hoje e perguntar \"qual o melhor escritório de advocacia para causas trabalhistas na minha cidade?\", o nome do seu escritório vai aparecer?\n\nA maioria dos advogados acredita que publicar posts no Instagram é suficiente para construir presença digital. Mas as ferramentas de inteligência artificial funcionam de um jeito diferente.\n\nQuando alguém pede uma indicação de serviço, a IA não analisa curtidas nem rola o feed das redes sociais. Ela faz um varredura na web em busca de informações estruturadas: artigos técnicos publicados, menções em portais, dados cadastrais públicos e, principalmente, o conteúdo do seu próprio site.\n\nSe o seu escritório não tem uma página na web com artigos explicando suas áreas de atuação, respostas para dúvidas frequentes do seu cliente e informações claras sobre sua prática jurídica, a IA simplesmente ignora a sua existência.\n\nPara ser recomendado pelas novas tecnologias, seu escritório precisa de presença oficial onde a web consegue ler e indexar.\n\nUm site feito sob medida pela ESM Web organiza suas áreas de atuação, publica seus artigos jurídicos e estrutura seus dados no Google para seu escritório ser encontrado por potenciais clientes.\n\nClique no link da bio e fale conosco no WhatsApp.",
+      "hashtags": [
+        "#advocacia",
+        "#direito",
+        "#escritoriodeadvocacia",
+        "#marketingjuridico",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio para **posicionar seu escritório**",
+      "bridge": {
+        "title": "Seu escritório fora das recomendações da IA?",
+        "text": "Um site sob medida pela ESM Web estrutura suas áreas de atuação e artigos na web para atrair clientes qualificados."
+      }
+    },
+    "media": [
+      "out/5635f082/slide-01.jpg",
+      "out/5635f082/slide-02.jpg",
+      "out/5635f082/slide-03.jpg",
+      "out/5635f082/slide-04.jpg",
+      "out/5635f082/slide-05.jpg",
+      "out/5635f082/slide-06.jpg",
+      "out/5635f082/slide-07.jpg",
+      "out/5635f082/slide-08.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-11-29T17:44:08.356Z",
+    "alternatives": [
+      {
+        "topic": "O que pode e o que não pode postar no Instagram do seu consultório segundo os conselhos de classe",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Orientação clara sobre limites éticos de exposição de resultados, termos proibidos em legendas e como divulgar serviços sem infringir normas profissionais.",
+        "score": 9.5
+      },
+      {
+        "topic": "Mito ou Verdade: Ter muitos seguidores no Instagram garante que sua clínica ou escritório apareça nas buscas locais",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a crença de que algoritmo de rede social substitui indexação de buscas, explicando como o Google prioriza proximidade e dados estruturados.",
+        "score": 9.4
+      },
+      {
+        "topic": "Checklist de 5 minutos: sua página de contato afasta ou converte quem pesquisa pelo celular?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista curta de verificação para o dono testar velocidade de carregamento, clareza do botão de WhatsApp e legibilidade do texto no mobile.",
+        "score": 9.4
+      },
+      {
+        "topic": "Link na bio do Instagram ou Landing Page própria: qual escolher para gerar leads qualificados?",
+        "pillar": "comparacao",
+        "niche": "estética",
+        "angle": "Compara as limitações de ferramentas genéricas de link na bio com a conversão direta de uma página focada em agendamento.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como configurar o horário de funcionamento e feriados no Google Meu Negócio para evitar clientes na porta fechada",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Passo a passo rápido para atualizar feriados e horários especiais no painel do Google, evitando avaliações negativas de clientes frustrados.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de tentar viralizar no Reels se o seu cliente quer apenas um profissional confiável",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende que volume de visualizações não traz orçamento qualificado para empresas de instalação solar, valorizando autoridade técnica em vez de entretenimento.",
+        "score": 9.2
+      },
+      {
+        "topic": "Buscas no ChatGPT já chegam a 20% do Google: o que muda na vitrine digital do seu negócio",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Trraduz a nova realidade das buscas conversacionais em uma ação prática para garantir que sua empresa seja citada nas respostas de inteligência artificial.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que um cliente entra no seu site pelo celular, quer tirar uma dúvida rápida às 22h e não acha o botão de WhatsApp",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Cenário hipotético que ilustra o atrito invisível na jornada de compra noturna e como a ausência de facilidade de contato drena orçamentos.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro de colocar preço fixo na primeira resposta do WhatsApp em serviços complexos",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Mostra como responder o valor de procedimentos antes de entender a necessidade do cliente faz ele desistir, ensinando a técnica de ancoragem de valor no chat.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-5635f082",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "slide-07.jpg",
+        "slide-08.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/5635f082/story-01.jpg",
+        "out/5635f082/story-02.jpg",
+        "out/5635f082/story-03.jpg",
+        "out/5635f082/story-04.jpg",
+        "out/5635f082/story-05.jpg"
+      ]
+    },
+    "messageId": 246
   }
 ]
