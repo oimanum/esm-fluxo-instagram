@@ -3067,5 +3067,119 @@
       ]
     },
     "messageId": 246
+  },
+  {
+    "id": "19bbb03f",
+    "topic": "Antes e Depois na Estética: o que a Vigilância e os Conselhos realmente proíbem na sua divulgação",
+    "angle": "Explica as exigências legais sobre fotos de resultados (termos de consentimento, proibição de promessa de resultado garantido e edição), evitando denúncias de concorrentes e multas.",
+    "pillar": "regras",
+    "niche": "estética",
+    "format": "post",
+    "post": {
+      "label": "ALERTAS DA ESTÉTICA",
+      "hook": "O erro no antes e depois que **gera denúncia contra sua clínica**",
+      "script": "Mostre seus procedimentos com segurança em um site próprio e receba agendamentos diretos no WhatsApp sem depender só de posts expostos.",
+      "caption": "Postar fotos de antes e depois é uma das formas mais rápidas de atrair novos pacientes para sua clínica de estética. No entanto, quando a postagem desrespeita as normas, vira prato cheio para denúncias de concorrentes e notificações de fiscalização.\n\nPara divulgar seus resultados sem colocar seu negócio em risco, observe estes cuidados essenciais:\n\n1. Termo de consentimento assinado: Nunca publique a foto de um paciente sem um documento formal assinado por ele, autorizando explicitamente o uso da imagem para fins de divulgação.\n\n2. Sem filtros ou edições: Alterar a iluminação, suprimir marcas da pele com edições digitais ou usar filtros para realçar a transformação pode ser enquadrado como publicidade enganosa.\n\n3. Sem promessa de efeito igual: O resultado de um procedimento varia para cada pessoa. Deixe explícito que a imagem serve apenas como ilustração daquele caso específico, respeitando a individualidade biológica.\n\nSempre confirme as regras vigentes da sua região diretamente com o conselho da sua categoria antes de publicar.\n\nPara não depender apenas do feed e expor sua marca a riscos desnecessários, você pode ter um site sob medida com agendamento online e canal direto no WhatsApp. Assim, você apresenta seus serviços com total profissionalismo e recebe contatos de pacientes qualificados todos os dias.\n\nToque no link da bio e fale com a ESM Web no WhatsApp.",
+      "hashtags": [
+        "#EsteticaAvancada",
+        "#ClinicaDeEstetica",
+        "#BiomedicinaEstetica",
+        "#HarmonizacaoFacial",
+        "#GestaoDeClinicas",
+        "#ESMWeb"
+      ],
+      "cta": "Fale com a ESM Web no **WhatsApp pelo link da bio**"
+    },
+    "media": [
+      "out/19bbb03f/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-11-30T22:25:41.636Z",
+    "alternatives": [
+      {
+        "topic": "Como o Google decide quem aparece nos 3 primeiros lugares do mapa quando alguém pesquisa pelo seu serviço",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica de forma simples os critérios do algoritmo local (proximidade, coerência de dados NAP - Nome, Endereço e Telefone - e volume de avaliações recentes) e como otimizar cada um.",
+        "score": 9.5
+      },
+      {
+        "topic": "Como saber em 10 segundos se o seu site está lento no celular do cliente (sem entender nada de programação)",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Passo a passo prático usando o Google PageSpeed Insights diretamente no celular, ensinando qual nota observar e o que cobrar do desenvolvedor para evitar a perda de contatos.",
+        "score": 9.4
+      },
+      {
+        "topic": "Mito ou Verdade: Pagar anúncios no Google traz clientes ruins que só querem saber o preço do procedimento?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba o mito da 'baixa qualidade dos contatos do Google', demonstrando que a falta de filtros e informações claras de posicionamento na página de destino é a causa real desse problema.",
+        "score": 9.4
+      },
+      {
+        "topic": "Botão de WhatsApp direto na bio vs. Página de agendamento: qual usar em cada momento da clínica?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara cenários em que o link direto do WhatsApp atende urgências e quando a página de agendamento é necessária para pré-qualificar convênios e apresentar o valor das consultas particulares.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de colocar 'Advocacia Especializada' na bio do Instagram e no topo do seu site",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que termos genéricos são ignorados pelo cliente leigo e ensina a reescrever a proposta de valor focando no problema concreto e no público atendido.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro no formulário de solicitação de orçamento de energia solar que faz o cliente desistir na metade",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Identifica o excesso de dados exigidos no primeiro contato (como número da conta ou documentos) e ensina a reestruturar o formulário para focar em uma estimativa simples de economia.",
+        "score": 9.2
+      },
+      {
+        "topic": "Imagine que um cliente pediu orçamento de energia solar para 3 empresas na mesma hora. Qual delas fecha o contrato?",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Constrói uma situação hipotética do processo de decisão do comprador e demonstra como a clareza no envio das informações faz a empresa ser escolhida antes das concorrentes.",
+        "score": 9.2
+      },
+      {
+        "topic": "Checklist de 5 minutos: o perfil da sua clínica de estética passa a confiança necessária para tratamentos de alto valor?",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Uma autoavaliação prática com 5 itens visuais e operacionais que o proprietário checa no próprio perfil para garantir que a estrutura passa credibilidade antes de investir em anúncios.",
+        "score": 9.1
+      },
+      {
+        "topic": "CNJ padronizou o peticionamento previdenciário: o que isso muda na captação de clientes do seu escritório",
+        "pillar": "noticia",
+        "niche": "advocacia",
+        "angle": "Traduz a atualização do CNJ mostrando que o aumento na velocidade do trâmite exige uma triagem de entrada e atendimento inicial ultra ágeis para aproveitar a alta demanda de buscas.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-19bbb03f",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/19bbb03f/story-01.jpg",
+        "out/19bbb03f/story-02.jpg",
+        "out/19bbb03f/story-03.jpg",
+        "out/19bbb03f/story-04.jpg",
+        "out/19bbb03f/story-05.jpg"
+      ]
+    },
+    "messageId": 255
   }
 ]
