@@ -3181,5 +3181,118 @@
       ]
     },
     "messageId": 255
+  },
+  {
+    "id": "b1604491",
+    "topic": "Pare de colocar formulários de 8 campos no seu site se você atende o cliente pelo WhatsApp",
+    "angle": "Defende que exigir cadastros longos em sites de serviços locais gera atrito desnecessário e reduz conversões, apresentando a alternativa ideal de qualificar o contato em apenas duas perguntas rápidas antes do chat.",
+    "pillar": "opiniao",
+    "niche": "negócio local em geral",
+    "format": "post",
+    "post": {
+      "label": "ERRO COMUM",
+      "hook": "Pare de exigir **formulários longos** no seu site antes do WhatsApp",
+      "script": "Um site sob medida direciona seu cliente direto ao WhatsApp coletando apenas duas informações essenciais para o seu atendimento.",
+      "caption": "Ninguém entra no site do seu negócio local pelo celular querendo preencher um cadastro demorado. Quando você exige nome, e-mail, CPF e endereço só para liberar um contato, o cliente fecha a aba e chama o concorrente.\n\nE o tempo do cliente conta: um estudo do Google revela que 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar. Exigir digitação excessiva gera o mesmo efeito de abandono.\n\nSe a conversa final acontece no WhatsApp, a página do seu site precisa facilitar o caminho, não criar barreiras.\n\nComo resolver esse problema hoje:\nSubstitua cadastros gigantes por um botão com apenas duas perguntas rápidas antes de abrir o aplicativo:\n1. Nome do cliente\n2. Serviço ou procedimento desejado\n\nCom isso, a pessoa chega no seu chat já qualificada e pronta para agendar, sem perder tempo preenchendo campos desnecessários.\n\nSe você percebe que recebe poucas mensagens de quem acessa sua página, falta um processo fluido de contato. A ESM Web cria sites sob medida com WhatsApp integrado para garantir que o visitante chegue até a sua recepção sem travamentos.\n\nClique no link da bio e fale no WhatsApp",
+      "hashtags": [
+        "#negociolocal",
+        "#atendimentoaocliente",
+        "#whatsappparaempresas",
+        "#esmweb",
+        "#gestaodenegocios"
+      ],
+      "cta": "Clique no link da bio e **fale no WhatsApp**"
+    },
+    "media": [
+      "out/b1604491/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-01T02:04:02.671Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 2 minutos no WhatsApp da clínica: 5 itens que decidem se o paciente marca ou fecha a conversa",
+        "pillar": "checklist",
+        "niche": "clínicas e consultórios",
+        "angle": "Autoavaliação rápida para o gestor conferir foto de perfil, catálogo de procedimentos, mensagem de ausência, respostas rápidas ativadas e endereço visível, eliminando gargalos imediatos do atendimento.",
+        "score": 9.4
+      },
+      {
+        "topic": "Passo a passo para ativar o botão de 'Agendar Consulta' direto na ficha do Google sem pagar nada",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Tutorial prático para médicos e dentistas configurarem o link correto de agendamento no perfil do Google Meu Negócio, evitando que o paciente se perca na recepção e encurtando o caminho até a consulta.",
+        "score": 9.3
+      },
+      {
+        "topic": "Derrubada de imposto sobre energia solar excedente: o que muda na sua proposta comercial hoje?",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Explica como as decisões judiciais recentes sobre a não incidência de ICMS na energia excedente impactam o cálculo do ROI nas propostas e ensina a atualizar a simulação de payback para fechar projetos mais rápido.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como o Google decide qual escritório mostrar na primeira posição quando alguém pesquisa 'advogado perto de mim'",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Desmistifica os 3 fatores reais que o algoritmo local considera (proximidade, adequação das categorias e frequência de avaliações ativas), explicando por que bancas tradicionais perdem espaço para perfis bem otimizados.",
+        "score": 9.2
+      },
+      {
+        "topic": "O Termo de Consentimento em papel ainda te protege se uma paciente processar a clínica de estética?",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Esclarece as exigências sanitárias e jurídicas sobre o TCLE no setor estético, mostrando por que fichas físicas rasuradas perdem validade e como estruturar a coleta e o arquivamento digital para blindar o negócio.",
+        "score": 9.1
+      },
+      {
+        "topic": "'Clínica de estética só vende se postar dancinhas e rotina pessoal todo dia': mito ou verdade?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Desmonta a crença de que a profissional precisa produzir entretenimento constante para agendar procedimentos, demonstrando como autoridade técnica, fotos de estrutura e clareza de tratamentos atraem pacientes de alto valor.",
+        "score": 9.1
+      },
+      {
+        "topic": "Enviar o link de assinatura digital da procuração sem explicar no WhatsApp faz o cliente desistir no meio",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Mostra por que clientes jurídicos travam ou desconfiam ao receber links de assinatura eletrônica sem contexto de segurança e ensina um script simples de 3 frases para a recepção usar antes de mandar o documento.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine que seu cliente pediu cotação de energia solar com você e mais 2 integradores no mesmo dia",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cenário hipotético que simula a jornada de comparação do comprador e mostra por que a empresa que envia um explicativo visual e direto fecha a venda antes da concorrente que manda apenas um PDF técnico pesado.",
+        "score": 9
+      },
+      {
+        "topic": "Link na bio estilo 'árvore de links' ou redirecionamento direto: qual converte mais mensagens no WhatsApp?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara o uso de menus com múltiplos botões contra o direcionamento focado. Ensina em quais momentos dar várias opções distrai o comprador e quando simplificar para uma ação direta aumenta o volume de contatos.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-b1604491",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/b1604491/story-01.jpg",
+        "out/b1604491/story-02.jpg",
+        "out/b1604491/story-03.jpg",
+        "out/b1604491/story-04.jpg",
+        "out/b1604491/story-05.jpg"
+      ]
+    },
+    "messageId": 263
   }
 ]
