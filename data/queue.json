@@ -3294,5 +3294,119 @@
       ]
     },
     "messageId": 263
+  },
+  {
+    "id": "0eb90996",
+    "topic": "Uso de injetáveis na estética: o que a Vigilância Sanitária exige que esteja visível no seu espaço e na divulgação",
+    "angle": "Guia prático de conformidade sanitária que detalha as exigências sobre exibição de lote, validade e credenciamento responsável para evitar autuações e denúncias.",
+    "pillar": "regras",
+    "niche": "estética",
+    "format": "post",
+    "post": {
+      "label": "EXIGÊNCIA DA VISA",
+      "hook": "O erro com injetáveis que pode **fechar sua clínica**",
+      "script": "Um site profissional exibe suas credenciais com segurança e direciona pacientes confiantes direto para o agendamento no seu WhatsApp.",
+      "caption": "Uma fiscalização da Vigilância Sanitária na sua clínica de estética não avisa quando vai chegar. E o uso de injetáveis é um dos pontos mais cobrados.\n\nA regra de ouro é a transparência: o paciente e o fiscal precisam saber exatamente o que está sendo aplicado e quem é o responsável técnico.\n\nPara manter seu espaço protegido e passar credibilidade, siga estes cuidados práticos:\n\n- No consultório: mantenha as caixas e frascos de toxina botulínica e preenchedores com lote e validade bem visíveis. O certificado de credenciamento do responsável técnico deve ficar exposto na recepção ou sala de atendimento.\n\n- Na divulgação: ao gravar vídeos preparando seringas ou mostrando produtos, jamais cubra a etiqueta do lote ou a validade. Nunca faça procedimentos sem informar seu registro profissional na legenda ou na bio.\n\n- Na conversa com o cliente: explique a procedência do produto antes da aplicação. Isso elimina dúvidas e previne denúncias motivadas por falta de informação.\n\nLembre-se de sempre confirmar as normas atualizadas diretamente com a Vigilância Sanitária do seu município e com o seu conselho profissional.\n\nDepois de organizar a casa, o próximo passo é mostrar essa autoridade na internet. Uma clínica sem um site próprio passa insegurança e perde agendamentos para concorrentes. Um site sob medida feito pela ESM Web reúne suas credenciais, tira as dúvidas do paciente e coloca um botão direto para agendar no seu WhatsApp.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#clinica de estetica",
+        "#biomedicinaestetica",
+        "#harmonizacaofacial",
+        "#vigilanciasanitaria",
+        "#gestaodeclinicas"
+      ],
+      "cta": "Toque no link da bio para estruturar a presença digital da sua clínica"
+    },
+    "media": [
+      "out/0eb90996/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-02T07:00:32.811Z",
+    "alternatives": [
+      {
+        "topic": "Como o Google decide quem aparece nos 3 primeiros lugares do mapa quando o cliente pesquisa 'perto de mim'",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explicitação simplificada dos 3 pilares do algoritmo local (proximidade, relevância e proeminência) e como cada um deles impacta o agendamento de consultas.",
+        "score": 9.5
+      },
+      {
+        "topic": "46% dos clientes consultam IA antes de falar com advogado: como conduzir a primeira consulta nesse novo cenário",
+        "pillar": "noticia",
+        "niche": "advocacia",
+        "angle": "Com base nas recentes pesquisas de comportamento do consumidor jurídico, ensina o advogado a estruturar a conversa quando o cliente traz uma tese gerada por IA sem entrar em confronto.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de vender 'pacotes de sessões' avulsas na estética e passe a posicionar planos de tratamento",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende por que a venda por pacotes avulsos commoditiza a clínica e gera guerra de preços, mostrando a lógica de apresentar protocolos completos focados em transformação contínua.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como testar a velocidade do seu site no celular pelo PageSpeed e o que fazer se der sinal vermelho",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Um passo a passo simples rodando a ferramenta oficial e gratuita do Google no celular para identificar se imagens pesadas ou scripts estão travando a visualização antes de culpar a hospedagem.",
+        "score": 9.2
+      },
+      {
+        "topic": "Checklist de 5 itens para adequar a troca de documentos no WhatsApp do escritório à LGPD",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista rápida de autoavaliação para conferir se a recepção do escritório segue as regras de proteção de dados ao receber identidades e comprovantes por mensagem.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro de mandar proposta de energia solar em PDF de 15 páginas sem um resumo de decisão rápida",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Mostra como propostas técnicas extensas em PDF travam a tomada de decisão do cliente comercial e qual a estrutura visual de 3 blocos (payback, garantia e economia mensal) que acelera o aceite.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que um cliente comercial pediu 3 orçamentos de energia solar no mesmo dia e você foi o segundo a responder",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Descreve a jornada mental do comprador corporativo ao comparar a agilidade, a clareza da proposta e a prova social recebidas nos primeiros 15 minutos do contato.",
+        "score": 9.1
+      },
+      {
+        "topic": "Botão direto para o WhatsApp ou Agendamento Online Automático: qual funciona melhor para o seu negócio?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara o perfil de decisão do cliente e o tamanho da equipe de recepção para definir quando a conversa humana retém mais do que o autoatendimento e vice-versa.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou Verdade: 'Ter milhares de seguidores no Instagram faz o nome do médico aparecer primeiro no Google'",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Desmistifica a separação entre engajamento de redes sociais e autoridade nos buscadores, explicando o que realmente influencia o ranqueamento do nome do profissional.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-0eb90996",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/0eb90996/story-01.jpg",
+        "out/0eb90996/story-02.jpg",
+        "out/0eb90996/story-03.jpg",
+        "out/0eb90996/story-04.jpg",
+        "out/0eb90996/story-05.jpg"
+      ]
+    },
+    "messageId": 271
   }
 ]
