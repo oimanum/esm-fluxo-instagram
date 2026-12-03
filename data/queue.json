@@ -3408,5 +3408,142 @@
       ]
     },
     "messageId": 271
+  },
+  {
+    "id": "35322e3e",
+    "topic": "Imagine que um cliente corporativo recebeu sua indicação, mas antes de fechar resolveu pesquisar seu nome no Google",
+    "angle": "Ilustra o caminho invisível que a indicação faz na internet antes de assinar contrato e como a falta de uma presença digital sólida faz um cliente de alto ticket desistir em silêncio.",
+    "pillar": "cenario",
+    "niche": "advocacia",
+    "format": "reel",
+    "post": {
+      "label": "CONTRATOS CORPORATIVOS",
+      "hook": "Imagine: **um cliente corporativo** pesquisa seu escritório no Google antes de assinar.",
+      "script": "Se ele encontra um site lento ou desatualizado, ele desiste em silêncio. Grandes empresas fazem checagem digital rápida antes de fechar honorários. O estudo do Google mostra que 53% das visitas no celular são abandonadas após 3 segundos. A ESM Web cria sites jurídicos rápidos para seu escritório fechar mais contratos.",
+      "caption": "A indicação abre a porta, mas a presença digital é quem confirma a autoridade do seu escritório.\n\nQuando um diretor corporativo recebe a recomendação da sua advocacia, a primeira reação é buscar o seu nome no Google. Ele quer validar sua estrutura, suas áreas de atuação e o nível de profissionalismo antes de assinar o contrato de honorários.\n\nSe a página demora a carregar ou não transmite clareza, a contratação é interrompida em silêncio.\n\nUm estudo do Google revela que 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar. No mercado corporativo, essa lentidão custa clientes de alto ticket.\n\nPara garantir que nenhuma indicação seja perdida:\n1. Tenha um site com carregamento imediato no celular.\n2. Deixe claro os segmentos jurídicos que seu escritório atende.\n3. Facilite o contato direto com a equipe via WhatsApp.\n\nNa ESM Web, desenvolvemos sites jurídicos sob medida, focados em velocidade e conversão, para que cada indicação se transforme em contrato assinado.\n\nToque no link da bio e fale com a gente pelo WhatsApp.",
+      "hashtags": [
+        "#advocacia",
+        "#direito",
+        "#escritoriodeadvocacia",
+        "#gestaojuridica",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio e **fale com a gente**",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "Será que o escritório é seguro?",
+          "who": "Cliente"
+        },
+        {
+          "type": "funnel",
+          "steps": [
+            "Indicação",
+            "Busca Google",
+            "Contrato"
+          ]
+        },
+        {
+          "type": "stat",
+          "value": "53%",
+          "label": "Desistem em 3 segundos"
+        },
+        {
+          "type": "site",
+          "niche": 1
+        }
+      ]
+    },
+    "media": [
+      "out/35322e3e/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-03T11:24:38.037Z",
+    "alternatives": [
+      {
+        "topic": "Prometer 'resultado definitivo' ou 'garantido' na estética: o que as normas sanitárias e o CDC proíbem",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Orientação clara sobre o uso de termos de garantia em procedimentos estéticos e como ajustar a comunicação no site e redes para evitar penalidades e processos.",
+        "score": 9.6
+      },
+      {
+        "topic": "Como testar em 2 minutos se o site da sua clínica trava no celular do seu paciente (sem entender de programação)",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Passo a passo prático para usar o Google PageSpeed Insights, identificar se a velocidade do site está espantando pacientes e saber o que pedir para corrigir.",
+        "score": 9.5
+      },
+      {
+        "topic": "Trend de humor no TikTok para advogados: até onde a OAB permite sem você correr risco de sanção?",
+        "pillar": "noticia",
+        "niche": "advocacia",
+        "angle": "Explica a posição dos conselhos sobre posts cômicos e memes na advocacia e ensina como produzir conteúdo leve mantendo a sobriedade exigida pelo Código de Ética.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro do 'Linktree' com várias opções na bio que faz a clínica de estética perder o cliente indeciso",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Explica por que dar opções demais na bio paralisa o paciente no momento da decisão e como estruturar um caminho direto para o procedimento principal.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de mandar o cliente 'chamar no Direct' para saber informações básicas do seu serviço",
+        "pillar": "opiniao",
+        "niche": "negócio local em geral",
+        "angle": "Defende por que esconder informações essenciais gera atrito desnecessário na jornada do consumidor e ensina como filtrar clientes qualificados antes do atendimento.",
+        "score": 9.3
+      },
+      {
+        "topic": "Página de serviço único vs. Site institucional completo: qual converterá mais nos seus anúncios?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara a taxa de conversão ao mandar tráfego pago para uma landing page focada em uma única área jurídica versus a página principal do site institucional.",
+        "score": 9.2
+      },
+      {
+        "topic": "O que acontece nos bastidores quando um cliente empresarial pesquisa por energia solar para evitar prejuízo com apagão",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Revela a jornada de busca do cliente corporativo de energia solar (B2B), desde o termo pesquisado até o critério de decisão técnico que faz ele escolher uma integradora em vez de outra.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou Verdade: colocar várias palavras-chave no nome do perfil da clínica no Google faz você subir de posição sem riscos?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a crença de que colocar termos de busca no nome da empresa no Google é seguro, alertando para o risco real de suspensão da ficha e mostrando a otimização correta.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist da proposta online de energia solar: 5 itens que precisam estar na sua página para o cliente fechar",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Lista rápida de autoavaliação para integradores conferirem se sua apresentação online transmite garantias, payback claro e provas sociais antes de pedir a conta de luz.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-35322e3e",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/35322e3e/story-01.jpg",
+        "out/35322e3e/story-02.jpg",
+        "out/35322e3e/story-03.jpg",
+        "out/35322e3e/story-04.jpg",
+        "out/35322e3e/story-05.jpg"
+      ]
+    },
+    "messageId": 279
   }
 ]
