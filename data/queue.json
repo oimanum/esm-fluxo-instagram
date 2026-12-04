@@ -3545,5 +3545,118 @@
       ]
     },
     "messageId": 279
+  },
+  {
+    "id": "4d03f7ca",
+    "topic": "Memes e dancinhas na advocacia: onde a OAB impõe a linha entre humanizar e punir por captação indevida?",
+    "angle": "Explica os limites éticos atualizados sobre o uso de humor e conteúdos descontraídos no Instagram jurídico, ensinando como passar autoridade sem arriscar notificação disciplinar da OAB.",
+    "pillar": "regras",
+    "niche": "advocacia",
+    "format": "post",
+    "post": {
+      "label": "ÉTICA NA ADVOCACIA",
+      "hook": "Fazer meme no Instagram pode render **notificação da OAB**",
+      "script": "Em vez de arriscar sua autoridade com tendências duvidosas, atraia clientes com um site profissional e WhatsApp integrado.",
+      "caption": "A tentação de entrar na última dancinha do TikTok ou usar áudios engraçados para viralizar é grande. Mas na advocacia, o limite entre humanizar a marca e responder a um procedimento disciplinar por captação indevida é muito fino.\n\nA regra de ouro do provimento de publicidade da OAB é clara quanto à sobriedade e ao caráter informativo. O conteúdo jurídico no Instagram precisa construir autoridade, não banalizar o Direito.\n\nO que costuma passar do ponto:\n- Memes que debocham de decisões judiciais ou da parte contrária.\n- Dancinhas ou vídeos curtos prometendo indenizações facilitadas.\n- Ostentação de estilo de vida ou bens para atrair clientes de forma ostensiva.\n\nComo humanizar sem arriscar sua inscrição:\n- Responda a dúvidas frequentes do seu cliente de forma simples e direta.\n- Comente notícias relevantes do seu nicho trazendo a sua análise técnica.\n- Mostre os bastidores do escritório ou a rotina de estudo e preparação das teses.\n\nA melhor forma de captar clientes sem Ferir a ética é direcionar quem chega pelas redes para um ambiente seguro: um site institucional sob medida, com apresentação clara das suas áreas de atuação e botão direto para o atendimento via WhatsApp.\n\nLembre-se sempre de confirmar as regras atualizadas da publicidade jurídica diretamente no tribunal de ética da sua seccional da OAB.",
+      "hashtags": [
+        "#marketingjuridico",
+        "#advocacia",
+        "#oab",
+        "#direito",
+        "#esmweb"
+      ],
+      "cta": "Fale com a nossa equipe pelo link da bio"
+    },
+    "media": [
+      "out/4d03f7ca/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-04T17:53:47.154Z",
+    "alternatives": [
+      {
+        "topic": "Passo a passo para configurar a mensagem de ausência no WhatsApp Business sem perder o cliente urgente",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Um tutorial prático de 4 passos com script pronto para a recepção configurar no fim de semana ou fora do expediente, mantendo o interesse do paciente até o próximo dia útil.",
+        "score": 9.4
+      },
+      {
+        "topic": "O que acontece na cabeça do paciente nos 30 segundos entre ver sua indicação e decidir entrar em contato",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Descreve a jornada de validação mental (prova social, clareza sobre atendimento e facilidade de canal) para o profissional identificar onde está perdendo conversão de pacientes.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro de ocultar alvarás e registros profissionais das redes e do site da sua clínica",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Diante das crescentes fiscalizações e casos na mídia, mostra como expor visivelmente alvarás e CRM/RQE nas páginas reduz a hesitação de novos clientes e evita denúncias sanitárias.",
+        "score": 9.1
+      },
+      {
+        "topic": "Projeção de queda no mercado solar residencial: 3 adequações urgentes na sua proposta comercial para focar no B2B",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Com a previsão da ABSOLAR de desaceleração no residencial, o integrador aprende como reestruturar o pitch de vendas e a landing page para atuar em projetos comerciais e agronegócio.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 5 pontos na proposta técnica de energia solar que evita o pedido de desconto",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Uma autoavaliação rápida para o integrador conferir se a proposta comercial apresenta payback visual, garantias claras e comparativo de tarifa antes de enviar ao cliente.",
+        "score": 9
+      },
+      {
+        "topic": "Botão 'Impulsionar' no celular vs. Gerenciador de Anúncios: quando cada um realmente compensa?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara o uso direto da ferramenta simplificada do Instagram com o painel profissional da Meta, mostrando em quais momentos o investimento rápido funciona e quando ele joga verba fora.",
+        "score": 8.9
+      },
+      {
+        "topic": "Imagine que seu cliente ideal pesquisou pelo seu serviço à noite, mas não encontrou opção de agendamento imediato",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Apresenta a hipótese do cliente com dor ou necessidade fora do horário comercial para demonstrar a importância de ter canais informativos estruturados 24/7.",
+        "score": 8.9
+      },
+      {
+        "topic": "Pare de colocar 'Advocacia Especializada' no cabeçalho do seu perfil e do seu site",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que termos genéricos destroem a diferenciação jurídica, mostrando como substituir por qualificações focadas na dor exata do cliente para gerar contatos mais qualificados.",
+        "score": 8.8
+      },
+      {
+        "topic": "Mito ou verdade: fazer sorteio de procedimentos no Instagram atrai clientes fiéis para a clínica?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Derruba o mito de que sorteios geram agenda cheia sustentável, explicando por que a prática atrai público sem perfil comprador e desengaja a base real de clientes.",
+        "score": 8.7
+      }
+    ],
+    "release": {
+      "tag": "post-4d03f7ca",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/4d03f7ca/story-01.jpg",
+        "out/4d03f7ca/story-02.jpg",
+        "out/4d03f7ca/story-03.jpg",
+        "out/4d03f7ca/story-04.jpg",
+        "out/4d03f7ca/story-05.jpg"
+      ]
+    },
+    "messageId": 287
   }
 ]
