@@ -3570,7 +3570,7 @@
     "media": [
       "out/4d03f7ca/post-01.jpg"
     ],
-    "status": "publishing",
+    "status": "posted",
     "createdAt": "2026-12-04T17:53:47.154Z",
     "alternatives": [
       {
@@ -3657,6 +3657,8 @@
         "out/4d03f7ca/story-05.jpg"
       ]
     },
-    "messageId": 287
+    "messageId": 287,
+    "igMediaId": "17884773006630343",
+    "postedAt": "2026-12-04T18:24:41.072Z"
   }
 ]
