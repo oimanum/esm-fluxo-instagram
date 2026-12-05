@@ -3661,5 +3661,154 @@
     "igMediaId": "17884773006630343",
     "postedAt": "2026-12-04T18:24:41.072Z",
     "storiesPosted": 5
+  },
+  {
+    "id": "ecbdb05a",
+    "topic": "A jornada invisível: o que o paciente faz entre ver sua marca e agendar a primeira consulta",
+    "angle": "Explica as 4 etapas silenciosas que o paciente percorre antes de chamar no WhatsApp (pesquisa do nome do profissional, checagem de avaliações, verificação no conselho e site), mostrando onde ajustar a presença digital.",
+    "pillar": "bastidor",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "JORNADA DO PACIENTE",
+      "hook": "Quer **mais pacientes agendando**? Veja o caminho invisível antes do WhatsApp.",
+      "script": "Antes de mandar mensagem, o paciente pesquisa seu nome no Google. Ele checa suas avaliações e depois confirma seu registro no conselho. Em seguida, busca seu site para ver estrutura e especialidades. Se o site não abre rápido ou é confuso, ele desiste. A ESM Web desenvolve sites rápidos e integrados ao WhatsApp para sua clínica não perder consultas.",
+      "caption": "Antes de chamar sua secretária no WhatsApp, o paciente faz um trabalho silencioso de checagem. Se houver qualquer dúvida nesse caminho, ele simplesmente procura outra clínica.\n\nEssa é a jornada invisível em 4 etapas:\n\n1. Pesquisa de nome: ele digita o nome do médico ou da clínica no Google.\n2. Prova social: lê opiniões e avaliações de outros pacientes.\n3. Checagem oficial: verifica o registro ativo no conselho da especialidade.\n4. Avaliação do site: entra na sua página para conhecer a estrutura, horários e local.\n\nUm estudo do Google mostra que 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar. Se a sua página falhar na velocidade, você perde o agendamento antes mesmo do primeiro contato.\n\nSua clínica precisa de uma presença digital rápida e com agendamento direto. A ESM Web desenvolve sites sob medida para clínicas e consultórios transmitirem autoridade e converterem visitantes em pacientes.\n\nClique no link da bio e fale conosco",
+      "hashtags": [
+        "#gestaodeclinicas",
+        "#consultoriomedico",
+        "#marketingmedico",
+        "#medicina",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio e fale conosco",
+      "visuals": [
+        {
+          "type": "search",
+          "query": "Dr. Silva Cardiologia"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Briefing",
+            "Protótipo",
+            "Site no ar"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 0
+        },
+        {
+          "type": "loading",
+          "label": "Carregando…",
+          "outcome": "Cliente saiu"
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Oi, vocês atendem hoje?"
+            },
+            {
+              "who": "voce",
+              "text": "Atendemos! Qual horário?"
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/ecbdb05a/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-05T17:55:17.542Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 5 minutos: sua clínica passaria numa fiscalização surpresa da Vigilância Sanitária hoje?",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Lista direta com os 6 itens mais autuados pela Vigilância em salas de procedimentos (rastreabilidade de injetáveis, prontuários de aplicação, descarte de perfurocortantes e alvarás), para autoavaliação imediata.",
+        "score": 9.6
+      },
+      {
+        "topic": "Enviar documentos e contratos de clientes pelo WhatsApp pessoal da equipe viola a LGPD?",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Esclarece as exigências da LGPD sobre o tráfego de dados sensíveis e documentos de clientes em celulares particulares de colaboradores, ensinando a implementar um protocolo seguro de transferência de arquivos.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro de deixar o telefone ou WhatsApp do site sem atendimento durante o horário de almoço",
+        "pillar": "erros",
+        "niche": "negócio local em geral",
+        "angle": "Mostra como o intervalo de almoço é o momento em que trabalhadores mais buscam serviços e revela a perda silenciosa de orçamentos, ensinando a configurar transbordo de chamadas e mensagens automáticas ativas.",
+        "score": 9.3
+      },
+      {
+        "topic": "A interdição de clínicas por uso de bioestimuladores sem registro: o que você precisa conferir na sua prateleira hoje",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Diante das recentes operações e fiscalizações da Anvisa em procedimentos injetáveis, o dono de clínica aprende a auditar os selos e lotes dos produtos expostos para garantir conformidade sanitária e proteger a reputação do negócio.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de produzir conteúdo sobre 'direitos do trabalhador' se o seu foco é fechar contratos de assessoria empresarial",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que postar conteúdo focado na dor do empregado atrai a pessoa errada e afasta empresários. O dono aprende a direcionar a pauta jurídica para gestão de riscos, governança e redução de passivo trabalhista.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como corrigir a localização exata do seu negócio no Google Maps para evitar que clientes parem na rua errada",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Passo a passo prático para reajustar o pino de geolocalização no Google Meu Negócio, incluir fotos da fachada e pontos de referência estratégicos, reduzindo atrasos e faltas na recepção.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que o cliente pediu orçamento para a empresa dele, mas travou a conversa após receber a proposta técnica",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Ilustra a situação comum em que a proposta de energia solar é recheada de termos técnicos que assustam o comprador corporativo, mostrando como reestruturar a apresentação focada em payback e fluxo de caixa.",
+        "score": 9.1
+      },
+      {
+        "topic": "Oferecer retrofit de baterias para clientes antigos ou gastar para buscar novos compradores de energia solar?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara o custo de aquisição e a margem de lucro entre vender sistemas de armazenamento para a base existente versus captar novos leads de usinas em 2025, mostrando como estruturar uma oferta de pós-venda rentável.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou Verdade: Aumentar a verba de anúncios no Google resolve a queda nas vendas do mês?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica a ideia de que mais dinheiro em tráfego resolve gargalos operacionais. Ensona o gestor a auditar a taxa de resposta da recepção e o processo comercial antes de multiplicar o orçamento de mídia.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-ecbdb05a",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/ecbdb05a/story-01.jpg",
+        "out/ecbdb05a/story-02.jpg",
+        "out/ecbdb05a/story-03.jpg",
+        "out/ecbdb05a/story-04.jpg",
+        "out/ecbdb05a/story-05.jpg"
+      ]
+    },
+    "messageId": 296
   }
 ]
