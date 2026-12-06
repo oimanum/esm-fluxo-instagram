@@ -3810,5 +3810,150 @@
       ]
     },
     "messageId": 296
+  },
+  {
+    "id": "cc2d64d2",
+    "topic": "Mito ou verdade: ter milhares de seguidores no Instagram faz sua empresa subir no ranking do Google Maps?",
+    "angle": "Desmistifica a ideia de que engajamento em rede social impacta a busca local, detalhando os três pilares que o algoritmo do Google Maps realmente prioriza (relevância, distância e consistência das informações cadastrais) e como otimizá-los.",
+    "pillar": "mitos",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "MITO OU VERDADE",
+      "hook": "Mito: ter seguidores no Instagram **coloca sua empresa no topo do Google**.",
+      "script": "O algoritmo do mapa não se importa com curtidas da sua rede. Ele avalia a distância de quem busca, sua categoria e a consistência das informações. Ter dados idênticos em todo lugar e avaliações recentes conta muito mais. Para fechar o ciclo, um site sob medida conecta sua ficha direto ao WhatsApp do cliente.",
+      "caption": "Ter 50 mil seguidores no Instagram não garante que seu negócio apareça para quem pesquisa na sua rua.\n\nO algoritmo do Google Maps segue critérios objetivos de busca local:\n\n1. Relevância: a categoria do seu perfil precisa bater exatamente com a busca do usuário.\n2. Distância: quanto mais perto o cliente estiver do seu endereço físico, maior a chance de você aparecer.\n3. Consistência cadastral: nome, telefone e endereço precisam estar idênticos no Google, nas redes e no seu domínio próprio.\n\nAlém disso, perfis que possuem um site oficial rápido e consistente ganham autoridade imediata na validação do robô.\n\nSe você quer transformar buscas no mapa em mensagens reais, a ESM Web desenvolve sites profissionais e integrados ao WhatsApp para negócios locais.\n\nSalve este post para revisar sua ficha hoje mesmo.",
+      "hashtags": [
+        "#negociolocal",
+        "#googlemeunegocio",
+        "#googlemaps",
+        "#marketinglocal",
+        "#esmweb"
+      ],
+      "cta": "**Chame no WhatsApp** pelo link da bio",
+      "visuals": [
+        {
+          "type": "map",
+          "name": "Sua empresa",
+          "label": "Perfil no mapa"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Distância de quem busca",
+            "Categoria do negócio",
+            "Dados padronizados"
+          ]
+        },
+        {
+          "type": "search",
+          "query": "atendimento perto de mim"
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Vi no Google, quero agendar"
+            },
+            {
+              "who": "voce",
+              "text": "Olá! Vamos marcar seu horário"
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/cc2d64d2/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-06T17:49:23.607Z",
+    "alternatives": [
+      {
+        "topic": "Venda de baterias para quem já tem placas solares: a nova fonte de receita que integradores ainda não exploram",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Explica a evolução regulatória e a demanda crescente por armazenamento de energia residencial e comercial, ensinando como estruturar uma página específica de upgrade de sistema voltada para reativar e vender para a própria base de clientes antigos.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro clássico do site jurídico B2B: falar da trajetória dos sócios antes dos riscos da empresa do cliente",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Demonstra por que decisores corporativos abandonam páginas que priorizam prêmios e fotos institucionais, e ensina a reestruturar a comunicação focando nas dores tributárias, trabalhistas e contratuais urgentes que tiram o sono do empresário.",
+        "score": 9
+      },
+      {
+        "topic": "Notícias de golpes em placas solares estão travando fechamentos: como blindar a credibilidade da sua proposta técnica",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para integrar dados cadastrais da empresa, registro de ART/TRT do engenheiro responsável e links de projetos homologados diretamente na proposta online, neutralizando a desconfiança imediata do comprador antes da assinatura do contrato.",
+        "score": 8.9
+      },
+      {
+        "topic": "Checklist do navegador anônimo: 5 minutos para ver exatamente como seu negócio aparece para quem busca na cidade",
+        "pillar": "checklist",
+        "niche": "negócio local em geral",
+        "angle": "Roteiro de 5 checagens rápidas para o gestor eliminar o viés do algoritmo pessoal e validar se horário de funcionamento, botão de WhatsApp direto, raio de atendimento e fotos da fachada estão corretos para o cliente real da região.",
+        "score": 8.9
+      },
+      {
+        "topic": "Divulgação de preços de consultas e procedimentos: o que as resoluções éticas da medicina e odontologia realmente permitem",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Esclarece de forma objetiva o que os conselhos profissionais autorizam sobre apresentação de valores, formas de pagamento, políticas de reembolso de convênios e diferenciação de tratamentos no site, evitando autos de infração e processos éticos.",
+        "score": 8.8
+      },
+      {
+        "topic": "Por que pacientes particulares confirmam a consulta no WhatsApp mas desistem antes da primeira consulta?",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Revela os fatores psicológicos invisíveis que geram no-show na consulta particular — como falta de clareza sobre emissão de nota para reembolso e ausência de orientações pré-consulta —, mostrando ajustes na mensagem de confirmação para garantir a presença.",
+        "score": 8.8
+      },
+      {
+        "topic": "Procedimento de entrada barato ou protocolo completo de alto ticket: o que colocar na página de captação?",
+        "pillar": "comparacao",
+        "niche": "estética",
+        "angle": "Compara o custo de atração, a taxa de comparecimento (no-show) e a margem de lucro ao divulgar procedimentos isolados de baixo valor versus tratamentos integrados, orientando qual modelo adotar conforme a maturidade da clínica na internet.",
+        "score": 8.7
+      },
+      {
+        "topic": "Imagine que a recepção tirou férias e novos contatos jurídicos estão sendo filtrados sem critério prévio",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Desenvolve um cenário hipotético em que mensagens sem triagem técnica geram consultas gratuitas improdutivas ou perda de prazos de clientes qualificados, demonstrando como uma página com formulário de qualificação evita sobrecarga no WhatsApp da equipe.",
+        "score": 8.7
+      },
+      {
+        "topic": "Pare de inventar nomes secretos para protocolos estéticos e esconder as marcas dos aparelhos consagrados",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende por que camuflar o nome de tecnologias reconhecidas pelo mercado afasta pacientes de alto poder aquisitivo que já pesquisam por equipamentos específicos e buscam profissionais capacitados e transparentes.",
+        "score": 8.6
+      }
+    ],
+    "release": {
+      "tag": "post-cc2d64d2",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/cc2d64d2/story-01.jpg",
+        "out/cc2d64d2/story-02.jpg",
+        "out/cc2d64d2/story-03.jpg",
+        "out/cc2d64d2/story-04.jpg",
+        "out/cc2d64d2/story-05.jpg"
+      ]
+    },
+    "messageId": 304
   }
 ]
