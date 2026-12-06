@@ -3722,7 +3722,7 @@
     "media": [
       "out/ecbdb05a/reel.mp4"
     ],
-    "status": "pending",
+    "status": "sem_resposta",
     "createdAt": "2026-12-05T17:55:17.542Z",
     "alternatives": [
       {
