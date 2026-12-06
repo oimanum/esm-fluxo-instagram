@@ -3867,7 +3867,7 @@
     "media": [
       "out/cc2d64d2/reel.mp4"
     ],
-    "status": "publishing",
+    "status": "posted",
     "createdAt": "2026-12-06T17:49:23.607Z",
     "alternatives": [
       {
@@ -3954,6 +3954,8 @@
         "out/cc2d64d2/story-05.jpg"
       ]
     },
-    "messageId": 304
+    "messageId": 304,
+    "igMediaId": "17968549530256183",
+    "postedAt": "2026-12-06T19:08:15.935Z"
   }
 ]
