@@ -3958,5 +3958,175 @@
     "igMediaId": "17968549530256183",
     "postedAt": "2026-12-06T19:08:15.935Z",
     "storiesPosted": 5
+  },
+  {
+    "id": "b03aac3a",
+    "topic": "Baterias e carregamento veicular: o que a nova fase da energia solar exige na sua proposta comercial hoje",
+    "angle": "Explica como a busca crescente por baterias e carregadores veiculares muda o perfil do comprador de energia solar e ensina a incluir a infraestrutura para expansão no orçamento inicial para não perder vendas para integradores desatualizados.",
+    "pillar": "noticia",
+    "niche": "energia solar",
+    "format": "carousel",
+    "post": {
+      "label": "MUDANÇA NO MERCADO",
+      "hook": "Se você vende **solar sem prever bateria**, está perdendo contratos.",
+      "sub": "O perfil do cliente mudou e sua proposta precisa acompanhar essa evolução.",
+      "script": "Se você vende solar sem prever bateria, está perdendo contratos. | O novo comprador quer infraestrutura completa | Proposta antiga vs. Proposta atual | O que não pode faltar na proposta comercial | Sua empresa facilita a decisão do cliente? | Clique no link da bio e fale com a ESM Web",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "NOVO PERFIL",
+          "title": "O cliente de hoje **já pensa no carro elétrico** e na bateria",
+          "body": "Quem busca energia solar agora quer autonomia para o futuro e infraestrutura pronta para expandir sem refazer o projeto."
+        },
+        {
+          "kind": "versus",
+          "title": "Como apresentar a proposta",
+          "bad": {
+            "label": "PROPOSTA ANTIGA",
+            "text": "Vender apenas o kit exato para a conta de luz atual"
+          },
+          "good": {
+            "label": "PROPOSTA ATUAL",
+            "text": "Deixar o inversor e o quadro prontos para bateria e carregador"
+          },
+          "tip": {
+            "label": "O QUE FAZER",
+            "text": "Ofereça o projeto preparado para ampliação futura"
+          },
+          "why": "Evita que o cliente troque de integrador na hora de expandir"
+        },
+        {
+          "kind": "list",
+          "title": "O que incluir na proposta",
+          "tag": "INFRAESTRUTURA",
+          "items": [
+            {
+              "name": "Inversor compatível",
+              "desc": "equipamento pronto para armazenadores"
+            },
+            {
+              "name": "Espaço no quadro",
+              "desc": "reserva técnica para o carregador veicular"
+            },
+            {
+              "name": "Opção modular",
+              "desc": "orçamento transparente para etapas futuras"
+            }
+          ]
+        }
+      ],
+      "bridge": {
+        "title": "Sua empresa facilita a decisão do cliente?",
+        "text": "Um site sob medida com atendimento rápido no WhatsApp mostra profissionalismo e garante que mais potenciais clientes recebam sua proposta."
+      },
+      "cta": "Clique no **link da bio** e fale com a ESM Web",
+      "caption": "Se você vende **solar sem prever bateria**, está perdendo contratos.\n\nA busca por baterias e carregadores veiculares mudou o perfil do comprador de energia solar. Quem procura um sistema hoje não quer apenas reduzir a conta do mês que vem. Esse cliente já pensa na autonomia da casa e no próximo carro elétrico.\n\nSe a sua proposta entrega apenas o kit básico travado, você deixa espaço para concorrentes atualizados levarem o projeto.\n\nO que fazer hoje na sua proposta comercial:\n\n- Dimensionamento modular: apresente o projeto com previsão de expansão técnica.\n- Inversores preparados: explique o benefício de escolher um equipamento compatível com baterias.\n- Infraestrutura para carregador: inclua a espera técnica no orçamento inicial.\n\nQuando você orienta o cliente sobre o futuro do imóvel dele, sua empresa deixa de disputar preço e passa a ser vista como autoridade.\n\nMas de nada adianta ter uma proposta moderna se o cliente desiste antes de falar com você. Se a sua página demora para carregar ou dificulta o contato pelo WhatsApp, você perde solicitações todos os dias. Um site sob medida feito pela ESM Web resolve isso organizando sua captação para gerar mais pedidos de orçamento.\n\nClique no **link da bio** e fale com a ESM Web.",
+      "hashtags": [
+        "#energiasolar",
+        "#integradorsolar",
+        "#fotovoltaica",
+        "#bateriasolar",
+        "#esmweb"
+      ]
+    },
+    "media": [
+      "out/b03aac3a/slide-01.jpg",
+      "out/b03aac3a/slide-02.jpg",
+      "out/b03aac3a/slide-03.jpg",
+      "out/b03aac3a/slide-04.jpg",
+      "out/b03aac3a/slide-05.jpg",
+      "out/b03aac3a/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-07T22:45:58.079Z",
+    "alternatives": [
+      {
+        "topic": "Mito ou verdade: é possível remover uma avaliação de 1 estrela no Google Maps de alguém que nunca foi seu cliente?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica o processo de remoção de avaliações falsas no Google Meu Negócio, detalhando o passo a passo exato da contestação por 'conflito de interesse/spam' e como agir quando o suporte automatizado recusa o pedido.",
+        "score": 9.5
+      },
+      {
+        "topic": "Divulgar a vitória de um processo sem autorização expressa: o erro de privacidade que pode render representação ao escritório",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Alerta advogados sobre os riscos de expor dados ou histórias de clientes em redes sociais sem autorização formal e ensina a aplicar um termo de consentimento prévio para postar casos de sucesso sem violar o sigilo profissional.",
+        "score": 9.4
+      },
+      {
+        "topic": "Primeiro contato no WhatsApp: enviar áudio explicativo ou mensagem formatada em tópicos?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara a conversão de áudio vs texto na primeira interação, mostrando quando o áudio gera conexão e quando trava o atendimento de clientes em horário de trabalho, estabelecendo a regra de resposta em 2 etapas.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de exigir o pagamento antecipado da consulta pelo WhatsApp antes de fazer a triagem do paciente",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende que cobrar a consulta no primeiro contato sem qualificar o caso cria atrito excessivo e gera avaliações negativas, propondo um roteiro de pré-triagem rápida pela recepção antes da cobrança da reserva.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como a 'Pesquisa por Voz' da Siri e do Google Assistente decide qual clínica recomendar quando o paciente busca no viva-voz",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica o funcionamento dos dados estruturados (Schema Markup) e termos de urgência local que fazem assistentes virtuais lerem em voz alta o nome da clínica quando o paciente faz pesquisas por voz no carro ou em casa.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine este cenário: dois integradores enviam orçamentos idênticos, mas um deles apresenta o ganho de valorização do imóvel e o outro apenas a economia na conta",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Apresenta a hipótese de uma negociação indecisa para demonstrar como mudar a abordagem de 'payback em anos' para 'incorporação de patrimônio' aumenta a taxa de fechamento de projetos solares.",
+        "score": 9.1
+      },
+      {
+        "topic": "Passo a passo para cadastrar sua clínica no Apple Maps e Waze sem gastar nada",
+        "pillar": "tutorial",
+        "niche": "estética",
+        "angle": "Ensina o proprietário a reivindicar e configurar o perfil no Apple Business Connect e Waze Places para captar clientes de alto padrão da região que usam navegação por GPS e iOS.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 5 minutos: o contrato de honorários do seu escritório prevê proteção da reputação digital em caso de distrato?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Apresenta uma lista de verificação rápida para o advogado checar se seus contratos possuem cláusulas claras de comunicação, encerramento de vínculo e canal oficial de suporte para prevenir avaliações difamatórias na internet.",
+        "score": 9
+      },
+      {
+        "topic": "Riscos e efeitos colaterais no Instagram: até onde a divulgação de procedimentos estéticos pode ir sem violar normas operacionais",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Define os limites éticos e regulatórios sobre como explicar intercorrências e orientações de pré e pós-procedimento no perfil digital sem assustar o público e sem ferir normas de fiscalização sanitária e dos conselhos.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-b03aac3a",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/b03aac3a/story-01.jpg",
+        "out/b03aac3a/story-02.jpg",
+        "out/b03aac3a/story-03.jpg",
+        "out/b03aac3a/story-04.jpg"
+      ]
+    },
+    "messageId": 318
   }
 ]
