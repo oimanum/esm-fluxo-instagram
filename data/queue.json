@@ -4365,7 +4365,7 @@
       "out/ef3ab037/slide-05.jpg",
       "out/ef3ab037/slide-06.jpg"
     ],
-    "status": "publishing",
+    "status": "posted",
     "createdAt": "2026-12-08T21:18:44.791Z",
     "alternatives": [
       {
@@ -4455,6 +4455,8 @@
         "out/ef3ab037/story-04.jpg"
       ]
     },
-    "messageId": 342
+    "messageId": 342,
+    "igMediaId": "18061771682571408",
+    "postedAt": "2026-12-08T21:21:30.556Z"
   }
 ]
