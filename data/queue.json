@@ -4294,5 +4294,167 @@
       ]
     },
     "messageId": 330
+  },
+  {
+    "id": "ef3ab037",
+    "topic": "O erro no título do seu site que faz você pagar por cliques de pesquisas fora da sua região no Google Ads",
+    "angle": "Explica como a falta de especificação geográfica nas tags de título desperdiça a verba de anúncios do escritório com clientes de fora do estado, e como corrigir em minutos.",
+    "pillar": "erros",
+    "niche": "advocacia",
+    "format": "carousel",
+    "post": {
+      "label": "VERBA DE ANÚNCIOS",
+      "hook": "Você está **pagando por cliques** de clientes de fora do seu estado",
+      "sub": "O detalhe no nome do seu site que consome sua verba no Google.",
+      "script": "Você está pagando por cliques de clientes de fora do seu estado | Seu anúncio aparece para o Brasil inteiro | O nome da sua página no Google | Como ajustar hoje | Seu escritório precisa de uma página regionalizada | Clique no link da bio e fale com a ESM Web no WhatsApp",
+      "caption": "Quando alguém pesquisa por um advogado no Google, o título da sua página é o que aparece no topo do anúncio.\n\nSe o seu site traz apenas termos genéricos, como 'Escritório de Advocacia Trabalhista', o Google exibe seu anúncio para pessoas do país inteiro.\n\nO problema? Um cliente de outro estado clica no anúncio, seu orçamento é cobrado por aquele clique, mas a pessoa fecha a página ao ver que você não atua na região dela. Sua verba vai embora com potenciais clientes que seu escritório não pode atender.\n\nPara ajustar isso hoje:\n1. Vá até as configurações da sua página inicial.\n2. Adicione sua cidade e estado logo no início do título principal.\n3. Defina a área de atuação clara para quem pesquisa.\n\nAssim, você atrai apenas quem tem potencial real de fechar contrato e contratar seus honorários.\n\nNa ESM Web, criamos sites sob medida para advocacia, otimizados para atrair clientes da sua região e levar contatos diretos ao seu WhatsApp.",
+      "hashtags": [
+        "#advocacia",
+        "#direito",
+        "#marketingjuridico",
+        "#escritoriodeadvocacia",
+        "#googleads",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio e fale com a ESM Web no WhatsApp",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "ERRO SILENCIOSO",
+          "title": "Seu anúncio aparece para o **Brasil inteiro** sem você notar",
+          "body": "Sem a localização no título da página, buscas de outros estados acionam seus anúncios no Google."
+        },
+        {
+          "kind": "versus",
+          "title": "O nome da sua página no Google",
+          "bad": {
+            "label": "COMO ESTÁ HOJE",
+            "text": "Advogado Trabalhista - Advocacia"
+          },
+          "good": {
+            "label": "JEITO CERTO",
+            "text": "Advogado Trabalhista em São Paulo - SP | Silva Advocacia"
+          },
+          "tip": {
+            "label": "O QUE MUDA",
+            "text": "Filtra pesquisas de fora da sua comarca"
+          },
+          "why": "O cliente de outro estado percebe a região antes de clicar e não gasta o seu orçamento."
+        },
+        {
+          "kind": "numbered",
+          "n": 1,
+          "title": "Como ajustar hoje",
+          "body": "Edite o **título principal** da sua página inicial e inclua sua cidade e estado logo no começo.",
+          "card": {
+            "label": "O QUE MUDA",
+            "text": "Menos cliques perdidos e mais contatos da sua região"
+          }
+        }
+      ],
+      "bridge": {
+        "title": "Seu escritório precisa de uma página regionalizada",
+        "text": "Na ESM Web, criamos sites sob medida para advocacia, otimizados para atrair clientes da sua região e levar contatos diretos ao seu WhatsApp."
+      }
+    },
+    "media": [
+      "out/ef3ab037/slide-01.jpg",
+      "out/ef3ab037/slide-02.jpg",
+      "out/ef3ab037/slide-03.jpg",
+      "out/ef3ab037/slide-04.jpg",
+      "out/ef3ab037/slide-05.jpg",
+      "out/ef3ab037/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-08T21:18:44.791Z",
+    "alternatives": [
+      {
+        "topic": "Pacotes com desconto na estética: o que as normas sanitárias e conselhos de classe proíbem na sua divulgação",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Esclarece os limites éticos sobre promoções e vendas casadas de procedimentos, ensinando como estruturar ofertas sem correr risco de denúncias ou multas.",
+        "score": 9.3
+      },
+      {
+        "topic": "O que acontece nos bastidores do Google quando alguém pesquisa por um especialista fora do horário comercial?",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Explica como os critérios de funcionamento noturno, status do perfil e velocidade de resposta afetam o ranking do escritório quando o cliente busca urgência à noite.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mais da metade dos clientes usam IA antes de contratar serviços: o que preencher no seu Perfil de Empresa para não sumir",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz a tendência de buscas assistidas por IA em ações práticas no Google Meu Negócio, mostrando quais campos de atributos e produtos ativam recomendações.",
+        "score": 9.2
+      },
+      {
+        "topic": "Checklist de 2 minutos: seu site carrega rápido no 4G ou está fazendo o paciente desistir na tela em branco?",
+        "pillar": "checklist",
+        "niche": "negócio local em geral",
+        "angle": "Lista curta de testes práticos que o próprio dono faz no celular para identificar travamentos por imagens pesadas ou scripts desnecessários sem precisar de um programador.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como criar uma triagem rápida no WhatsApp para pré-qualificar projetos de energia solar",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo simples para estruturar respostas automáticas que identificam o valor médio da conta de luz do cliente antes de enviar a equipe comercial.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que seu comercial enviou uma proposta de 20 páginas em PDF e o cliente sumiu: o que acontece nos 10 minutos seguintes?",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Ilustra o momento em que o cliente abre uma proposta complexa no celular, não entende o cálculo do retorno e busca no Google uma empresa que explique a economia de forma visual na landing page.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: colocar o valor da consulta no site afasta pacientes de alto padrão?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Desmistifica o receio da transparência financeira, demonstrando como a clareza sobre investimento inicial filtra curiosos e atrai pacientes prontos para a consulta presencial.",
+        "score": 9.1
+      },
+      {
+        "topic": "Agendamento direto no site ou botão para o WhatsApp da recepção: qual converte mais consultas particulares?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a taxa de conversão entre o agendamento automatizado via calendário e o atendimento guiado pela secretária no WhatsApp, indicando qual escolher para cada ticket de consulta.",
+        "score": 9
+      },
+      {
+        "topic": "Pare de postar aulas científicas sobre procedimentos: o cliente da estética não quer entender a anatomia",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que conteúdos extremamente técnicos sobre bioestimuladores ou tecnologias afastam compradores, mostrando como trocar a explicação biológica pelos benefícios reais percebidos.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-ef3ab037",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/ef3ab037/story-01.jpg",
+        "out/ef3ab037/story-02.jpg",
+        "out/ef3ab037/story-03.jpg",
+        "out/ef3ab037/story-04.jpg"
+      ]
+    },
+    "messageId": 342
   }
 ]
