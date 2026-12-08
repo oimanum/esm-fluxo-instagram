@@ -4128,5 +4128,171 @@
       ]
     },
     "messageId": 318
+  },
+  {
+    "id": "78c22b49",
+    "topic": "O modelo de Termo de Consentimento baixado da internet que não protege sua clínica estética na Justiça",
+    "angle": "Apresenta o erro de usar TCLEs genéricos baixados da web que são anulados em disputas judiciais e mostra como alinhar riscos específicos e orientações pós-procedimento no documento.",
+    "pillar": "erros",
+    "niche": "estética",
+    "format": "carousel",
+    "post": {
+      "label": "ERRO NA ESTÉTICA",
+      "hook": "O termo de consentimento do Google **não protege sua clínica**",
+      "sub": "Modelos genéricos são anulados em disputas. Veja como se proteger.",
+      "script": "O termo de consentimento do Google não protege sua clínica | Modelo pronto da internet não tem validade jurídica real | Como estruturar o documento | O que todo termo precisa ter | Sua clínica protegida desde o primeiro clique | Toque no link da bio para proteger seus agendamentos",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "O ERRO COMUM",
+          "title": "Modelo pronto da internet **não tem validade jurídica** real",
+          "body": "Em uma disputa, o juiz entende que o paciente assinou um papel genérico sem receber informações claras sobre os riscos do procedimento."
+        },
+        {
+          "kind": "versus",
+          "title": "Como estruturar o documento",
+          "bad": {
+            "label": "MODELO DA WEB",
+            "text": "Texto genérico eximindo a clínica de **qualquer intercorrência**"
+          },
+          "good": {
+            "label": "O JEITO CERTO",
+            "text": "Riscos específicos da aplicação e **orientações claras de pós-procedimento**"
+          },
+          "why": "O paciente precisa comprovar que foi informado sobre os cuidados antes do atendimento."
+        },
+        {
+          "kind": "list",
+          "title": "O que todo termo precisa ter",
+          "tag": "O QUE DEVE CONSTAR",
+          "items": [
+            {
+              "name": "Riscos específicos",
+              "desc": "detalhe edemas, assimetrias e reações previsíveis do procedimento"
+            },
+            {
+              "name": "Guia de pós-atendimento",
+              "desc": "orientações claras do que o paciente deve evitar em casa"
+            },
+            {
+              "name": "Confirmação prévia",
+              "desc": "registro de que o cliente leu e aceitou os termos antes da sessão"
+            }
+          ]
+        }
+      ],
+      "bridge": {
+        "title": "Sua clínica protegida desde o primeiro clique",
+        "text": "Com um sistema sob medida da ESM Web, seu paciente preenche a anamnese e aceita as orientações direto na sua página antes do atendimento."
+      },
+      "caption": "O termo de consentimento que você baixou na internet e mandou imprimir pode ser descartado em uma disputa judicial.\n\nQuando ocorre uma intercorrência em procedimento estético, a Justiça avalia se o paciente foi devidamente informado sobre os riscos específicos daquela técnica.\n\nTermos genéricos copiados da web costumam falhar por dois motivos:\n\n1. Riscos superficiais: não detalham complicações específicas de cada injetável ou equipamento.\n2. Falta de pós-procedimento: não comprovam que o paciente recebeu e entendeu os cuidados necessários em casa.\n\nPara proteger seu negócio, cada formulário precisa alinhar o procedimento exato, os riscos previstos e os deveres do paciente após sair da clínica. E esse processo pode ser registrado antes mesmo da consulta.\n\nCom um sistema ou site sob medida desenvolvido pela ESM Web, sua clínica envia a anamnese e os termos digitais organizados, integrando o agendamento ao WhatsApp e garantindo que o paciente receba tudo com antecedência.\n\nFale com a ESM Web pelo link da bio e ajuste a presença digital da sua clínica.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#clinicaestetica",
+        "#gestaodeclinicas",
+        "#esteticistas",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio para **proteger seus agendamentos**"
+    },
+    "media": [
+      "out/78c22b49/slide-01.jpg",
+      "out/78c22b49/slide-02.jpg",
+      "out/78c22b49/slide-03.jpg",
+      "out/78c22b49/slide-04.jpg",
+      "out/78c22b49/slide-05.jpg",
+      "out/78c22b49/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-08T02:00:14.053Z",
+    "alternatives": [
+      {
+        "topic": "Como configurar o filtro de triagem no WhatsApp Business para separar consultas particulares de convênios sem irritar o paciente",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Passo a passo prático para criar etiquetas, respostas rápidas e fluxo de mensagens no WhatsApp que qualificam o paciente de forma rápida sem fazê-lo desistir do agendamento.",
+        "score": 9.4
+      },
+      {
+        "topic": "Por que uma avaliação com foto de antes e depois ou da fachada vale mais no Google Maps do que 10 avaliações de 5 estrelas sem texto",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Revela os critérios de geolocalização e relevância que o algoritmo do Google busca nos reviews e como orientar clientes satisfeitos a incluírem fotos e palavras-chave na avaliação.",
+        "score": 9.3
+      },
+      {
+        "topic": "Bacharel em Direito no atendimento do escritório: o risco trabalhista e ético que quase nenhum sócio percebe",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Explica os limites éticos da OAB e os riscos de desvio de função/vínculo de bacharéis sem carteira no atendimento inicial, ensinando como estruturar a triagem de clientes com segurança jurídica.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de postar resumos de leis e jurisprudência no perfil do seu escritório se você quer atrair clientes finais",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que o cliente leigo pesquisa a solução de uma dor prática do dia a dia e não a tese jurídica, mostrando como reestruturar os temas para gerar identificação imediata.",
+        "score": 9.2
+      },
+      {
+        "topic": "Checklist da proposta comercial de energia solar: 5 itens que impedem o cliente de leiloar seu projeto com o concorrente",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Lista rápida de autoavaliação para o integrador verificar se sua proposta entrega estudo de sombreamento, comparativo de equipamentos e garantia real antes de disparar o PDF.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: prometemos 'conta de luz zero' no orçamento de energia solar?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Derruba o mito da 'zeragem' da fatura (taxa de disponibilidade e iluminação pública permanecem) que gera processos e insatisfação, ensinando como apresentar a economia real e o ROI na proposta.",
+        "score": 9
+      },
+      {
+        "topic": "Pesquisas apontam que o uso genérico de IA não reduziu a carga de trabalho: o risco de deixar a comunicação do seu negócio igual à do concorrente",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz relatórios recentes sobre automação em marketing, mostrando como evitar textos genéricos de IA que tiram a identidade da empresa e onde focar o uso da ferramenta para ganhar tempo real.",
+        "score": 9
+      },
+      {
+        "topic": "Preço visível no site vs. 'Consulte o valor pelo WhatsApp': qual estratégia atrai o paciente certo para a sua clínica?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a exibição de faixas de valor com a estratégia de agendamento sob consulta à luz das normas éticas de saúde, orientando quando cada abordagem reduz curiosos na agenda.",
+        "score": 8.9
+      },
+      {
+        "topic": "Imagine: uma cliente de harmonização pergunta sobre o tempo de repouso no WhatsApp e a resposta leva 40 minutos para chegar",
+        "pillar": "cenario",
+        "niche": "estética",
+        "angle": "Apresenta um cenário hipotético de perda de venda por falta de agilidade no esclarecimento de dúvidas pré-procedimento e mostra como ter um guia de dúvidas frequentes na recepção.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-78c22b49",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/78c22b49/story-01.jpg",
+        "out/78c22b49/story-02.jpg",
+        "out/78c22b49/story-03.jpg",
+        "out/78c22b49/story-04.jpg"
+      ]
+    },
+    "messageId": 330
   }
 ]
