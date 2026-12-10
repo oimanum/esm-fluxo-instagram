@@ -4720,5 +4720,171 @@
       ]
     },
     "messageId": 357
+  },
+  {
+    "id": "7a92d1c7",
+    "topic": "Imagine que um paciente insatisfeito publica uma reclamação marcando sua clínica: qual é o protocolo interno da equipe antes da resposta pública?",
+    "angle": "Desenvolve um cenário hipotético de gestão de crise nas redes sociais. Apresenta o checklist de contenção interna (registro em prontuário, abordagem no privado, alinhamento técnico e preservação do sigilo médico) para desarmar a situação antes de emitir qualquer nota pública, evitando processos ou exposição desnecessária.",
+    "pillar": "cenario",
+    "niche": "estética",
+    "format": "reel",
+    "post": {
+      "label": "GESTÃO DE CRISE",
+      "hook": "Imagine: um paciente **marcou sua clínica estética** com uma reclamação pública.",
+      "script": "Antes de responder ao comentário público, acione a contenção. Primeiro, confira o prontuário e os registros da aplicação de botox. Depois, alinhe os fatos com a equipe preservando o sigilo médico. Chame o paciente no privado com empatia para resolver sem exposição. A ESM Web desenvolve sistemas com prontuário digital e atendimento integrado para controlar esses registros.",
+      "caption": "Um comentário negativo nas redes sociais pode gerar pânico, mas responder de cabeça quente só piora a situação e abre margem para processos.\n\nAntes de emitir qualquer nota pública, siga este protocolo de contenção interna com a sua equipe:\n\n1. Checagem de ficha e prontuário: resgate o histórico do procedimento, termo de consentimento assinado e fotos de antes e depois.\n2. Alinhamento com a equipe: entenda exatamente o que aconteceu na consulta com o profissional responsável, mantendo o sigilo médico resguardado.\n3. Abordagem privada: chame a pessoa no WhatsApp ou mensagem direta. Ouça com empatia e ofereça uma avaliação presencial para entender o incômodo.\n4. Resposta pública curta: responda no post apenas informando que já entrou em contato pelo privado para prestar todo o suporte necessário.\n\nQuando a clínica não tem organização de dados, encontrar o histórico do paciente no meio da crise vira um caos.\n\nA ESM Web desenvolve sistemas sob medida com prontuário digital seguro e histórico de atendimento integrado, garantindo que sua equipe acesse tudo em segundos.\n\nQuer proteger a gestão da sua clínica estética?",
+      "hashtags": [
+        "#clinicaestetica",
+        "#gestaodeclinicas",
+        "#esteticavancada",
+        "#biomedicinaestetica",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio e **fale conosco no WhatsApp**",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "O resultado não ficou bom!",
+          "who": "Paciente"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Prontuário",
+            "Fotos antes e depois",
+            "Termo assinado"
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Alinhamento técnico",
+            "Sigilo resguardado",
+            "Plano de ação"
+          ]
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "voce",
+              "text": "Olá! Vamos conversar no privado?"
+            },
+            {
+              "who": "cliente",
+              "text": "Obrigado pelo retorno rápido."
+            }
+          ]
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Papel e risco",
+            "items": [
+              "Fichas soltas",
+              "Atraso na resposta"
+            ]
+          },
+          "right": {
+            "title": "Sistema ESM",
+            "items": [
+              "Prontuário fácil",
+              "WhatsApp junto"
+            ]
+          }
+        }
+      ]
+    },
+    "media": [
+      "out/7a92d1c7/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-10T00:22:45.046Z",
+    "alternatives": [
+      {
+        "topic": "Como o Google decide qual clínica aparece nos resultados de 'Atendimento de Urgência' ou 'Consulta para Hoje' na sua cidade?",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica a engrenagem por trás do algoritmo de busca local para agendamentos rápidos (atributos de atendimento no mesmo dia, velocidade de confirmação, raio de distância e preenchimento de categorias especificas). O médico entende o que ajustar no cadastro da clínica para ser a primeira opção de quem precisa de atendimento imediato.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de usar modelos internacionais de banco de imagem no site e nas redes da sua clínica",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende uma posição contrária ao uso de fotos genéricas de bancos de imagem importados. Explica como rostos artificiais e cenários irrealistas geram desconfiança imediata no paciente local e demonstra por que fotos reais da equipe e do consultório (mesmo feitas de celular) aumentam drasticamente a conversão.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro do botão 'Chame no Direct': por que mandar o tráfego dos anúncios para o Instagram destrói a métrica real do seu faturamento",
+        "pillar": "erros",
+        "niche": "negócio local em geral",
+        "angle": "Aponta a falha de investir em anúncios direcionados ao Direct em vez de um canal rastreável (landing page com Pixel ou API de conversão do WhatsApp). O dono do negócio entende por que não consegue mensurar o retorno financeiro real das campanhas e como corrigir a rota do tráfego.",
+        "score": 9.3
+      },
+      {
+        "topic": "Vender projeto solar pelo WhatsApp: enviar a proposta em PDF de 15 páginas ou um resumo executivo com os 3 dados vitais?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara o impacto comercial de mandar um PDF pesado logo no primeiro contato (que assusta o cliente e adia a decisão) vs apresentar um resumo em texto/página interativa com payback, economia mensal e investimento líquido. Ensina em qual momento do funil enviar cada formato para reduzir a objeção 'vou analisar e aviso'.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: a garantia de 25 anos dos painéis solares cobre o inversor e a mão de obra de manutenção?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Derruba o mito de que '25 anos de garantia' protege todo o sistema instalado. Explica de forma clara a diferença entre a garantia de eficiência do módulo vs a garantia do inversor e da instalação, ensinando o empresário a usar essa transparência no contrato para gerar autoridade e fechar vendas com clientes exigentes.",
+        "score": 9.2
+      },
+      {
+        "topic": "Nome do escritório de advocacia: o que a OAB realmente permite no nome fantasia e na URL da sua landing page?",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Esclarece o Provimento 205/2021 sobre o uso de termos comerciais, nomes fantasia e domínios de site (ex.: a proibição de termos como 'MelhorAdvogado.com.br' ou nomes mercantilizados). O advogado aprende como criar um domínio e posicionar sua marca na web sem risco de notificação ética.",
+        "score": 9.1
+      },
+      {
+        "topic": "Aneel aprova teto de subsídios na tarifa de energia: o que muda no discurso de vendas do integrador solar hoje",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Traduz a recente decisão da Aneel sobre a contenção de subsídios na conta de luz em um argumento prático de vendas. O integrador aprende a pivotar o discurso comercial: saindo do foco exclusivo de 'desconto imediato' para a 'proteção estratégica contra reajustes tarifários inevitáveis'.",
+        "score": 9.1
+      },
+      {
+        "topic": "Como configurar o 'Horário de Funcionamento Diferenciado' no Google para recessos e feriados sem perder agendamentos no WhatsApp",
+        "pillar": "tutorial",
+        "niche": "estética",
+        "angle": "Passo a passo simples de como atualizar o perfil do Google Meu Negócio antes de feriados ou folgas da clínica. Mostra como ativar a resposta automática de agendamento online para que o paciente não ache que o estabelecimento fechou permanentemente nem vá à porta à toa.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 4 pontos: a landing page do seu escritório cumpre a LGPD na captação de potenciais clientes?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Uma verificação rápida de 3 minutos para o advogado avaliar a própria página de captura: aviso de cookies configurado, política de privacidade visível, caixa de consentimento explícito no formulário de contato e identificação do encarregado de dados. Garante conformidade e transmite sobriedade jurídica.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-7a92d1c7",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/7a92d1c7/story-01.jpg",
+        "out/7a92d1c7/story-02.jpg",
+        "out/7a92d1c7/story-03.jpg",
+        "out/7a92d1c7/story-04.jpg",
+        "out/7a92d1c7/story-05.jpg"
+      ]
+    },
+    "messageId": 365
   }
 ]
