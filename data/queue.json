@@ -4528,7 +4528,7 @@
     "media": [
       "out/e11b4c33/reel.mp4"
     ],
-    "status": "swap",
+    "status": "swapped",
     "createdAt": "2026-12-10T00:00:32.435Z",
     "alternatives": [
       {
@@ -4616,5 +4616,109 @@
       ]
     },
     "messageId": 351
+  },
+  {
+    "id": "98e4eedb",
+    "topic": "Fotos de procedimentos em pacientes anestesiados ou durante aplicação: o que a Vigilância Sanitária diz sobre mostrar agulhas e sangue na rede social",
+    "angle": "Explica os limites sanitários e éticos sobre a exposição de procedimentos invasivos em tempo real. A profissional aprende a divulgar sua técnica sem arriscar multas, denúncias ou ter o perfil suspenso por conteúdo chocante.",
+    "pillar": "regras",
+    "niche": "estética",
+    "format": "post",
+    "post": {
+      "label": "VIGILÂNCIA NA ESTÉTICA",
+      "hook": "Exibir **agulha e sangue** pode suspender a sua clínica",
+      "script": "Evite punições nas redes e leve o paciente direto para agendar no WhatsApp através de um site profissional.",
+      "caption": "Você grava o momento exato da aplicação da toxina ou da introdução da cânula achando que isso prova sua técnica. No entanto, a Vigilância Sanitária e os algoritmos das redes sociais interpretam essas imagens de outra forma.\n\nPublicar fotos ou vídeos com sangue exposto, agulhas em procedimento invasivo ou pacientes sob efeito de anestesia pode gerar denúncias sanitárias, remoção da publicação por conteúdo chocante e até a suspensão definitiva da sua conta.\n\nPara divulgar seu trabalho com segurança e sem perder alcance:\n\n- Foque na consulta e na explicação: mostre como você avalia o paciente e planeja o procedimento, em vez de focar na perfuração da pele.\n- Respeite o momento vulnerável: evite filmar pacientes anestesiados ou em recuperação imediata, mesmo que eles tenham assinado uma autorização.\n- Destaque a biossegurança: mostre a estrutura limpa da sala, os cuidados com a higienização e o profissionalismo do ambiente.\n\nCada região e conselho (como CRM, CRO, Cofen ou CRBM) possui diretrizes específicas. Sempre confirme as normas atualizadas diretamente com o seu conselho de classe.\n\nSeu Instagram não precisa ser o único canal para explicar seus procedimentos. Com um site sob medida desenvolvido pela ESM Web, sua clínica apresenta os tratamentos de forma elegante, tira dúvidas frequentes do paciente e direciona o contato direto para o seu WhatsApp para realizar o agendamento.\n\nClique no link da bio e fale conosco no WhatsApp",
+      "hashtags": [
+        "#esteticavancada",
+        "#clinicaestetica",
+        "#harmonizacaofacial",
+        "#biomedicinaestetica",
+        "#gestaodeclinicas"
+      ],
+      "cta": "Clique no **link da bio** e fale conosco no WhatsApp"
+    },
+    "media": [
+      "out/98e4eedb/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-10T00:04:47.464Z",
+    "alternatives": [
+      {
+        "topic": "O erro de deixar o próprio médico ou especialista responder ao WhatsApp da clínica quando a recepção está lotada",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Mostra como a falta de padrão comercial e o tom apressado quando o próprio profissional responde mensagens reduzem a conversão de consultas particulares. Ensina a alinhar o script de atendimento da recepção.",
+        "score": 9.5
+      },
+      {
+        "topic": "Mito ou verdade: colocar faixas de preço no site da clínica afasta pacientes de alto ticket?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a crença de que esconder valores gera curiosidade, explicando como a transparência sobre faixas de investimento ou condições de parcelamento filtra curiosos e atrai quem realmente tem capacidade financeira.",
+        "score": 9.4
+      },
+      {
+        "topic": "O que o algoritmo do Google Maps faz quando duas bancas de advocacia disputam a mesma palavra-chave no mesmo bairro",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Desmonta o funcionamento do ranking local do Google, mostrando como raio de distância, histórico de interação, perfil completo e velocidade de resposta pesam mais na decisão do algoritmo do que apenas pagar por anúncios.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que um empresário precisa trocar de assessoria jurídica urgente após receber uma intimação em um final de semana",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Desenvolve uma situação hipotética de decisão sob estresse para demonstrar ao dono de escritório como a clareza nos canais de plantão e a fácil localização na busca orgânica fazem a banca ser a escolhida.",
+        "score": 9.3
+      },
+      {
+        "topic": "Cobrar consulta jurídica na primeira conversa online ou oferecer 15 minutos de triagem gratuita?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara os dois modelos de captação inicial para escritórios cíveis e trabalhistas, mostrando em qual tipo de tese a triagem rápida qualifica melhor o contrato de honorários de êxito sem banalizar o trabalho.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como estimar a área útil do telhado e a viabilidade solar de um galpão industrial em 5 minutos usando o Google Earth",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para o empresário ou integrador medir a metragem do telhado e a orientação solar via satélite antes de mandar uma equipe técnica ao local, economizando tempo no orçamento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Novos tetos de subsídio na conta de luz: o que clínicas e indústrias com alto consumo de climatização precisam renegociar este mês",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz as últimas decisões regulatórias de Tarifas e Subsídios de energia para a realidade de estabelecimentos com contas altas de ar-condicionado, ensinando o gestor a avaliar se é hora de migrar de tarifa ou investir em geração própria.",
+        "score": 9
+      },
+      {
+        "topic": "Pare de vender apenas 'economia na conta de luz' e comece a vender blindagem contra inflação energética para empresas",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende a tese de que focar só no percentual de desconto atrai clientes focados em preço baixo, enquanto posicionar a energia solar como proteção patrimonial fecha projetos corporativos de maior ticket.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-98e4eedb",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/98e4eedb/story-01.jpg",
+        "out/98e4eedb/story-02.jpg",
+        "out/98e4eedb/story-03.jpg",
+        "out/98e4eedb/story-04.jpg"
+      ]
+    },
+    "messageId": 357
   }
 ]
