@@ -4459,5 +4459,162 @@
     "igMediaId": "18061771682571408",
     "postedAt": "2026-12-08T21:21:30.556Z",
     "storiesPosted": 4
+  },
+  {
+    "id": "e11b4c33",
+    "topic": "Checklist de segurança jurídica do prontuário digital: 5 itens que evitam processos por insatisfação em procedimentos estéticos",
+    "angle": "Uma lista auditável em minutos para a dona de clínica checar se fotos padronizadas, registro de lote dos injetáveis e alinhamento de expectativas estão documentados corretamente para proteger o negócio.",
+    "pillar": "checklist",
+    "niche": "estética",
+    "format": "reel",
+    "post": {
+      "label": "CHECKLIST DE SEGURANÇA",
+      "hook": "Confira rápido se a sua clínica está **protegida contra processos**.",
+      "script": "Fotos sem padronização de luz não provam o resultado real do procedimento. Sem registrar o lote do injetável no prontuário, sua defesa fica frágil. O termo de consentimento precisa alinhar as expectativas antes de aplicar. Um sistema sob medida para sua clínica centraliza prontuários e reduz erros de documentação. A ESM Web desenvolve painéis exclusivos com agendamento e registro seguro para seu negócio.",
+      "caption": "Na harmonização e na estética avançada, a insatisfação do paciente muitas vezes surge por falta de alinhamento prévio ou documentação incompleta.\n\nPara resguardar sua clínica, confira os pontos fundamentais que devem estar no seu prontuário digital:\n\n- Fotos antes e depois padronizadas (mesmo ângulo, iluminação e fundo)\n- Registro do lote e da validade dos injetáveis aplicados\n- Termo de consentimento esclarecedor assinado antes do procedimento\n- Histórico detalhado de anamnese e orientações pós-procedimento entregues\n\nQuando você depende de fichas em papel ou arquivos espalhados, aumenta o risco de perder dados decisivos.\n\nNa ESM Web, criamos sistemas sob medida e plataformas digitais para clínicas de estética organizarem prontuários, centralizarem o atendimento e facilitarem o agendamento online dos seus pacientes.\n\nToque no link da bio e fale conosco pelo WhatsApp para estruturar a tecnologia da sua clínica.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#clinicadeestetica",
+        "#gestaodeclinicas",
+        "#prontuariodigital",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio e **fale no WhatsApp**",
+      "visuals": [
+        {
+          "type": "checklist",
+          "items": [
+            "Foto padronizada",
+            "Lote do injetável",
+            "Termo assinado"
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Qual foi o lote do produto aplicado?",
+          "who": "Paciente"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Alinhar expectativa",
+            "Assinar termo",
+            "Realizar aplicação"
+          ]
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Ficha manual",
+            "items": [
+              "Risco de perda",
+              "Sem histórico"
+            ]
+          },
+          "right": {
+            "title": "Sistema próprio",
+            "items": [
+              "Dados seguros",
+              "Acesso rápido"
+            ]
+          }
+        },
+        {
+          "type": "site",
+          "niche": 2
+        }
+      ]
+    },
+    "media": [
+      "out/e11b4c33/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-10T00:00:32.435Z",
+    "alternatives": [
+      {
+        "topic": "O erro de deixar o próprio médico ou especialista responder ao WhatsApp da clínica quando a recepção está lotada",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Mostra como a falta de padrão comercial e o tom apressado quando o próprio profissional responde mensagens reduzem a conversão de consultas particulares. Ensina a alinhar o script de atendimento da recepção.",
+        "score": 9.5
+      },
+      {
+        "topic": "Fotos de procedimentos em pacientes anestesiados ou durante aplicação: o que a Vigilância Sanitária diz sobre mostrar agulhas e sangue na rede social",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Explica os limites sanitários e éticos sobre a exposição de procedimentos invasivos em tempo real. A profissional aprende a divulgar sua técnica sem arriscar multas, denúncias ou ter o perfil suspenso por conteúdo chocante.",
+        "score": 9.4
+      },
+      {
+        "topic": "Mito ou verdade: colocar faixas de preço no site da clínica afasta pacientes de alto ticket?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a crença de que esconder valores gera curiosidade, explicando como a transparência sobre faixas de investimento ou condições de parcelamento filtra curiosos e atrai quem realmente tem capacidade financeira.",
+        "score": 9.4
+      },
+      {
+        "topic": "O que o algoritmo do Google Maps faz quando duas bancas de advocacia disputam a mesma palavra-chave no mesmo bairro",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Desmonta o funcionamento do ranking local do Google, mostrando como raio de distância, histórico de interação, perfil completo e velocidade de resposta pesam mais na decisão do algoritmo do que apenas pagar por anúncios.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que um empresário precisa trocar de assessoria jurídica urgente após receber uma intimação em um final de semana",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Desenvolve uma situação hipotética de decisão sob estresse para demonstrar ao dono de escritório como a clareza nos canais de plantão e a fácil localização na busca orgânica fazem a banca ser a escolhida.",
+        "score": 9.3
+      },
+      {
+        "topic": "Cobrar consulta jurídica na primeira conversa online ou oferecer 15 minutos de triagem gratuita?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara os dois modelos de captação inicial para escritórios cíveis e trabalhistas, mostrando em qual tipo de tese a triagem rápida qualifica melhor o contrato de honorários de êxito sem banalizar o trabalho.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como estimar a área útil do telhado e a viabilidade solar de um galpão industrial em 5 minutos usando o Google Earth",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para o empresário ou integrador medir a metragem do telhado e a orientação solar via satélite antes de mandar uma equipe técnica ao local, economizando tempo no orçamento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Novos tetos de subsídio na conta de luz: o que clínicas e indústrias com alto consumo de climatização precisam renegociar este mês",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz as últimas decisões regulatórias de Tarifas e Subsídios de energia para a realidade de estabelecimentos com contas altas de ar-condicionado, ensinando o gestor a avaliar se é hora de migrar de tarifa ou investir em geração própria.",
+        "score": 9
+      },
+      {
+        "topic": "Pare de vender apenas 'economia na conta de luz' e comece a vender blindagem contra inflação energética para empresas",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende a tese de que focar só no percentual de desconto atrai clientes focados em preço baixo, enquanto posicionar a energia solar como proteção patrimonial fecha projetos corporativos de maior ticket.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-e11b4c33",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/e11b4c33/story-01.jpg",
+        "out/e11b4c33/story-02.jpg",
+        "out/e11b4c33/story-03.jpg",
+        "out/e11b4c33/story-04.jpg",
+        "out/e11b4c33/story-05.jpg"
+      ]
+    },
+    "messageId": 351
   }
 ]
