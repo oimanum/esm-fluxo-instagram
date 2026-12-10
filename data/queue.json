@@ -4886,5 +4886,150 @@
       ]
     },
     "messageId": 365
+  },
+  {
+    "id": "813b4d95",
+    "topic": "Resumos por Inteligência Artificial no topo das buscas do Google: o que muda para as informações do seu negócio local",
+    "angle": "Traduz o avanço dos resumos gerados por IA nas buscas e ensina como estruturar dados de contato, FAQs e serviços no ambiente digital para garantir que sua empresa seja a fonte citada.",
+    "pillar": "noticia",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "MUDANÇA NO GOOGLE",
+      "hook": "Quer receber **mais agendamentos**? O novo Google responde direto.",
+      "script": "Agora a inteligência artificial do Google mostra horários e serviços sem o cliente abrir sites. Para sua empresa ser recomendada, suas informações de contato e serviços precisam estar organizadas. Coloque no seu endereço digital perguntas frequentes bem explicadas e respostas diretas. Um site bem estruturado pela ESM Web entrega tudo mastigado para o buscador e direciona o cliente pronto para seu WhatsApp.",
+      "caption": "O Google passou a exibir resumos gerados por inteligência artificial no topo das pesquisas locais.\n\nIsso significa que o seu cliente muitas vezes encontra a resposta que precisa antes mesmo de clicar em qualquer link. Se as informações do seu negócio não estiverem estruturadas do jeito certo na internet, a IA do Google pode recomendar o seu concorrente ou exibir dados desatualizados da sua empresa.\n\nPara garantir que o seu negócio seja a fonte oficial citada nesses resumos, faça o seguinte hoje:\n\n1. Organize suas dúvidas frequentes: crie respostas diretas sobre formas de pagamento, horários, localização e agendamento.\n2. Detalhe seus serviços: evite nomes genéricos. Descreva exatamente o que você oferece e para quem serve.\n3. Padronize contatos: mantenha telefone, endereço e horário exatamente iguais em todos os canais digitais.\n\nQuando o buscador entende seu conteúdo com clareza, sua marca ganha destaque nas buscas.\n\nPara transformar essas buscas em atendimento de fato, a ESM Web desenvolve sites e sistemas sob medida, com estrutura limpa e integração direta ao seu WhatsApp para você não perder oportunidades.\n\nClique no link da bio e fale com a gente.",
+      "hashtags": [
+        "#negociolocal",
+        "googlemeunegocio",
+        "seo",
+        "atendimento",
+        "esmweb"
+      ],
+      "cta": "Chame a ESM Web no **WhatsApp**",
+      "visuals": [
+        {
+          "type": "search",
+          "query": "horario de atendimento clinica"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Endereço padronizado",
+            "Telefone e WhatsApp",
+            "Horários atualizados"
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Quais serviços vocês oferecem?",
+          "who": "Cliente"
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Vi no Google e quero agendar."
+            },
+            {
+              "who": "voce",
+              "text": "Olá! Vamos confirmar seu horário."
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/813b4d95/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-10T03:02:11.901Z",
+    "alternatives": [
+      {
+        "topic": "O que a LGPD exige na captação e armazenamento de fotos de avaliação física e anamnese na estética",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Orientações práticas mostrando por que guardar fotos de pacientes no rolo da câmera do celular da clínica ou em nuvens pessoais viola leis de dados sensíveis, e qual é o fluxo seguro de armazenamento.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que um potencial cliente enviou mensagem no WhatsApp do seu escritório numa sexta-feira às 20h: o que ele encontra até segunda-feira?",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Cenário hipotético que contrapõe o silêncio total ou uma mensagem automática passiva com um fluxo interativo de triagem e pré-agendamento que retém o contato durante o final de semana.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como checar em 2 minutos se a proposta de energia solar do seu concorrente está prometendo uma geração técnica impossível",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo usando simuladores de radiação oficiais gratuitos (como CRESESB ou PVGIS) para desmascarar promessas irrealistas e defender suas propostas comerciais com dados técnicos inquestionáveis.",
+        "score": 9.2
+      },
+      {
+        "topic": "Checklist de confiança técnica: 5 itens indispensáveis na página de vendas da sua empresa de energia solar",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Autoavaliação rápida para conferir se a página transmite segurança a clientes industriais e comerciais (marcas de inversores, detalhes de homologação, certificações NR, cases em kWh e termos claros de garantia).",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro ao cadastrar a localização no Google Meu Negócio que faz o paciente parar na rua de trás da sua clínica",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica como o pino gerado automaticamente pelo CEP costuma indicar a fachada oposta ou portaria de carga, e ensina como ajustar as coordenadas exatas da entrada de pedestres para evitar desistências no trânsito.",
+        "score": 9.1
+      },
+      {
+        "topic": "Pare de publicar artigos acadêmicos no site da clínica se o seu objetivo é agendar consultas",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende que textos em linguagem médica puramente acadêmica afastam o paciente leigo que busca entender sintomas e soluções, explicando como adaptar a comunicação sem perder o rigor profissional.",
+        "score": 9.1
+      },
+      {
+        "topic": "Site institucional completo vs. Landing Page de serviço único: qual escolher para a fase atual do seu escritório?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara quando investir em uma estrutura ampla de autoridade jurídica para clientes institucionais/indicação versus quando criar páginas focadas e diretas para campanhas de captação pontual no Google.",
+        "score": 9
+      },
+      {
+        "topic": "Por que orçamentos quentes ficam soterrados no seu WhatsApp e como organizar a fila de atendimento por prioridade",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Mostra os bastidores do fluxo de conversas no WhatsApp Business e como a falta de rotulagem e filtros de transição faz clientes prontos para comprar esperarem enquanto dúvidas genéricas são respondidas.",
+        "score": 8.9
+      },
+      {
+        "topic": "Mito ou verdade: usar nomes genéricos de procedimentos no site traz mais clientes de estética do que naming específico de tratamentos",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Desmistifica a ideia de focar apenas em termos saturados e genéricos, demonstrando por que buscas locais por queixas específicas do cliente convertem melhor no motor de busca.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-813b4d95",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/813b4d95/story-01.jpg",
+        "out/813b4d95/story-02.jpg",
+        "out/813b4d95/story-03.jpg",
+        "out/813b4d95/story-04.jpg",
+        "out/813b4d95/story-05.jpg"
+      ]
+    },
+    "messageId": 373
   }
 ]
