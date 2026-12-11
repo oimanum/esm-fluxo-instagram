@@ -5144,5 +5144,145 @@
       ]
     },
     "messageId": 381
+  },
+  {
+    "id": "e42979cd",
+    "topic": "O que o algoritmo do Google Maps faz quando duas empresas locais têm a mesma nota e o mesmo número de avaliações",
+    "angle": "Revela os critérios de desempate não divulgados do mapa (frequência de novos comentários, termos específicos presentes no texto das respostas e taxa de conclusão de perfil) para o negócio subir no ranking organicamente.",
+    "pillar": "bastidor",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "ALGORITMO DO MAPA",
+      "hook": "Como **receber mais agendamentos** empatado em avaliações com seu concorrente?",
+      "script": "O Google usa critérios de desempate invisíveis para decidir quem fica no topo. Ele analisa a frequência de novos comentários e os termos nas suas respostas. Além disso, ter o perfil totalmente preenchido faz sua empresa subir primeiro. Para transformar essa visibilidade em contatos reais, seu perfil precisa mandar o cliente para um site rápido com WhatsApp integrado.",
+      "caption": "Duas empresas locais com avaliações semelhantes não aparecem na mesma posição. O algoritmo do Google Maps utiliza critérios de desempate para definir quem recebe o clique.\n\nA primeira regra é a frequência. Um comentário recente pesa mais para a relevância do que avaliações antigas acumuladas.\n\nA segunda é o texto das respostas. Responder o cliente usando os termos do seu serviço ajuda o mecanismo a entender o que você oferece.\n\nA terceira é a conclusão do perfil. Cadastros com horários, fotos e informações completas têm preferência na exibição.\n\nPorém, aparecer no mapa é só a primeira etapa. Quando o cliente clica no seu perfil, precisa encontrar um destino rápido para agendar ou tirar dúvidas.\n\nUm site sob medida da ESM Web conecta a busca no Google a uma página eficiente com WhatsApp e agendamento integrado, transformando visitantes em contatos reais.",
+      "hashtags": [
+        "#negociolocal",
+        "#googlemaps",
+        "#seo-local",
+        "#esmweb",
+        "#presencadigital"
+      ],
+      "cta": "**Toque no link da bio** e fale conosco",
+      "visuals": [
+        {
+          "type": "map",
+          "name": "Sua Empresa",
+          "label": "Busca Local"
+        },
+        {
+          "type": "funnel",
+          "steps": [
+            "Pesquisa",
+            "Visita",
+            "Contato"
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Perfil completo",
+            "Topo do mapa",
+            "Mais cliques"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 0
+        }
+      ]
+    },
+    "media": [
+      "out/e42979cd/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-11T02:54:50.944Z",
+    "alternatives": [
+      {
+        "topic": "WhatsApp Business registrado no número fixo da clínica vs no celular corporativo: qual protege melhor sua base de pacientes?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a gestão centralizada via número fixo/API com a operação via chip móvel na recepção, mostrando qual opção evita a perda do histórico de conversas e impede que funcionários levem contatos ao se desligarem.",
+        "score": 9.5
+      },
+      {
+        "topic": "Passo a passo para consultar a autenticidade de lotes de injetáveis no portal da Anvisa antes de receber a vigilância",
+        "pillar": "tutorial",
+        "niche": "estética",
+        "angle": "O dono da clínica aprende a verificar a numeração de registro e lote dos insumos direto no sistema público Datavisa em 3 minutos, garantindo rastreabilidade contra fraudes de fornecedores e proteção em fiscalizações sanitárias.",
+        "score": 9.4
+      },
+      {
+        "topic": "Mito ou verdade: informar a faixa de valor da consulta na primeira mensagem do WhatsApp afasta os pacientes?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a ideia de que esconder o preço força o agendamento e demonstra como apresentar a faixa de investimento ancorada na proposta de valor qualifica o atendimento e poupa horas da recepção com contatos sem perfil.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de aceitar agendamento de procedimentos na sua clínica sem cobrar taxa de reserva",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que a cobrança de um sinal prévio (descontado do valor final) reduz o no-show a zero e filtra clientes curiosos, ensinando a scriptar essa exigência de forma profissional sem perder vendas na recepção.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro no cálculo do Fator de Simultaneidade que faz o cliente de energia solar achar que a conta veio errada no primeiro mês",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Explica como ignorar a curva de consumo instantâneo versus geração gera insatisfação com a fatura mínima e mostra a forma exata de alinhar essa expectativa na proposta comercial para zerar reclamações pós-instalação.",
+        "score": 9.2
+      },
+      {
+        "topic": "LGPD no WhatsApp da advocacia: sua equipe pode enviar mensagem para um contato de lead que não fala com o escritório há 6 meses?",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Esclarece os limites entre legítimo interesse e consentimento prévio segundo as diretrizes de proteção de dados e provimentos da OAB, ensinando o protocolo seguro para reengajar contatos antigos sem arriscar denúncias.",
+        "score": 9.1
+      },
+      {
+        "topic": "Meta amplia assistentes de IA para WhatsApp de PMEs: como preparar a base de respostas da sua empresa hoje",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz a nova funcionalidade de automação por IA da Meta em ações práticas: como estruturar o FAQ de serviços, horários e políticas do negócio para que os assistentes automáticos respondam com precisão sem inventar dados.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de validade do contrato digital: 4 itens para garantir que a assinatura do seu cliente não seja anulada na Justiça",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Uma autoavaliação rápida para o advogado conferir se a plataforma de assinatura eletrônica usada coleta IP, carimbo do tempo e hash de integridade exigidos pela MP 2.200-2 para resistir a impugnações judiciais.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine este cenário: sua empresa fecha um projeto solar, mas a distribuidora atrasa o parecer de acesso em 90 dias",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Ilustra o gargalo operacional hipotético causado por atrasos da concessionária local e ensina quais cláusulas de tolerância e prazos condicionais incluir na proposta técnica para evitar rescisões contratuais e multas.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-e42979cd",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/e42979cd/story-01.jpg",
+        "out/e42979cd/story-02.jpg",
+        "out/e42979cd/story-03.jpg",
+        "out/e42979cd/story-04.jpg",
+        "out/e42979cd/story-05.jpg"
+      ]
+    },
+    "messageId": 389
   }
 ]
