@@ -5284,5 +5284,138 @@
       ]
     },
     "messageId": 389
+  },
+  {
+    "id": "872b86c8",
+    "topic": "O que acontece nos 2 segundos entre a dor do paciente e os 3 primeiros resultados que o Google exibe",
+    "angle": "Explica de forma simples os critérios do algoritmo de busca local (distância, termos no título, volume de interações recentes e consistência do endereço) para o dono entender por que concorrentes com estruturas menores aparecem primeiro.",
+    "pillar": "bastidor",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "BUSCA LOCAL",
+      "hook": "Por que uma clínica menor **recebe mais agendamentos** no Google?",
+      "script": "Quando o paciente busca por consulta urgente, o algoritmo avalia a distância e a consistência do seu endereço. Ele cruza os termos do seu perfil com as interações recentes de quem chamou no WhatsApp. Se a sua ficha falhar ou o site demorar, o concorrente fica com a vaga. Uma estrutura digital integrada com agendamento online garante que sua clínica receba esse paciente na hora da busca.",
+      "caption": "Você tem um consultório estruturado, mas percebe que clínicas menores aparecem antes de você nas pesquisas locais?\n\nO algoritmo do Google não mede o tamanho da sua recepção. Ele avalia critérios diretos em instantes:\n\n1. Consistência do endereço: se o seu endereço varia entre redes sociais e mapas, o buscador perde a confiança.\n2. Termos no título: a especialidade exata precisa estar visível no seu perfil de atendimento.\n3. Volume de interações: quanto mais pessoas clicam para chamar no WhatsApp ou pedir rotas recente, mais relevante sua clínica se torna.\n4. Velocidade de resposta: segundo estudo do Google, 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar.\n\nSe o seu consultório não facilita a vida do paciente no momento exato em que ele sente dor, a consulta vai para o concorrente.\n\nPara transformar essa demanda em consultas confirmadas, sua clínica precisa de um site sob medida feito pela ESM Web, com agendamento online e WhatsApp integrado diretamente ao seu atendimento.\n\nSalve este post para revisar as informações da sua clínica e envie para quem administra seu consultório",
+      "hashtags": [
+        "#gestaodeclinicas",
+        "#marketingmedico",
+        "#medicina",
+        "#consultoriomedico",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio",
+      "visuals": [
+        {
+          "type": "search",
+          "query": "consulta medica perto de mim"
+        },
+        {
+          "type": "map",
+          "name": "Sua clínica",
+          "label": "ENDEREÇO E PERFIL"
+        },
+        {
+          "type": "loading",
+          "label": "Carregando…",
+          "outcome": "Paciente desiste"
+        },
+        {
+          "type": "site",
+          "niche": 0
+        }
+      ]
+    },
+    "media": [
+      "out/872b86c8/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-11T05:52:54.322Z",
+    "alternatives": [
+      {
+        "topic": "Prisão por toxina falsificada: como provar a procedência dos seus injetáveis na internet antes do paciente desconfiar",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Diante das operações recentes contra insumos falsificados em clínicas, o dono aprende a estruturar a exibição de selos de rastreabilidade, registro na Anvisa e notas fiscais no site e destaques do Instagram para gerar autoridade imediata.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de comprar listas de leads jurídicos: por que essa prática queima o nome do escritório e traz processos ineficazes",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende uma posição contrária à compra de contatos vazados ou bases frias de processos, explicando como a abordagem não solicitada fere a ética profissional, gera baixíssima conversão e destrói a reputação que uma captação por busca ativa no Google constrói.",
+        "score": 9.3
+      },
+      {
+        "topic": "Checklist de 4 pontos na proposta comercial de energia solar para evitar que o cliente use seu orçamento para barganhar",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Autoavaliação direta da proposta comercial enviada ao cliente para incluir garantia de rendimento, estudo financeiro de payback e detalhamento técnico, impedindo que o cliente compare o serviço apenas pelo menor preço do kWp.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que um paciente desmarca um procedimento estético de alto valor 10 minutos antes do horário agendado",
+        "pillar": "cenario",
+        "niche": "estética",
+        "angle": "Apresenta um cenário hipotético comum de prejuízo por faltas e ensina a implementar uma política clara de sinal prévio no agendamento online e confirmação automatizada sem criar atrito com novos clientes.",
+        "score": 9.3
+      },
+      {
+        "topic": "WhatsApp Business manual vs Atendimento Automatizado com IA: qual é o momento exato de fazer a transição?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara os prós e contras de manter o atendimento 100% humano via celular versus implementar automações com IA para triagem de leads, mostrando quando a automação perde conversão por falta de empatia e quando o atendimento manual se torna um gargalo operacional.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro na página 'Quem Somos' do escritório que faz o cliente corporativo fechar com o concorrente",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Identifica a falha comum de focar a apresentação institucional apenas em títulos acadêmicos genéricos sem expor os problemas de negócios já resolvidos, e ensina a reestruturar o texto para focar nas dores do cliente.",
+        "score": 9.2
+      },
+      {
+        "topic": "Coleta de dados de saúde no WhatsApp: o que a LGPD exige da sua clínica na primeira conversa de agendamento",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Orientações claras sobre o tratamento de dados sensíveis (histórico médico e exames) coletados no atendimento inicial por mensagem, mostrando como incluir termos de consentimento simples para evitar penalidades legais.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como configurar a área de cobertura no perfil do Google para não atender chamado fora de viabilidade técnica",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático no painel do Google Meu Negócio para limitar a exibição da empresa apenas às cidades ou raio em km viáveis para instalação, reduzindo orçamentos perdidos e aumentando a relevância regional.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: anunciar no Google Ads só traz resultado se você investir milhares de reais por mês?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Derruba o mito de que o tráfego pago de busca exige verbas gigantescas, demonstrando como a segmentação exata por termos de intenção de compra na cidade permite gerar orçamentos qualificados com orçamentos enxutos.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-872b86c8",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/872b86c8/story-01.jpg",
+        "out/872b86c8/story-02.jpg",
+        "out/872b86c8/story-03.jpg",
+        "out/872b86c8/story-04.jpg",
+        "out/872b86c8/story-05.jpg"
+      ]
+    },
+    "messageId": 397
   }
 ]
