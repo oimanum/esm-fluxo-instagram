@@ -5031,5 +5031,118 @@
       ]
     },
     "messageId": 373
+  },
+  {
+    "id": "7800d6cd",
+    "topic": "Pare de prometer 'até 95% de economia' na proposta comercial de energia solar",
+    "angle": "Defende que prometer o percentual máximo gera insatisfação pós-venda devido às taxas de distribuição, e mostra como apresentar o ROI baseado no payback real para fechar contratos mais seguros.",
+    "pillar": "opiniao",
+    "niche": "energia solar",
+    "format": "post",
+    "post": {
+      "label": "ERRO NA PROPOSTA",
+      "hook": "Pare de prometer **economia máxima** na proposta de energia solar",
+      "script": "Uma página com calculadora sob medida alinha o payback real e traz clientes prontos para fechar sem reclamações no pós-venda.",
+      "caption": "Prometer uma redução drástica na conta de luz para fechar a venda parece o caminho mais fácil. Só que a conta chega depois.\n\nQuando a fatura do cliente vem com as taxas de distribuição e o custo de disponibilidade da concessionária, o sentimento dele não é de alívio. É de insatisfação. Isso gera chamados irritados no pós-venda, trava novas indicações e prejudica a reputação da sua empresa na região.\n\nPara fechar contratos mais seguros, ajuste a apresentação da sua proposta:\n\n- Considere os custos de distribuição e tarifas da rede desde a primeira explicação.\n- Mostre o retorno baseado no payback real, apresentando prazos concretos para o investimento se pagar.\n- Explique claramente como a cobrança mínima funciona na prática para evitar surpresas na primeira fatura pós-instalação.\n\nO cliente prefere transparência no contrato do que promessa irreal na apresentação.\n\nPara apresentar essa clareza logo no primeiro contato, a sua empresa precisa de uma estrutura digital eficiente. Com uma página sob medida desenvolvida pela ESM Web, seu cliente simula o investimento com dados realistas, tira dúvidas sobre o payback e chega ao seu atendimento via WhatsApp preparado para fechar negócio com total segurança.\n\nClique no link da bio e fale com a ESM Web.",
+      "hashtags": [
+        "#energiasolar",
+        "#integradorsolar",
+        "#fotovoltaico",
+        "#propostasolar",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio e **fale com a ESM Web**"
+    },
+    "media": [
+      "out/7800d6cd/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-11T02:32:50.929Z",
+    "alternatives": [
+      {
+        "topic": "Botão de WhatsApp direto no anúncio ou página de pré-qualificação: qual traz o cliente que realmente contrata o escritório?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o envio direto para o WhatsApp (alto volume de curiosos e sobrecarga da recepção) contra uma página simples de triagem que filtra o caso antes da conversa.",
+        "score": 9.4
+      },
+      {
+        "topic": "Como o Google decide qual escritório mostrar quando o cliente pesquisa 'advogado perto de mim'?",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Revela os 3 fatores do algoritmo local (proximidade, consistência de dados NAP e autoridade do perfil) para o advogado entender por que concorrentes menores aparecem antes no mapa.",
+        "score": 9.3
+      },
+      {
+        "topic": "A apreensão de lotes falsificados de Botox acendeu o alerta: como provar a procedência dos seus produtos sem parecer defensivo?",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Ensina como criar um destaque fixo ou QR code de rastreabilidade do produto no consultório e no site, transformando a checagem de lote em selo de segurança que valoriza o atendimento.",
+        "score": 9.2
+      },
+      {
+        "topic": "Imagine que um paciente de alto ticket precisa agendar uma consulta urgente enquanto você está em atendimento presencial",
+        "pillar": "cenario",
+        "niche": "clínicas e consultórios",
+        "angle": "Apresenta a situação hipotética em que o paciente com urgência chama no WhatsApp e recebe uma resposta automática genérica de 24 horas, mostrando como ajustar um fluxo simples de triagem com agendamento online.",
+        "score": 9.2
+      },
+      {
+        "topic": "Enviar felicitações e ofertas no WhatsApp de pacientes antigos sem autorização pode gerar sanções da LGPD?",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Esclarece as exigências da LGPD para uso do banco de dados da clínica, mostrando como incluir o consentimento de contato na ficha inicial de forma simples e legal.",
+        "score": 9.1
+      },
+      {
+        "topic": "Passo a passo para configurar as categorias ocultas do Google Meu Negócio e parar de receber orçamento fora do seu perfil de projeto",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Guia prático para ajustar subcategorias e filtros de serviços no perfil do Google, garantindo que a empresa seja encontrada por quem busca projetos residenciais de grande porte ou comerciais.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 4 itens antes de publicar qualquer vídeo gravado dentro da sala de atendimento da sua clínica",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Lista rápida de checagem para o dono conferir se a gravação expõe prontuários de outros pacientes, embalagens sem rótulo, insumos fora da regra da Vigilância ou reflexos indevidos.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou verdade: fazer posts todos os dias no Instagram faz o site da sua empresa subir no Google?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica a ideia de que engajamento em rede social impacta o ranqueamento orgânico do site, explicando a diferença entre métricas de atenção e motores de busca para o dono investir onde traz retorno.",
+        "score": 8.9
+      },
+      {
+        "topic": "O pin do Google Maps no lugar errado ou horário desatualizado no feriado: o erro silencioso que faz o cliente dar meia-volta",
+        "pillar": "erros",
+        "niche": "negócio local em geral",
+        "angle": "Mostra como a falta de sincronia no endereço e horários especiais gera avaliações negativas e perda imediata de vendas, com o passo a passo para corrigir a localização exata.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-7800d6cd",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/7800d6cd/story-01.jpg",
+        "out/7800d6cd/story-02.jpg",
+        "out/7800d6cd/story-03.jpg",
+        "out/7800d6cd/story-04.jpg",
+        "out/7800d6cd/story-05.jpg"
+      ]
+    },
+    "messageId": 381
   }
 ]
