@@ -5675,5 +5675,142 @@
       ]
     },
     "messageId": 413
+  },
+  {
+    "id": "cc05427c",
+    "topic": "Por dentro do algoritmo: por que o vídeo de procedimento atrai curiosos de longe, mas a foto da sua recepção atrai quem agenda?",
+    "angle": "Explica a diferença no comportamento do consumidor local: vídeos impressionantes de procedimentos viralizam para espectadores de outros estados, enquanto imagens reais da estrutura física e da higiene do espaço geram a segurança necessária para quem mora na cidade agendar.",
+    "pillar": "bastidor",
+    "niche": "estética",
+    "format": "reel",
+    "post": {
+      "label": "COMPORTAMENTO LOCAL",
+      "hook": "Vídeo de procedimento **não traz paciente** da sua cidade.",
+      "script": "Vídeos impressionantes de agulhas viralizam para curiosos do Brasil inteiro. Mas o paciente local quer ver a higiene da sua recepção e a organização da sala. É a segurança da estrutura física que faz a pessoa decidir agendar. Para transformar essa confiança em consulta, sua estética precisa de um site profissional com agendamento direto no WhatsApp.",
+      "caption": "Você já reparou que vídeos de procedimentos estéticos ganham milhares de visualizações, mas quase nenhum agendamento real?\n\nO algoritmo das redes entrega conteúdo visual impactante para pessoas do país inteiro. O problema é que um curioso a mil quilômetros de distância não vai fazer um preenchimento na sua clínica.\n\nQuem mora na sua cidade decide agendar por outro motivo: **segurança**.\n\nAntes de marcar um horário, a paciente local quer saber:\n- O espaço é limpo e bem cuidado?\n- A recepção transmite profissionalismo?\n- Como funciona o atendimento?\n\nExibir fotos reais da sua estrutura, do lavabo higienizado e da maca preparada gera a confiança necessária para ela dar o próximo passo.\n\n**Como converter essa confiança em consulta:**\nNão adianta passar credibilidade no conteúdo e perder a paciente na hora do contato. Sua estética precisa de um site sob medida feito pela ESM Web, com apresentação da clínica, página leve e agendamento direto no WhatsApp para fechar a consulta em segundos.\n\nChame no WhatsApp pelo link da bio e ajuste seu atendimento.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#clinicadeestetica",
+        "#gestaodeclinicas",
+        "#marketingmedico",
+        "#esmweb"
+      ],
+      "cta": "Chame no WhatsApp para **estruturar sua agenda**",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "Nossa, que procedimento incrível!",
+          "who": "Curioso de fora"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Recepção limpa",
+            "Biossegurança",
+            "Maca higienizada"
+          ]
+        },
+        {
+          "type": "map",
+          "name": "Sua Clínica Estética",
+          "label": "Na sua cidade"
+        },
+        {
+          "type": "site",
+          "niche": 2
+        }
+      ]
+    },
+    "media": [
+      "out/cc05427c/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-12T05:53:32.029Z",
+    "alternatives": [
+      {
+        "topic": "Fiscalização apreende insumos falsificados em clínicas: qual documentação de rastreabilidade você precisa guardar hoje?",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Diante das recentes operações policiais e da Vigilância Sanitária contra botox adulterado, ensina quais notas fiscais, termos de rastreabilidade do lote e comprovantes de compra de distribuidores oficiais precisam estar guardados e visíveis para evitar interdição em fiscalizações surpresa.",
+        "score": 9.3
+      },
+      {
+        "topic": "Checklist pós-venda solar: 4 mensagens automáticas pelo WhatsApp que evitam cancelamentos durante a homologação",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Uma lista de verificação com a régua de comunicação que a empresa deve enviar ao cliente durante o período passivo de parecer de acesso e vistoria da concessionária de energia, reduzindo pedidos de distrato por ansiedade.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de colocar 'Atendimento 24h' no perfil do seu escritório se a sua equipe responde depois de 30 minutos",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Critica a prática de prometer disponibilidade ininterrupta sem ter plantão real de advogados, explicando como a expectativa frustrada de um cliente com urgência jurídica faz ele abandonar o contato imediata e procurar o concorrente.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como testar se o botão do seu WhatsApp no site está perdendo contatos sem você saber (passo a passo de 2 minutos no celular)",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Ensina o proprietário a testar o link wa.me em navegadores internos de redes sociais (como o in-app browser do Instagram e Safari anônimo), identificando bloqueios de scripts e links quebrados que impedem o cliente de enviar a primeira mensagem.",
+        "score": 9.1
+      },
+      {
+        "topic": "Uso de logotipo de clientes corporativos no site do escritório: o que a OAB e o direito autoral exigem",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Orienta sobre a exibição das marcas de empresas atendidas na aba 'Clientes' da página do escritório, explicando a necessidade de autorização prévia por escrito e os limites éticos estipulados pelo Código de Ética da OAB para evitar acusações de captação indevida.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que seu paciente ideal trocou de convênio para particular: o que ele encontra no Google quando busca seu nome com a palavra 'valor'?",
+        "pillar": "cenario",
+        "niche": "clínicas e consultórios",
+        "angle": "Apresenta um cenário hipotético em que um paciente recorrente decide pagar consulta particular mas quer entender como funciona a política de reembolso antes do contato. Mostra como a falta de uma página explicativa sobre reembolso médico faz a clínica perder o agendamento.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou verdade: ter um tour 360º no Google Meu Negócio ajuda a clínica a conseguir mais agendamentos?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Desmistifica o impacto do tour virtual no ranking do Maps. Explica que a ferramenta não altera a posição de busca diretamente, mas aumenta o tempo de retenção na ficha e passa segurança de biossegurança ao paciente inseguro.",
+        "score": 9
+      },
+      {
+        "topic": "Proposta técnica em PDF ou página web interativa: qual o momento certo de usar cada uma na venda solar?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara o impacto de enviar propostas em PDF estático (ideal para validação formal por e-mails de diretores/compras) versus páginas web interativas com simuladores (ideal para decisão rápida da família via WhatsApp), mostrando quando cada formato acelera o fechamento do contrato.",
+        "score": 8.9
+      },
+      {
+        "topic": "O erro de deixar o e-mail institucional exposto em texto simples no rodapé do seu site",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Explica como robôs de varredura capturam endereços de e-mail em texto puro no site dos escritórios para lotar a caixa da recepção com phishing e spam de golpistas, e ensina a correção técnica usando formulários protegidos por captcha ou código obfuscado.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-cc05427c",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/cc05427c/story-01.jpg",
+        "out/cc05427c/story-02.jpg",
+        "out/cc05427c/story-03.jpg",
+        "out/cc05427c/story-04.jpg",
+        "out/cc05427c/story-05.jpg"
+      ]
+    },
+    "messageId": 421
   }
 ]
