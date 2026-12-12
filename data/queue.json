@@ -5530,5 +5530,150 @@
       ]
     },
     "messageId": 405
+  },
+  {
+    "id": "f1f874cb",
+    "topic": "O que o algoritmo do Google faz quando o paciente pesquisa 'especialista em prótese perto de mim'",
+    "angle": "Explica em linguagem simples a engenharia por trás do resultado: o peso da distância física, a coerência do endereço na web e a palavra-chave no texto da página local, esclarecendo por que nem sempre a maior clínica aparece primeiro.",
+    "pillar": "bastidor",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "BUSCA LOCAL",
+      "hook": "Quer **atrair mais pacientes** de prótese sem gastar fortunas em anúncios?",
+      "script": "Quando o paciente busca por prótese perto dele, o Google analisa três critérios. Ele mede a distância física, a coerência do seu endereço na web e o texto da página. A maior clínica perde espaço se o endereço estiver confuso ou sem o termo do tratamento. Uma página local da ESM Web organiza seus dados para o Google e ativa o agendamento no WhatsApp.",
+      "caption": "Quando um paciente pesquisa por \"especialista em prótese perto de mim\", a maior clínica da cidade nem sempre aparece em primeiro lugar.\n\nO Google prioriza a resposta mais exata e confiável para quem está buscando. Ele analisa:\n\n1. Distância física: a proximidade real entre o celular do paciente e o seu consultório.\n2. Coerência de dados (NAP): nome, endereço e telefone idênticos no seu site, mapa e redes sociais.\n3. Relevância da página: se a sua página explica claramente o tratamento de prótese com termos que o paciente usa.\n\nSe o seu endereço estiver diferente em cada lugar ou o seu site não citar o serviço específico, o robô do Google escolhe o concorrente.\n\nAlém da presença local, a velocidade da página é decisiva. 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar (fonte: Google, 2016).\n\nPara garantir que o paciente encontre sua clínica e consiga agendar sem travar, a ESM Web desenvolve sites sob medida com páginas locais otimizadas, carregamento rápido e botão de WhatsApp integrado.\n\nSalve este post para revisar as informações do seu consultório hoje mesmo.",
+      "hashtags": [
+        "#gestaodeclinicas",
+        " #odontologia",
+        " #marketingmedico",
+        " #esmweb",
+        " #sitesparaclinicas"
+      ],
+      "cta": "**Fale com a ESM Web** pelo link da bio",
+      "visuals": [
+        {
+          "type": "search",
+          "query": "especialista em prótese perto de mim"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Distância física",
+            "Endereço padronizado",
+            "Termo do tratamento"
+          ]
+        },
+        {
+          "type": "map",
+          "name": "Sua empresa",
+          "label": "Aberto agora"
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Olá! Quero agendar prótese."
+            },
+            {
+              "who": "voce",
+              "text": "Olá! Vamos marcar sua avaliação."
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/f1f874cb/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-12T02:52:26.131Z",
+    "alternatives": [
+      {
+        "topic": "Notícia sobre apreensão de botox falsificado: como provar a procedência dos seus produtos em fiscalizações surpresa",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Com base nas recentes operações da Vigilância e Polícia contra insumos adulterados, o post ensina o protocolo interno para guardar lote, nota fiscal e termo de Rastreabilidade na ficha do cliente, evitando interdições da clínica.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de usar 'atendimento humanizado e personalizado' na apresentação do seu escritório de advocacia",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que clichês genéricos não geram autoridade e ensina a substituir termos batidos por provas concretas no site e perfil (tempo médio de resposta, atualização quinzenal do processo, transparência de etapas).",
+        "score": 9.3
+      },
+      {
+        "topic": "LGPD no balcão da clínica: o que a recepção PODE e NÃO PODE solicitar antes da primeira consulta",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Orientações claras sobre o uso de dados sensíveis da saúde. Mostra o que exige consentimento assinado e o que é excesso de informação (como profissão de parentes ou dados financeiros desnecessários), prevenindo penalidades.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro de cadastrar o mesmo número de telefone fixo em duas unidades no Google Meu Negócio",
+        "pillar": "erros",
+        "niche": "negócio local em geral",
+        "angle": "Mostra o erro pouco percebido de duplicar o contato telefônico ao abrir uma filial, a consequência direta (suspensão automática da ficha pelo algoritmo por suspeita de duplicidade) e como corrigir usando extensões adequadas.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como criar a resposta automática de triagem no WhatsApp Business para filtrar curiosos e priorizar orçamentos quentes",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para configurar etiquetas e menus de 3 perguntas (tipo de telhado, valor médio da conta e cidade) direto no app Business, organizando o fluxo antes do contato humano.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que o fundador do seu maior cliente corporativo falece e os novos herdeiros resolvem auditar todos os fornecedores jurídicos",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Cenário hipotético que demonstra a vulnerabilidade de escritórios dependentes apenas da relação pessoal com o antigo dono, mostrando como ter uma presença digital sólida e organizada institucionalmente protege a permanência dos contratos.",
+        "score": 9.1
+      },
+      {
+        "topic": "WhatsApp Pessoal da recepção vs WhatsApp Business com API Oficial: quando vale a pena fazer a transição?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara perdas de histórico na saída de funcionários, requisitos da LGPD para dados de pacientes e velocidade de confirmação de consultas, orientando o momento exato de mudar a estrutura.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist da proposta comercial de Energia Solar: 5 detalhes visuais que impedem o cliente de ir ao concorrente",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Autoavaliação rápida do PDF de orçamento enviado ao cliente (destaque de garantias, prazo de instalação, foto real do time e comparativo de retorno financeiro) para conferir em 3 minutos antes do disparo.",
+        "score": 8.9
+      },
+      {
+        "topic": "Mito ou verdade: o sufixo do seu domínio (.com.br, .com ou .med.br) altera o posicionamento do site no Google?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Derruba o mito de que a terminação do endereço na web garante topo de buscas e explica o que realmente impacta o ranqueamento local (conteúdo, autoridade do domínio e velocidade da página).",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-f1f874cb",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/f1f874cb/story-01.jpg",
+        "out/f1f874cb/story-02.jpg",
+        "out/f1f874cb/story-03.jpg",
+        "out/f1f874cb/story-04.jpg",
+        "out/f1f874cb/story-05.jpg"
+      ]
+    },
+    "messageId": 413
   }
 ]
