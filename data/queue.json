@@ -5417,5 +5417,118 @@
       ]
     },
     "messageId": 397
+  },
+  {
+    "id": "95978fbe",
+    "topic": "Uso de depoimentos de pacientes em vídeo: o que as novas resoluções do CFM e CFO liberam e o que continua proibido",
+    "angle": "Explica os limites exatos impostos pelos conselhos de medicina e odontologia sobre uso de depoimentos, autorização de imagem e promessas de resultado, ensinando como coletar prova social sem arriscar sanções éticas.",
+    "pillar": "regras",
+    "niche": "clínicas e consultórios",
+    "format": "post",
+    "post": {
+      "label": "ALERTA ÉTICO",
+      "hook": "Vídeo de paciente pode **suspender o perfil da sua clínica**?",
+      "script": "Centralize a captação de pacientes em um site próprio com agendamento seguro e sem expor a sua clínica a punições éticas.",
+      "caption": "Publicar relatos em vídeo de quem passa pela sua clínica atrai a atenção de novos pacientes, mas descumprir as orientações éticas pode trazer sérias complicações para o seu registro profissional.\n\nO QUE PODE:\nMostrar a estrutura do consultório, publicar vídeos explicativos sobre tratamentos e usar relatos focados na experiência do atendimento, desde que o paciente assine previamente um termo formal de autorização de uso de imagem e de dados.\n\nO QUE CONTINUA PROIBIDO:\nUtilizar a fala do paciente para prometer eficácia total, sugerir garantias sobre a evolução da saúde ou usar imagens de forma sensacionalista.\n\nCOMO PROTEGER SEU CONSULTÓRIO:\nFoque em educar o público sobre as etapas dos procedimentos em vez de focar na promessa do resultado final. Como as normas regulatórias passam por atualizações, confirme sempre as regras vigentes diretamente com o seu conselho de classe ou assessoria jurídica.\n\nPara transformar a atenção do público em agendamentos reais com total segurança, sua clínica precisa de um site sob medida. Uma página oficial transmite credibilidade imediata, organiza a apresentação dos seus serviços dentro da ética e direciona o paciente direto para o agendamento no WhatsApp.",
+      "hashtags": [
+        "#marketingmedico",
+        "#publicidademedica",
+        "#gestaodeclinicas",
+        "#odontologia",
+        "#esmweb"
+      ],
+      "cta": "Clique no **link da bio** para falar conosco"
+    },
+    "media": [
+      "out/95978fbe/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-12T02:23:35.831Z",
+    "alternatives": [
+      {
+        "topic": "Pare de publicar resumos legislativos e artigos do Código Civil no feed do seu escritório",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende com argumentos práticos por que posts puramente acadêmicos atraem outros advogados em vez de clientes pagantes, e mostra como reestruturar a pauta focando na resolução de problemas do cliente final.",
+        "score": 9.5
+      },
+      {
+        "topic": "Checklist da proposta comercial solar: 5 itens técnicos indispensáveis que evitam que o cliente peça desconto",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Lista curta de checagem para propostas de energia solar (garantia de degradação, plano de O&M, taxa de desempenho e projeção tarifária) que sustentam o valor cobrado e protegem a margem de lucro.",
+        "score": 9.4
+      },
+      {
+        "topic": "Como configurar Respostas Rápidas no WhatsApp Business para filtrar casos fora da sua área em 30 segundos",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Passo a passo prático para criar atalhos e respostas estruturadas de triagem no WhatsApp Business, permitindo identificar se o lead tem o perfil correto antes de gastar tempo da equipe jurídica.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro de não incluir o tempo de recuperação na explicação da harmonização facial",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Revela como omitir o tempo de pós-procedimento na comunicação inicial gera desistências na fase final ou clientes insatisfeitas. Ensina a alinhar expectativas na página ou conversa para qualificar o atendimento.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que o volume de cliques nos seus anúncios continua alto, mas os contatos no WhatsApp caíram pela metade",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Apresenta uma hipótese comum de queda repentina na conversão e ensina o dono a diagnosticar rapidamente o problema no próprio negócio (link quebrado, lentidão de carregamento, API desconectada ou falha na recepção).",
+        "score": 9.3
+      },
+      {
+        "topic": "Proposta Comercial em PDF por WhatsApp vs Link de Proposta Interativa na Web: qual fecha mais contratos corporativos?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara a proposta estática em PDF contra páginas de proposta online para projetos comerciais e industriais. Mostra como o formato web permite rastrear quando o tomador de decisão leu a análise de payback e retornos.",
+        "score": 9.2
+      },
+      {
+        "topic": "O que acontece na cabeça do cliente quando ele vê uma agenda online com horários vagos demais",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica a psicologia da percepção de valor entre escassez e disponibilidade na escolha de profissionais de saúde, ensinando a configurar os blocos de horários na agenda digital para passar credibilidade.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: pausar seus anúncios nos finais de semana economiza verba sem perder clientes?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Derruba a crença de que serviços locais devem desligar campanhas no sábado e domingo, explicando como o comportamento de pesquisa e planejamento nos dias de folga impacta as conversões do início da semana.",
+        "score": 9.2
+      },
+      {
+        "topic": "CADE investiga Meta por travar ferramentas de IA no WhatsApp: o que muda se você usa automação hoje?",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz a investigação antitruste do CADE sobre restrições da Meta no WhatsApp em ações práticas: mostra os riscos de depender 100% de automações nativas e por que a empresa precisa manter sua base de dados e CRM independentes.",
+        "score": 9.1
+      }
+    ],
+    "release": {
+      "tag": "post-95978fbe",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/95978fbe/story-01.jpg",
+        "out/95978fbe/story-02.jpg",
+        "out/95978fbe/story-03.jpg",
+        "out/95978fbe/story-04.jpg",
+        "out/95978fbe/story-05.jpg"
+      ]
+    },
+    "messageId": 405
   }
 ]
