@@ -5894,7 +5894,7 @@
     "media": [
       "out/a123d52d/reel.mp4"
     ],
-    "status": "pending",
+    "status": "sem_resposta",
     "createdAt": "2026-12-13T01:06:53.860Z",
     "alternatives": [
       {
