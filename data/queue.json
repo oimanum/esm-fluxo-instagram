@@ -5812,5 +5812,175 @@
       ]
     },
     "messageId": 421
+  },
+  {
+    "id": "a123d52d",
+    "topic": "Imagine que um concorrente direto abriu uma unidade a 500 metros do seu estabelecimento e começou a anunciar no Google hoje",
+    "angle": "Apresenta um cenário hipotético de acirramento de concorrência local para ensinar o dono a auditar seu tempo de resposta no WhatsApp, fotos reais do espaço e clareza da proposta antes de perder clientes da região.",
+    "pillar": "cenario",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "CONCORRÊNCIA LOCAL",
+      "hook": "Imagine: um concorrente abriu ao lado para **levar seus agendamentos**.",
+      "script": "Imagine: um concorrente abriu ao lado para levar seus agendamentos. Para não perder clientes da região, faça três testes hoje. Mande uma mensagem para o seu WhatsApp e meça a demora. Veja se as fotos do espaço são reais e a proposta é direta. Se o atendimento demorar, o cliente chama o vizinho. A ESM Web cria sites com WhatsApp integrado para capturar cada contato.",
+      "caption": "O que você faz quando um concorrente direto abre perto do seu estabelecimento e começa a anunciar na região?\n\nAntes de se desesperar, faça uma auditoria rápida na sua recepção digital:\n\n1. Tempo de resposta no WhatsApp: mande uma mensagem de teste. Se demorar para responder, o cliente já chamou outro local.\n2. Fotos reais da estrutura: imagens genéricas passam insegurança. Mostre a fachada e o espaço interno real.\n3. Clareza na proposta: quem entra na sua página precisa entender o seu diferencial em poucos segundos.\n\nSe o seu atendimento demora ou a apresentação do espaço não passa confiança, você perde público local antes mesmo de conversar.\n\nA ESM Web desenvolve sites sob medida com integração ao WhatsApp e estrutura de conversão para o seu negócio não perder nenhum cliente da região.\n\nToque no link da bio e **fale com a ESM Web** no WhatsApp",
+      "hashtags": [
+        "#negociolocal",
+        "#atendimentoaocliente",
+        "#marketinglocal",
+        "#esmweb",
+        "#gestaodenegocios"
+      ],
+      "cta": "Toque no link da bio e **fale com a ESM Web** no WhatsApp",
+      "visuals": [
+        {
+          "type": "map",
+          "name": "Concorrente próximo",
+          "label": "NOVO ANÚNCIO NO GOOGLE"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Tempo no WhatsApp",
+            "Fotos do espaço",
+            "Clareza da oferta"
+          ]
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Olá! Tem horário hoje?"
+            },
+            {
+              "who": "voce",
+              "text": "Aguarde um momento..."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Como é o espaço por dentro?",
+          "who": "Cliente da região"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Sua empresa",
+            "items": [
+              "Demora no whats",
+              "Sem fotos reais"
+            ]
+          },
+          "right": {
+            "title": "Concorrente",
+            "items": [
+              "Resposta rápida",
+              "Fotos do local"
+            ]
+          }
+        },
+        {
+          "type": "notification",
+          "items": [
+            "Novo contato no WhatsApp",
+            "Cliente da sua região"
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/a123d52d/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-13T01:06:53.860Z",
+    "alternatives": [
+      {
+        "topic": "O erro silencioso de não incluir um botão de remarcação rápida na mensagem de confirmação de consulta da sua clínica",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Mostra por que mensagens rígidas de confirmação geram 'ghosting' e faltas não avisadas, e ensina como reestruturar o texto do WhatsApp para facilitar a reagenda imediata e manter a ocupação do consultório.",
+        "score": 9.5
+      },
+      {
+        "topic": "Notícia de apreensão de toxina botulínica falsificada: como auditar a procedência do lote dos seus produtos antes de aplicar na cliente?",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Explica a recentíssima fiscalização sobre insumos estéticos falsificados e ensina o passo a passo para o dono auditar o registro Anvisa e o lote direto no portal do fabricante, garantindo segurança jurídica e a confiança da cliente.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de vender pacotes de '10 sessões' na sua página e comece a apresentar protocolos focados no problema da cliente",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que vender sessões avulsas transforma a clínica em commodity e ensina como estruturar a oferta digital em formato de solução de dor, aumentando a conversão e o valor percebido sem dar descontos.",
+        "score": 9.3
+      },
+      {
+        "topic": "Telemedicina e atendimento digital: o que o CFM exige que esteja visível no rodapé e na apresentação da sua clínica",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Detalha as exigências éticas médicas sobre exibição de CRM, RQE do responsável técnico, canal de privacidade de dados e termos de atendimento remoto para evitar denúncias ou sanções do conselho.",
+        "score": 9.3
+      },
+      {
+        "topic": "Passo a passo para testar se a calculadora de economia no site da sua empresa de energia solar trava no celular do cliente",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Guia prático para o próprio dono simular um orçamento em uma conexão 3G/4G no celular, identificar campos de formulário que travam o teclado e corrigir o fluxo sem precisar contratar programador imediatamente.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: ter o 'cadeado de segurança' (SSL) no site da clínica garante que os dados dos pacientes estão protegidos?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Derruba o mito de que o certificado HTTPS básico protege contra vazamentos de prontuário ou WhatsApp, explicando a diferença entre criptografia de navegação e proteção de dados internos na prática.",
+        "score": 9.2
+      },
+      {
+        "topic": "E-mail institucional vs. WhatsApp Business: em qual etapa da captação do escritório de advocacia cada um deve ser usado?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o uso do WhatsApp para o primeiro contato rápido com a formalização por e-mail para envio de propostas e termos, mostrando como essa divisão reduz desistências e previne disputas sobre o escopo do serviço.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de 5 minutos: o formulário de contato do seu escritório atende à LGPD ao coletar relatos de novos casos?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Uma autoavaliação rápida para o advogado conferir se a caixa de entrada do site possui o termo de consentimento correto para dados sensíveis e o aviso de privacidade antes do cliente enviar os detalhes do processo.",
+        "score": 9.1
+      },
+      {
+        "topic": "O que acontece por dentro quando um cliente pesquisa por 'instalação de energia solar residencial' na sua cidade no fim do mês",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Desmistifica como o robô do Google avalia a proximidade geográfica, atualizações da página e velocidade de resposta para decidir quais 3 empresas de energia solar recebem o clique quando as contas de luz da região chegam.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-a123d52d",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/a123d52d/story-01.jpg",
+        "out/a123d52d/story-02.jpg",
+        "out/a123d52d/story-03.jpg",
+        "out/a123d52d/story-04.jpg",
+        "out/a123d52d/story-05.jpg"
+      ]
+    },
+    "messageId": 429
   }
 ]
