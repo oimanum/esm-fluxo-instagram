@@ -5982,5 +5982,162 @@
       ]
     },
     "messageId": 429
+  },
+  {
+    "id": "5b6203b9",
+    "topic": "Por que concorrentes aparecem no topo do Google quando um cliente pesquisa exatamente o NOME do seu negócio?",
+    "angle": "Explica o funcionamento dos leilões de anúncios de termos de marca no Google e mostra como o dono pode proteger o próprio nome para não perder o cliente que já estava procurando por ele.",
+    "pillar": "bastidor",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "LEILÃO DE MARCA",
+      "hook": "Seu concorrente pode estar **roubando agendamentos** usando o nome da sua empresa.",
+      "script": "No Google, qualquer empresa pode pagar para aparecer quando alguém digita o seu nome. Isso acontece porque o leilão de anúncios permite comprar palavras de marcas concorrentes. Para não perder quem já procura por você, crie uma campanha protegendo seu próprio termo. Além disso, ter um site próprio com botão direto para seu WhatsApp garante o atendimento imediato.",
+      "caption": "Se um cliente digita exatamente o nome da sua clínica ou escritório no Google, quem aparece em primeiro lugar?\n\nMuitos donos de negócio se surpreendem ao ver o concorrente no topo da página. Isso não é um erro do sistema: no leilão de anúncios do Google, qualquer empresa pode dar lances em palavras-chave com o nome da sua marca.\n\nQuando o cliente digita o seu nome, ele já tomou a decisão de compra. Se o seu concorrente aparece antes e oferece um caminho mais fácil, esse atendimento é perdido em segundos.\n\nComo resolver isso hoje:\n\n1. **Faça o teste no Google:** Pesquise o nome da sua empresa na aba anônima e veja se há anúncios de terceiros acima do seu perfil.\n2. **Proteja sua marca:** Crie uma campanha simples de anúncios focada exclusivamente na palavra-chave do seu próprio nome. Como a relevância da sua marca para você é maior, o custo por clique costuma ser baixíssimo.\n3. **Facilite o contato:** Não adiantar estar no topo se a página demora para carregar ou não leva o cliente direto ao agendamento.\n\nNa ESM Web, nós criamos sites de alta conversão integrados ao seu WhatsApp para garantir que o cliente que pesquisou por você conclua o agendamento no mesmo instante.\n\nToque no link da bio e fale conosco para estruturar a presença da sua empresa no Google.",
+      "hashtags": [
+        "#negociolocal",
+        "#googleads",
+        "#atendimento",
+        "#posicionamento",
+        "#esmweb"
+      ],
+      "cta": "Fale com a ESM Web pelo **link da bio** para proteger a sua marca",
+      "visuals": [
+        {
+          "type": "search",
+          "query": "Nome da sua empresa"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Sem site",
+            "items": [
+              "Não aparece no Google",
+              "Passa pouca confiança"
+            ]
+          },
+          "right": {
+            "title": "Com site",
+            "items": [
+              "Aparece no Google",
+              "Passa confiança"
+            ]
+          }
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Pesquisar marca",
+            "Ativar campanha",
+            "Proteger topo"
+          ]
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Quero agendar um horário"
+            },
+            {
+              "who": "voce",
+              "text": "Claro! Vamos confirmar agora."
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/5b6203b9/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-13T01:35:27.703Z",
+    "alternatives": [
+      {
+        "topic": "Toxina botulínica falsificada no mercado: a comprovação de origem que a sua clínica deve ter e como expor isso ao paciente",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Orienta sobre as exigências de rastreabilidade (lote, nota e Anvisa) após casos recentes de apreensão e ensina como transformar a procedência dos produtos em argumento visual de segurança na recepção e no site.",
+        "score": 9.4
+      },
+      {
+        "topic": "Imagine que um empresário precisa de assessoria tributária e abre 3 sites de escritórios da cidade ao mesmo tempo",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Apresenta o cenário hipotético de comparação em abas no navegador para detalhar os elementos visuais e institucionais que fazem o contratante decidir qual escritório chamar nos primeiros 10 segundos de leitura.",
+        "score": 9.4
+      },
+      {
+        "topic": "Agendamento online direto no sistema vs. Botão que chama no WhatsApp: quando usar cada um na clínica?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a taxa de conversão e o comparecimento de pacientes em consultas preventivas/rotina (melhor agendamento automático) contra procedimentos particulares de ticket alto (melhor atendimento humano prévio).",
+        "score": 9.3
+      },
+      {
+        "topic": "Como cadastrar sua integradora de energia solar nas ferramentas de mapas para receber orçamentos da sua própria cidade",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para configurar o perfil da integradora no Google Negócio especificando categorias de engenharia fotovoltaica e área de cobertura local, evitando ser ignorado em buscas comerciais e de galpões industriais da região.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro de esconder o valor da consulta de avaliação no atendimento do WhatsApp",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Mostra a consequência de fazer o cliente perguntar três vezes o preço antes de responder (gerando desistência) e ensina o script de ancoragem de valor que justifica o custo da avaliação na primeira resposta.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: patrocinar posts no Instagram traz o mesmo resultado que anunciar no Google Ads para escritórios de advocacia?",
+        "pillar": "mitos",
+        "niche": "advocacia",
+        "angle": "Desmistifica a ideia de que o botão 'Impulsionar' gera contratos jurídicos, explicando a diferença prática entre criar desejo em quem está rolando o feed e capturar a intenção de quem precisa de um advogado agora.",
+        "score": 9.1
+      },
+      {
+        "topic": "Pare de enviar propostas comerciais em PDF de 20 páginas para clientes de energia solar residencial",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende que arquivos extensos e cheios de termos técnicos confundem o comprador e atrasam o fechamento, apresentando a estrutura de um resumo executivo visual de uma página focado em garantia e tempo de retorno do investimento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Cade investiga restrições da Meta no WhatsApp: o que isso muda para o uso de robôs de atendimento no seu negócio",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Explica a investigação recente sobre o uso de IAs no WhatsApp e orienta o dono sobre por que ele não deve depender 100% de automações proprietárias e como manter um canal direto e seguro com o cliente.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 5 pontos na recepção para tirar fotos que transmitem autoridade na ficha do Google",
+        "pillar": "checklist",
+        "niche": "clínicas e consultórios",
+        "angle": "Lista de verificação rápida para o profissional de saúde avaliar iluminação, organização visual, jalecos, sinalização e elementos de biossegurança antes de postar as fotos do espaço físico na internet.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-5b6203b9",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/5b6203b9/story-01.jpg",
+        "out/5b6203b9/story-02.jpg",
+        "out/5b6203b9/story-03.jpg",
+        "out/5b6203b9/story-04.jpg",
+        "out/5b6203b9/story-05.jpg"
+      ]
+    },
+    "messageId": 437
   }
 ]
