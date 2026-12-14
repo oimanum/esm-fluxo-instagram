@@ -6558,5 +6558,141 @@
       ]
     },
     "messageId": 460
+  },
+  {
+    "id": "d7c90e32",
+    "topic": "O que muda na lei sobre a expiração dos créditos de energia solar acumulados pelo seu cliente em 60 meses",
+    "angle": "Explica o impacto da regra de validade de 5 anos dos créditos de GD e mostra como a integradora deve estruturar o pós-venda para alertar o cliente sobre o uso do excedente, gerando confiança e novos projetos de expansão.",
+    "pillar": "noticia",
+    "niche": "energia solar",
+    "format": "reel",
+    "post": {
+      "label": "PÓS-VENDA SOLAR",
+      "hook": "Seu cliente pode **perder créditos de energia** e você novos projetos.",
+      "script": "Seu cliente pode perder créditos de energia e você novos projetos. Com o prazo final de validade do excedente, muitos consumidores vão perder esse saldo sem saber. A sua integradora pode usar esse alerta para sugerir expansão de painéis e fechar novas vendas. Para organizar esses contatos no automático, você precisa de um site com painel e WhatsApp integrado feito pela ESM Web.",
+      "caption": "Os créditos de energia acumulados pelo seu cliente possuem prazo de validade e começam a expirar. Quem não utilizar o saldo acumulado vai perder esse benefício na conta de luz.\n\nPara a sua integradora, isso representa um risco de insatisfação, mas também uma excelente oportunidade de pós-venda.\n\nAo monitorar a validade dos créditos e avisar o cliente com antecedência, você demonstra cuidado e abre espaço para propor melhorias, como aumento do sistema ou inclusão de novas cargas.\n\nPara estruturar esse atendimento de forma profissional e sem sobrecarregar sua equipe, você precisa de um site com sistema e automação via WhatsApp desenvolvidos sob medida pela ESM Web.\n\nToque no link da bio para criar seu sistema com a ESM Web",
+      "hashtags": [
+        "#energiasolar",
+        "#integradorsolar",
+        "#posvendasolar",
+        "#fotovoltaico",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio para falar conosco",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "Meus créditos vão expirar?",
+          "who": "Cliente"
+        },
+        {
+          "type": "clock",
+          "label": "VALIDADE DOS CRÉDITOS"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Avisar cliente",
+            "Sugerir expansão",
+            "Fechar projeto"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 3
+        }
+      ]
+    },
+    "media": [
+      "out/d7c90e32/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-14T03:47:50.693Z",
+    "alternatives": [
+      {
+        "topic": "O erro de não cadastrar o botão de agendamento direto na ficha do Google Meu Negócio e depender do link da bio",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Revela o atrito invisível de fazer o paciente dar cliques extras para falar com a recepção ao pesquisar no Google Maps e mostra como ativar a funcionalidade de mensagens diretas e links de agendamento na ficha.",
+        "score": 9.4
+      },
+      {
+        "topic": "Perfil Pessoal do Sócio vs. Perfil Institucional do Escritório no Instagram: quando cada um deve receber investimento",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o alcance da autoridade do advogado fundador com a retenção institucional da marca do escritório, orientando quando focar em cada canal sem centralizar toda a operação na figura de um único sócio.",
+        "score": 9.3
+      },
+      {
+        "topic": "Checklist de 4 itens para auditagem da sua sala de espera: o que o cliente repara antes do procedimento",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Oferece um teste rápido de autoavaliação presencial sobre sinalização de credenciamento, acesso a formulários digitais de anamnese, apresentação da equipe e facilidade para deixar uma avaliação online.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de vender 'harmonização padronizada' e foque no alinhamento de expectativas para zerar reclamações judiciais",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que vender procedimentos padronizados de tendência aumenta o descontentamento pós-tratamento. Mostra como adotar uma consulta de alinhamento visual prévio que filtra clientes com expectativas irreais.",
+        "score": 9.1
+      },
+      {
+        "topic": "Como o Google une dados da sua ficha local, menções da sua marca na web e avaliações para definir sua relevância orgânica",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica em linguagem simples os pilares de relevância, distância e proeminência do buscador, demonstrando por que negócios com presença de marca consolidada fora dos anúncios conseguem menor custo por clique.",
+        "score": 9.1
+      },
+      {
+        "topic": "Passo a passo gratuito para testar a velocidade do seu site no PageSpeed Insights e entender o relatório sem ser técnico",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Ensina o proprietário a colocar o link da sua página na ferramenta oficial do Google, analisar as métricas de carregamento no celular (LCP e CLS) e identificar se imagens pesadas estão travando a conversão.",
+        "score": 9
+      },
+      {
+        "topic": "Telemedicina e consultas online: o que a resolução atual exige na confirmação e no armazenamento de dados do paciente",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Clarifica os requisitos legais e de privacidade para atendimentos remotos, incluindo o modelo de consentimento digital informado e a segurança necessária no registro do prontuário para evitar penalidades.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou verdade: anunciar apenas em épocas de conta de luz alta é a melhor estratégia para empresas de energia solar?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Derruba a crença de que a captação de clientes solares deve ser pontual e sazonal, demonstrando como campanhas contínuas de conscientização reduzem o custo de aquisição de projetos comerciais de médio porte.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine que a sua equipe jurídica recebeu uma consulta urgente pelo site às 21h de uma sexta-feira: qual é a automação ética que acolhe o cliente?",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Apresenta a hipótese de um lead qualificado entrando fora do expediente e ensina a configurar uma mensagem de acolhimento automático no WhatsApp que respeita as diretrizes da OAB e agenda o contato para o próximo dia útil.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-d7c90e32",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/d7c90e32/story-01.jpg",
+        "out/d7c90e32/story-02.jpg",
+        "out/d7c90e32/story-03.jpg",
+        "out/d7c90e32/story-04.jpg",
+        "out/d7c90e32/story-05.jpg"
+      ]
+    },
+    "messageId": 468
   }
 ]
