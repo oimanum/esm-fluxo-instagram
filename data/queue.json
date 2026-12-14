@@ -6250,5 +6250,163 @@
       ]
     },
     "messageId": 444
+  },
+  {
+    "id": "1afd161f",
+    "topic": "Por dentro do Google: o que o buscador avalia para decidir qual empresa aparece na 'área de mapas' quando o cliente pesquisa sem digitar o nome do bairro",
+    "angle": "Explica como o algoritmo do Google cruza geolocalização do usuário, completude do perfil, fotos recentes e categorias para definir quem aparece no topo da busca local.",
+    "pillar": "bastidor",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "BUSCA LOCAL NO GOOGLE",
+      "hook": "Sua clínica pode atrair **mais pacientes locais** sem mudar o bairro.",
+      "script": "Sua clínica pode atrair mais pacientes locais sem mudar o bairro. Quando o paciente pesquisa um especialista perto dele, o Google cruza a localização do celular com fotos recentes e perfil atualizado. Se as informações do consultório estão incompletas, o concorrente passa na frente. Um site sob medida com agendamento online transforma essa busca em consultas confirmadas na sua agenda. Chame no WhatsApp pelo link da bio.",
+      "caption": "Quando um paciente pesquisa por um médico ou dentista no Google sem digitar o nome do bairro, o buscador decide quem aparece no topo dos mapas cruzando critérios objetivos:\n\n1. Geolocalização: a proximidade exata entre o celular do paciente e a clínica.\n2. Categoria principal: alinhamento perfeito entre a especialidade e o termo buscado.\n3. Fotos e atualizações: movimentação recente passa sinal de atividade para o algoritmo.\n4. Completude do perfil: ter horários claros e link direto de agendamento.\n\nSe o perfil da clínica fica incompleto, a busca vai para o consultório ao lado.\n\nPara transformar essa visibilidade em consultas reais, sua clínica precisa de um site sob medida com agendamento online e WhatsApp integrado.\n\nFale com a ESM Web pelo link da bio para estruturar seu atendimento.",
+      "hashtags": [
+        "#medicina",
+        "#gestaodeclinicas",
+        "#marketingmedico",
+        "#esmweb",
+        "#buscalocal"
+      ],
+      "cta": "Chame no **WhatsApp pelo link da bio**",
+      "visuals": [
+        {
+          "type": "map",
+          "name": "Sua Clínica",
+          "label": "Pacientes no bairro"
+        },
+        {
+          "type": "search",
+          "query": "medico especialista perto de mim"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Perfil incompleto",
+            "items": [
+              "Sem fotos",
+              "Sem site"
+            ]
+          },
+          "right": {
+            "title": "Perfil completo",
+            "items": [
+              "Fotos recentes",
+              "Site ativo"
+            ]
+          }
+        },
+        {
+          "type": "site",
+          "niche": 0
+        },
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Oi, vocês atendem hoje?"
+            },
+            {
+              "who": "voce",
+              "text": "Atendemos! Qual horário?"
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/1afd161f/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-14T00:47:20.040Z",
+    "alternatives": [
+      {
+        "topic": "Como testar a velocidade do seu site no PageSpeed Insights em 1 minuto e descobrir por que os clientes desistem antes da página carregar",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Um passo a passo prático para o dono colar a URL no Google PageSpeed Insights, entender os índices de carregamento no celular sem jargão técnico e identificar imagens pesadas para corrigir hoje.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de colocar o preço de procedimentos estéticos em banners de feed se você quer atrair clientes de ticket alto",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que divulgar preços em artes do Instagram commoditiza a clínica e atrai leilão de ofertas, demonstrando por que focar em valor e direcionar para uma consulta privada constrói autoridade de alto padrão.",
+        "score": 9.3
+      },
+      {
+        "topic": "O aumento da taxa do Fio B para 75% na energia solar: como readequar o cálculo do Payback na sua proposta comercial",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Explica a mudança regulatória no percentual de compensação do Fio B e ensina os integradores a ajustarem a apresentação do payback financeiro na proposta para evitar que o cliente se sinta enganado quando a conta chegar.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: responder avaliações do Google repetindo palavras-chave do seu serviço ajuda a subir no ranking?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica a ideia de que fazer 'palavra-chave forçada' nas respostas do Google melhora o SEO local, e ensina a estrutura correta de resposta que gera prova social e passa credibilidade ao novo visitante.",
+        "score": 9.2
+      },
+      {
+        "topic": "Uso de base de contatos no WhatsApp e LGPD na advocacia: o que você precisa colher de consentimento antes de enviar mensagens ativas a antigos clientes",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Orienta de forma simples sobre as normas da LGPD ao reativar contatos antigos via WhatsApp Business no escritório de advocacia, evitando sanções e denúncias por spam não solicitado.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de 5 minutos: o seu perfil do Google Meu Negócio está otimizado para as áreas de atuação certas do seu escritório?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista rápida de verificação para sócios avaliarem categorias primárias e secundárias, descrição de serviços e raio de atendimento no Google para garantir que clientes qualificados os encontrem.",
+        "score": 9.1
+      },
+      {
+        "topic": "Link na bio do Instagram vs. Página Própria de Agendamento: quando utilizar cada um para não perder clientes no caminho?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara o uso de agregadores de links estilo Linktree contra páginas exclusivas de conversão, ensinando em qual momento cada opção funciona e onde a clínica perde agendamentos por excesso de cliques.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine que um cliente comercial pediu orçamento para você e mais duas integradoras de energia solar no mesmo dia: qual proposta ele abre primeiro?",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Apresenta a hipótese de um cliente avaliando um PDF técnico de 30 páginas versus uma landing page de proposta interativa e objetiva, mostrando como a clareza na apresentação define o fechamento do contrato.",
+        "score": 9
+      },
+      {
+        "topic": "O erro de colocar a localização do estabelecimento apenas em texto no rodapé do site em vez de um mapa interativo",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Mostra o erro pouco percebido de obrigar o cliente mobile a copiar e colar o endereço manualmente para achar a clínica, e ensina como aplicar botões diretos de Waze e Google Maps próximos às chamadas de ação.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-1afd161f",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/1afd161f/story-01.jpg",
+        "out/1afd161f/story-02.jpg",
+        "out/1afd161f/story-03.jpg",
+        "out/1afd161f/story-04.jpg",
+        "out/1afd161f/story-05.jpg"
+      ]
+    },
+    "messageId": 452
   }
 ]
