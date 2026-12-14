@@ -6408,5 +6408,155 @@
       ]
     },
     "messageId": 452
+  },
+  {
+    "id": "ab2d2bad",
+    "topic": "Checklist de 5 minutos: o perfil da sua clínica no Instagram está pronto para transformar visitante em agendamento?",
+    "angle": "Lista rápida de verificação que cobre endereço, botão de contato direto, áreas atendidas e destaques essenciais para garantir que um visitante encontre tudo o que precisa para marcar consulta.",
+    "pillar": "checklist",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "CHECKLIST DA CLÍNICA",
+      "hook": "Seu perfil do Instagram pode **atrair mais agendamentos** corrigindo quatro pontos.",
+      "script": "Primeiro, o botão de contato vai direto para o WhatsApp do agendamento? Segundo, o endereço e os bairros atendidos estão claros na bio? Terceiro, os destaques mostram tratamentos, convênios e como funciona a consulta? Se o paciente precisa perguntar o básico, ele procura outro consultório. Um site próprio integrado ao seu WhatsApp garante agendamento fácil e imediato.",
+      "caption": "Checklist rápido para a bio do seu consultório:\n\n1. Botão de WhatsApp direto: Evite links quebrados ou intermediários. O paciente quer falar com a recepção em um toque.\n\n2. Localização e área de atendimento: Deixe claro o bairro e a cidade. Quem busca consulta médica valoriza o acesso fácil.\n\n3. Destaque de Convênios e Particular: Informe quais planos são aceitos e como funciona o atendimento particular para evitar perguntas repetitivas.\n\n4. Destaque de Especialidades: Liste os principais procedimentos e tratamentos realizados na clínica.\n\n5. Destaque \"Primeira Consulta\": Mostre como funciona o fluxo de agendamento e o preparo necessário.\n\nSe o visitante precisa enviar mensagem para descobrir onde fica a clínica ou quais tratamentos você oferece, a chance dele fechar a aba e procurar outro profissional é alta.\n\nTer um perfil organizado ajuda, mas depender só do Instagram limita seu atendimento. Um site sob medida para sua clínica organiza os procedimentos, tira dúvidas frequentes e direciona o paciente diretamente para o agendamento online ou WhatsApp da equipe.\n\nToque no link da bio para estruturar a presença digital da sua clínica.",
+      "hashtags": [
+        "#gestaodeclinicas",
+        "#consultoriomedico",
+        "#agendamentomedico",
+        "#marketingmedico",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio e **fale com a gente**",
+      "visuals": [
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Quero agendar consulta"
+            },
+            {
+              "who": "voce",
+              "text": "Horários disponíveis hoje"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "name": "Clínica Saúde",
+          "label": "Endereço visível na bio"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Tratamentos",
+            "Convênios",
+            "Como agendar"
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "Onde fica essa clínica?",
+          "who": "Paciente"
+        },
+        {
+          "type": "site",
+          "niche": 0
+        }
+      ]
+    },
+    "media": [
+      "out/ab2d2bad/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-14T01:21:50.262Z",
+    "alternatives": [
+      {
+        "topic": "A mudança no Fio B da energia solar: o que alterar hoje no cálculo da proposta para evitar clientes insatisfeitos",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Explica o avanço gradual da cobrança do Fio B na compensação de energia solar e ensina como ajustar o demonstrativo de payback na proposta comercial para que o cliente não se sinta enganado nos anos seguintes.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro de usar o nome técnico do procedimento em vez da dor da paciente no botão de agendamento",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Mostra como usar termos difíceis ou marcas comerciais nos botões da landing page derruba conversões e ensina a substituir pela solução desejada pela paciente.",
+        "score": 9.3
+      },
+      {
+        "topic": "Divulgação de descontos e pacotes promocionais: o que os conselhos e a fiscalização proíbem na comunicação pública",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Explica em linguagem simples quais formatos de promoção ou 'combos' ferem as regras éticas do setor estético e como oferecer condições especiais de forma privada no atendimento.",
+        "score": 9.2
+      },
+      {
+        "topic": "Por dentro do orçamento: por que o cliente compara sua proposta de energia solar com a mais barata e como desarmar a objeção",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Revela como o cliente leigo analisa propostas concorrentes e ensina a estruturar a apresentação comercial destacando garantias, qualidade dos inversores e suporte pós-instalação.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como configurar a mensagem automática do WhatsApp Business do escritório para qualificar casos sem parecer frio",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Passo a passo prático para criar um fluxo de saudação simples que coleta a área jurídica e a urgência do cliente antes do primeiro atendimento humano, economizando tempo da equipe.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que seu escritório foi indicado, mas o cliente resolveu pesquisar os nomes dos sócios no Google antes de ligar",
+        "pillar": "cenario",
+        "niche": "advocacia",
+        "angle": "Apresenta a hipótese de um cliente em potencial buscando a reputação digital dos advogados e indica quais pontos da presença institucional devem estar atualizados para transmitir autoridade.",
+        "score": 9
+      },
+      {
+        "topic": "Pare de depender apenas de um agregador de links genérico na bio do seu perfil comercial",
+        "pillar": "opiniao",
+        "niche": "negócio local em geral",
+        "angle": "Defende por que usar listas genéricas de botões na bio transmite amadorismo para serviços de alto valor e explica por que direcionar o cliente para uma página com domínio próprio aumenta o fechamento de vendas.",
+        "score": 9
+      },
+      {
+        "topic": "Confirmar consulta por ligação telefônica ou por mensagem com botão de confirmação no WhatsApp?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a taxa de resposta e o custo de tempo da recepção em ambos os métodos, mostrando quando o envio automatizado no WhatsApp reduz faltas de forma mais eficiente.",
+        "score": 8.9
+      },
+      {
+        "topic": "Mito ou verdade: cadastrar a mesma empresa em duas categorias no Google Meu Negócio prejudica o posicionamento?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Esclarece a diferença entre categoria principal e categorias secundárias no perfil da empresa, ensinando como configurar sem diluir a relevância em buscas locais.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-ab2d2bad",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/ab2d2bad/story-01.jpg",
+        "out/ab2d2bad/story-02.jpg",
+        "out/ab2d2bad/story-03.jpg",
+        "out/ab2d2bad/story-04.jpg",
+        "out/ab2d2bad/story-05.jpg"
+      ]
+    },
+    "messageId": 460
   }
 ]
