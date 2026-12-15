@@ -6694,5 +6694,140 @@
       ]
     },
     "messageId": 468
+  },
+  {
+    "id": "395a6467",
+    "topic": "Imagine que a Vigilância Sanitária bate na sua clínica hoje: quais são os 3 laudos e rastreios de produto que o fiscal vai pedir na recepção?",
+    "angle": "Apresenta a hipótese de uma fiscalização surpresa focada na rastreabilidade de toxinas/preenchedores, ensinando a pasta física ou digital que a gestora precisa deixar pronta na recepção.",
+    "pillar": "cenario",
+    "niche": "estética",
+    "format": "reel",
+    "post": {
+      "label": "FISCALIZAÇÃO NA RECEPÇÃO",
+      "hook": "Imagine: a Vigilância Sanitária **fiscaliza sua clínica** agora.",
+      "script": "O fiscal vai direto na recepção pedir os laudos das toxinas e o rastreio dos preenchedores. Para não ter atendimentos parados, deixe pronta uma pasta com nota fiscal, laudo e lote dos aplicados. Um sistema sob medida da ESM Web organiza fichas e lotes digitais para proteger seus agendamentos.",
+      "caption": "Se a Vigilância Sanitária bater na porta da sua clínica hoje, a recepção está pronta para apresentar a rastreabilidade dos injetáveis em menos de 5 minutos?\n\nEm fiscalizações focadas em harmonização e procedimentos estéticos, o fiscal busca comprovação imediata da origem e do destino de toxinas e preenchedores.\n\nPara não ter atendimentos paralisados, sua equipe precisa ter acessível:\n\n1. **Nota fiscal de compra** com a especificação exata do produto.\n2. **Laudo de liberação do lote** emitido pelo fabricante ou distribuidor.\n3. **Registro de aplicação por paciente**, vinculando o código do lote ao prontuário.\n\nSe a sua equipe depende de papéis espalhados ou planilhas manuais, um documento perdido pode interromper suas consultas do dia.\n\nCom um **sistema sob medida desenvolvido pela ESM Web**, sua clínica centraliza prontuários, controle de lotes e agendamentos em um painel digital seguro e prático.\n\nToque no link da bio e fale com a ESM Web",
+      "hashtags": [
+        "#esteticaavancada",
+        "#gestaodeclinicas",
+        "#biomedicinaestetica",
+        "#harmonizacaofacial",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio e fale com a ESM Web",
+      "visuals": [
+        {
+          "type": "checklist",
+          "items": [
+            "Laudo da toxina",
+            "Lote do preenchedor",
+            "Nota fiscal arquivada"
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Conferir lote",
+            "Anexar laudo",
+            "Salvar no prontuário"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 2
+        }
+      ]
+    },
+    "media": [
+      "out/395a6467/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-15T06:31:17.123Z",
+    "alternatives": [
+      {
+        "topic": "Como verificar em 3 passos se a IA (ChatGPT ou Copilot) está inventando jurisprudência no peticionamento da sua equipe",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Passo a passo prático para o sócio do escritório criar um protocolo simples de checagem interna das citações geradas por IA antes do protocolo judicial, evitando multas por litigância de má-fé.",
+        "score": 9.5
+      },
+      {
+        "topic": "O erro de manter a conta de WhatsApp Business da empresa cadastrada no CPF ou chip do funcionário comercial",
+        "pillar": "erros",
+        "niche": "negócio local em geral",
+        "angle": "Alerta sobre o risco operacional e jurídico de perder a conta, histórico de conversas e base de clientes em um desligamento de funcionário, ensinando o passo a passo para migrar e titularizar no CNPJ.",
+        "score": 9.5
+      },
+      {
+        "topic": "O erro na simulação da tarifa com o aumento do Fio B que está fazendo integradores tomarem processo por quebra de contrato",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Mostra como o cálculo da economia na proposta comercial precisa recalcular a transição do Fio B até 2027, ensinando o dono a ajustar o modelo de proposta para não prometer valor irrealizável.",
+        "score": 9.4
+      },
+      {
+        "topic": "Pare de clicar no botão 'Impulsionar' do Instagram para tentar atrair clientes da sua cidade",
+        "pillar": "opiniao",
+        "niche": "negócio local em geral",
+        "angle": "Explica a diferença entre impulsionar para engajamento e usar o Gerenciador de Anúncios com raio de geolocalização por CEP, mostrando por que o primeiro gasta orçamento sem gerar leads locais.",
+        "score": 9.3
+      },
+      {
+        "topic": "Farmacêutico ou biomédico sem RQE pode se divulgar como 'Especialista em Estética' no Instagram?",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Explica as diretrizes recentes dos conselhos de classe sobre o uso do termo 'especialista' na bio e anúncios, mostrando como ajustar a descrição do perfil para evitar denúncias éticas.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como o Google decide se exibe o botão de ligação direta ou o site da sua clínica quando alguém pesquisa por uma emergência no celular",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Revela os critérios técnicos (horário de funcionamento ativo, extensões de chamada e localização) que fazem o buscador priorizar a ligação direta quando identifica intenção de urgência local.",
+        "score": 9.2
+      },
+      {
+        "topic": "Agendamento online automatizado ou atendimento humano no WhatsApp: qual realmente converte mais para consultas particulares?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara quando a ferramenta de self-booking funciona melhor (consultas de rotina) versus quando a triagem humana é indispensável (procedimentos de alto valor), orientando onde colocar cada botão.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de 4 pontos: o site do seu escritório transmite autoridade para um cliente corporativo ou parece um modelo genérico?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Autoavaliação rápida (foto autoral vs banco de imagens, áreas focadas vs lista com 30 matérias, prova social sem violar OAB) para o sócio identificar se o site afasta contratos de honorários maiores.",
+        "score": 9
+      },
+      {
+        "topic": "Mudança nas exigências de inversor e proteção para conexão de microgeração: o que fazer na proposta e no contrato comercial",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Traduz o impacto das novas exigências técnicas das distribuidoras na aprovação do parecer de acesso, ensinando a incluir cláusulas de adequação técnica para evitar cancelamentos por atraso.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-395a6467",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/395a6467/story-01.jpg",
+        "out/395a6467/story-02.jpg",
+        "out/395a6467/story-03.jpg",
+        "out/395a6467/story-04.jpg",
+        "out/395a6467/story-05.jpg"
+      ]
+    },
+    "messageId": 477
   }
 ]
