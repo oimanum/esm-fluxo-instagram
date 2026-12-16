@@ -6829,5 +6829,154 @@
       ]
     },
     "messageId": 477
+  },
+  {
+    "id": "f0acdccc",
+    "topic": "Como funciona o leilão do Google Ads quando dois concorrentes da mesma cidade disputam a mesma palavra-chave",
+    "angle": "Explica em linguagem simples por que a empresa com o maior lance nem sempre fica em primeiro lugar, destacando a influência da nota de qualidade da página de destino.",
+    "pillar": "bastidor",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "LEILÃO DO GOOGLE",
+      "hook": "Como receber **mais agendamentos** pagando menos por clique no Google?",
+      "script": "O Google escolhe quem aparece no topo avaliando a experiência do visitante. Se sua página demora para abrir, o Google te cobra mais caro por cada clique. Quem tem um site rápido e com WhatsApp integrado ganha o leilão pagando menos. A ESM Web cria sites sob medida para sua empresa converter cliques em clientes.",
+      "caption": "Muitos empresários acreditam que para ficar em primeiro lugar no Google Ads basta colocar o maior valor de lance. Na prática, a conta não é bem assim.\n\nO Google calcula a posição do anúncio multiplicando o valor do seu lance pela nota de qualidade da sua página de destino. Essa nota avalia a velocidade do site, a facilidade de navegação no celular e a clareza das informações.\n\nSe a sua página é lenta, o Google entende que o usuário terá uma péssima experiência. Como consequência, ele penaliza sua empresa cobrando um valor muito mais alto por cada clique para te manter no topo.\n\nSegundo estudo do próprio Google, 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar.\n\nIsso significa que o seu concorrente pode pagar menos por clique e ainda assim aparecer acima de você, simplesmente porque a página dele entrega o que o cliente procura de forma rápida.\n\nPara não rasgar dinheiro nos anúncios, seu negócio precisa de uma estrutura pronta para converter.\n\nA ESM Web desenvolve sites sob medida com carregamento instantâneo, WhatsApp integrado e navegação simplificada para garantir que seu investimento em anúncios traga mais contatos reais.\n\nChame no WhatsApp da bio",
+      "hashtags": [
+        "#googleads",
+        "#negociolocal",
+        "#marketinglocal",
+        "#agendamento",
+        "#esmweb"
+      ],
+      "cta": "Chame no WhatsApp da bio",
+      "visuals": [
+        {
+          "type": "versus",
+          "left": {
+            "title": "Lance Alto",
+            "items": [
+              "Página lenta",
+              "Clique caro"
+            ]
+          },
+          "right": {
+            "title": "Boa Página",
+            "items": [
+              "Topo no Google",
+              "Menos custo"
+            ]
+          }
+        },
+        {
+          "type": "loading",
+          "label": "Carregando…",
+          "outcome": "Cliente saiu"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Abertura rápida",
+            "WhatsApp fácil",
+            "Nota mais alta"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 0
+        }
+      ]
+    },
+    "media": [
+      "out/f0acdccc/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-16T04:17:31.071Z",
+    "alternatives": [
+      {
+        "topic": "O que as regras do CFM determinam sobre o envio de lembretes e informativos em listas de transmissão no WhatsApp",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Esclarece a linha ética entre manter o paciente informado e incorrer em mercantilização da medicina ou invasão de privacidade no uso de aplicativos de mensagem.",
+        "score": 9.1
+      },
+      {
+        "topic": "Como criar uma página simples de status de homologação para o cliente de energia solar acompanhar a vistoria da concessionária",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo para estruturar uma atualização de status no WhatsApp ou no site que reduz o volume de ligações diárias na central cobrando prazos da distribuidora.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de pré-atendimento digital: 4 itens de confirmação no WhatsApp que evitam cancelamentos no dia do procedimento",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Lista rápida de conferência para a recepção validar requisitos prévios do cliente antes do horário marcado, reduzindo a taxa de absenteísmo na clínica.",
+        "score": 9
+      },
+      {
+        "topic": "O erro de vender pacotes estéticos em promoções sem definir o prazo limite de execução no contrato de prestação",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Mostra como a falta de uma cláusula de validade temporal para a realização dos procedimentos gera gargalos na agenda em meses de pico e insatisfação de clientes.",
+        "score": 8.9
+      },
+      {
+        "topic": "Não ofereça agendamento direto na bio do Instagram se a sua clínica não faz confirmação ativa em duas etapas",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende por que liberar horários sem pré-triagem da recepção ou taxa de reserva aumenta o índice de faltas e prejudica o preenchimento da agenda dos médicos.",
+        "score": 8.9
+      },
+      {
+        "topic": "Mito ou verdade: comprar listas de contatos de portais de orçamento é a forma mais barata de fechar projetos solares?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Desmistifica o custo por lead de listas compartilhadas e demonstra por que contatos que não buscaram proativamente a sua empresa têm conversão menor e custo comercial mais alto.",
+        "score": 8.9
+      },
+      {
+        "topic": "Como as mudanças na cobrança do CBS a partir da Reforma Tributária impactam o faturamento de escritórios de advocacia autônomos",
+        "pillar": "noticia",
+        "niche": "advocacia",
+        "angle": "Explica o impacto prático da unificação tributária sobre advogados que atuam como pessoa física e o que ajustar na estrutura cadastral e digital antes da implementação das novas alíquotas.",
+        "score": 8.8
+      },
+      {
+        "topic": "Imagine que um cliente residencial comprou energia solar com outro integrador, o sistema falhou e ele procura sua empresa para resolver",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Apresenta uma situação hipotética de retrofit para ensinar como posicionar a empresa como especialista técnica de manutenção sem desvalorizar o mercado e captar o cliente decepcionado.",
+        "score": 8.8
+      },
+      {
+        "topic": "Página exclusiva para Telemedicina ou para Atendimento Presencial: qual estrutura converter mais agendamentos?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara o comportamento do paciente online versus presencial e orienta em quais especialidades vale a pena separar a comunicação em páginas distintas.",
+        "score": 8.7
+      }
+    ],
+    "release": {
+      "tag": "post-f0acdccc",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/f0acdccc/story-01.jpg",
+        "out/f0acdccc/story-02.jpg",
+        "out/f0acdccc/story-03.jpg",
+        "out/f0acdccc/story-04.jpg",
+        "out/f0acdccc/story-05.jpg"
+      ]
+    },
+    "messageId": 485
   }
 ]
