@@ -6978,5 +6978,118 @@
       ]
     },
     "messageId": 485
+  },
+  {
+    "id": "d19a557d",
+    "topic": "O paciente pediu para apagar as fotos do antes e depois do banco de dados da clínica: o que a LGPD e o Conselho realmente exigem de você?",
+    "angle": "Esclarece a diferença legal entre imagens para prontuário (guarda obrigatória) e imagens para marketing (consentimento revogável), mostrando como atender à solicitação do cliente sem descumprir obrigações fiscais ou normativas.",
+    "pillar": "regras",
+    "niche": "estética",
+    "format": "post",
+    "post": {
+      "label": "O QUE A LGPD EXIGE",
+      "hook": "Paciente pediu para **apagar as fotos** do antes e depois?",
+      "script": "Um sistema sob medida para sua clínica separa imagens de prontuário e marketing sem expor seu negócio a riscos.",
+      "caption": "Se um paciente de estética pedir para apagar as fotos do banco de dados, você sabe exatamente o que deve fazer?\n\nMisturar imagens de marketing com registros do atendimento é um erro comum que gera dor de cabeça. Existe uma diferença clara entre o uso comercial e o histórico da clínica.\n\nA foto do prontuário faz parte da documentação do procedimento. Ela tem guarda obrigatória para segurança do profissional e do paciente, comprovando como o trabalho foi realizado. Essa imagem não deve ser apagada do prontuário.\n\nJá a foto usada no Instagram ou site depende de consentimento. Se o paciente revogar essa autorização, você precisa remover a publicação dos canais de divulgação imediatamente.\n\nPara não ter problemas, mantenha a autorização de uso de imagem organizada e separada da ficha clínica. Lembre-se sempre de confirmar as regras específicas do seu conselho regional e consultar uma assessoria jurídica para validar seus documentos.\n\nPara controlar cadastros, termos e fichas sem depender de papéis ou planilhas confusas, sua clínica precisa de um sistema sob medida. A ESM Web desenvolve plataformas organizadas para centralizar o atendimento da sua clínica de forma segura.\n\nClique no link da bio e fale com a gente pelo WhatsApp.",
+      "hashtags": [
+        "#clinicaestetica",
+        "#esteticaavancada",
+        "#lgpdnaestetica",
+        "#gestaodeclinicas",
+        "#esmweb"
+      ],
+      "cta": "Fale com a ESM Web no **WhatsApp pelo link da bio**"
+    },
+    "media": [
+      "out/d19a557d/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-17T15:45:55.211Z",
+    "alternatives": [
+      {
+        "topic": "O erro silencioso na página de confirmação que faz o cliente faltar ao procedimento agendado",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Aponta a ausência de orientações de acesso e preparo prévio na tela pós-agendamento como causa oculta de absenteísmo, e ensina o que incluir nessa página para garantir o comparecimento na clínica.",
+        "score": 9.5
+      },
+      {
+        "topic": "Sua empresa atende a região inteira, mas só aparece no seu bairro? Como configurar a 'Área de Cobertura' no Google sem ter a conta suspensa",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático no Perfil da Empresa no Google para cadastrar cidades vizinhas de atendimento mantendo as diretrizes do buscador sem arriscar ter a ficha bloqueada.",
+        "score": 9.4
+      },
+      {
+        "topic": "Por dentro da busca: por que o paciente pesquisa pelo incômodo e nunca pelo nome técnico do procedimento",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica o comportamento de pesquisa no Google, mostrando a desconexão entre a linguagem médica e o vocabulário da dor de quem busca, ensinando a ajustar os textos do site para alinhar com o termo exato digitado pelo paciente.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de usar 'Tradição e Excelência' no cabeçalho da sua página de agendamentos",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende que frases institucionais genéricas no topo da landing page fazem o visitante abandonar o site em segundos, demonstrando como substituir termos abstratos pela promessa da solução do problema do paciente.",
+        "score": 9.2
+      },
+      {
+        "topic": "As IAs agora recomendam empresas locais com base em reputação externa: o que mudar na sua presença digital hoje",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Explica como buscadores por Inteligência Artificial usam menções externas e cadastros unificados para dar indicações, e mostra como auditar as informações da sua empresa em diretórios digitais para ser recomendado.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: colocar R$ 50 por dia no Google Ads traz clientes mesmo se o seu site for antigo?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica a ideia de que o tráfego pago funciona independente da página de destino, explicando que o anúncio compra apenas o clique, enquanto a estrutura e a clareza do site são responsáveis por transformar o visitante em contato.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que o seu cliente de energia solar recebeu 3 propostas com marcas de painel idênticas: o que faz ele escolher a sua?",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Simula a comparação que o consumidor faz entre orçamentos técnicos parecidos e mostra como a clareza na explicação do retorno financeiro (payback) e o visual da proposta definem a contratação antes do preço.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 4 minutos: a landing page do seu escritório passa no teste de confiança do cliente corporativo?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Uma lista de verificação rápida com 5 itens fundamentais (velocidade no celular, facilidade para checar OAB dos sócios, certificado de segurança e clareza nas áreas de atuação) para o próprio advogado testar seu site.",
+        "score": 9
+      },
+      {
+        "topic": "Atendimento direto com o advogado ou triagem automatizada na primeira mensagem do WhatsApp?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o impacto na conversão e na percepção de valor entre responder o cliente manualmente ou usar um menu inicial de qualificação jurídica, identificando em quais áreas do Direito cada modelo funciona melhor.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-d19a557d",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/d19a557d/story-01.jpg",
+        "out/d19a557d/story-02.jpg",
+        "out/d19a557d/story-03.jpg",
+        "out/d19a557d/story-04.jpg",
+        "out/d19a557d/story-05.jpg"
+      ]
+    },
+    "messageId": 493
   }
 ]
