@@ -7091,5 +7091,160 @@
       ]
     },
     "messageId": 493
+  },
+  {
+    "id": "4e6ea0fd",
+    "topic": "Imagine este cenário: o WhatsApp da sua empresa cai durante um dia útil com dezenas de orçamentos pendentes",
+    "angle": "Apresenta uma situação hipotética de pane na API ou aplicativo do WhatsApp e entrega o plano de contingência operacional (página de apoio, e-mail e formulário direto) para a empresa não perder vendas enquanto o canal principal estiver fora do ar.",
+    "pillar": "cenario",
+    "niche": "negócio local em geral",
+    "format": "reel",
+    "post": {
+      "label": "PLANO DE CONTINGÊNCIA",
+      "hook": "Imagine: seu WhatsApp cai e **novos contatos ficam travados**.",
+      "script": "Imagine: seu WhatsApp cai e novos contatos ficam travados. Sem um plano B, sua empresa para de receber orçamentos e perde vendas na hora. A saída é ter um formulário direto de emergência e e-mail de apoio sempre visíveis. Um site feito sob medida pela ESM Web mantém esse canal alternativo pronto para captar clientes. Clique no link da bio para proteger suas vendas.",
+      "caption": "Imagine a cena: em uma terça-feira movimentada, a API do WhatsApp passa por uma instabilidade global e sai do ar.\n\nSe sua empresa depende exclusivamente do aplicativo para conversar com potenciais clientes, as mensagens param de chegar e os orçamentos pendentes ficam estagnados.\n\nPara não perder vendas em dias de instabilidade, monte um plano de contingência operacional:\n\n1. Formulário direto de emergência: mantenha um formulário simples em uma página web reserva.\n2. E-mail comercial visível: deixe o e-mail de atendimento em destaque no seu perfil.\n3. Canal alternativo: avise no perfil onde o cliente pode deixar o contato enquanto o chat principal estiver fora do ar.\n\nTer um site próprio feito sob medida pela ESM Web garante essa estrutura completa de captação ativada 24 horas por dia, com formulários integrados para você nunca depender de uma única ferramenta para receber novos contatos.\n\nToque no link da bio e fale com a ESM Web para estruturar o canal digital da sua empresa.",
+      "hashtags": [
+        "#negocioslocais",
+        "#atendimentoaocliente",
+        "#gestaodevendas",
+        "#esmweb",
+        "#siteparaempresas"
+      ],
+      "cta": "Clique no link da bio para falar conosco",
+      "visuals": [
+        {
+          "type": "chat",
+          "msgs": [
+            {
+              "who": "cliente",
+              "text": "Quero um orçamento"
+            },
+            {
+              "who": "voce",
+              "text": "Erro ao enviar..."
+            }
+          ]
+        },
+        {
+          "type": "notification",
+          "items": [
+            "WhatsApp indisponível",
+            "Atendimento parado"
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Formulário no ar",
+            "E-mail de apoio",
+            "Aviso no perfil"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 0
+        },
+        {
+          "type": "funnel",
+          "steps": [
+            "Pesquisa",
+            "Visita",
+            "Contato"
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/4e6ea0fd/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-18T15:43:41.217Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 2 minutos no rodapé do seu site: 4 itens de segurança que a OAB e a LGPD exigem do seu escritório",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Uma lista objetiva de autoavaliação para o advogado checar na própria página se possui os dados obrigatórios de identificação profissional, política de privacidade e termos de contato ativos.",
+        "score": 9.3
+      },
+      {
+        "topic": "Perfil no Jusbrasil ou site institucional próprio: onde o cliente de valor busca validação antes de fechar contrato?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o papel da presença em plataformas terceiras (como Jusbrasil) com a autoridade de um site próprio, mostrando exatamente em qual etapa da decisão o cliente corporativo consulta cada um deles.",
+        "score": 9.2
+      },
+      {
+        "topic": "Por dentro da IA do WhatsApp: como ferramentas de atendimento identificam quem quer agendar hoje e quem só busca preço",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica a lógica de triagem automatizada que analisa a intenção do cliente pelas primeiras palavras digitadas, permitindo priorizar o atendimento humano para contatos de maior probabilidade de fechamento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Pare de passar valor de protocolo estético no WhatsApp antes de fazer uma triagem individualizada",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende com firmeza que precificar tratamentos complexos por mensagem gera leilão de preço e desvaloriza a consulta de avaliação, apresentando a abordagem ideal para transicionar da mensagem para o agendamento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Preço no post ou 'chame no direct': o que a fiscalização e a lei exigem na divulgação de procedimentos estéticos",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Esclarece a legislação do consumidor e orientações dos conselhos sobre exibição de valores em redes sociais, ensinando a alinhar transparência comercial com segurança jurídica.",
+        "score": 9
+      },
+      {
+        "topic": "Crédito rural liberado para usinas solares comunitárias: o que muda na sua abordagem de vendas com produtores do agronegócio",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Traduz as novas diretrizes de financiamento rural para energia solar em argumentos comerciais práticos que a equipe de vendas de energia solar pode usar para fechar projetos maiores no campo.",
+        "score": 9
+      },
+      {
+        "topic": "O erro na mensagem de confirmação de consulta que faz o paciente parar no endereço errado e se atrasar",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Identifica a falha de enviar links genéricos de mapa ou texto puro no WhatsApp da recepção e mostra como gerar o pino de localização exato com rotas e orientações de estacionamento.",
+        "score": 8.9
+      },
+      {
+        "topic": "Como testar em 1 minuto se a proposta da sua empresa de energia solar abre rápido no celular do cliente",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo simples usando ferramenta gratuita do Google para testar a velocidade de carregamento da página/proposta comercial em conexões móveis, garantindo que o cliente não desista de abrir o link durante a negociação.",
+        "score": 8.8
+      },
+      {
+        "topic": "Mito ou verdade: gravar vídeos longos no YouTube atrai consultas particulares para o seu consultório local?",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba o mito de que produção complexa de conteúdo de longa duração atrai pacientes da cidade, demonstrando por que a busca local e respostas objetivas funcionam melhor para consultas presenciais.",
+        "score": 8.7
+      }
+    ],
+    "release": {
+      "tag": "post-4e6ea0fd",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/4e6ea0fd/story-01.jpg",
+        "out/4e6ea0fd/story-02.jpg",
+        "out/4e6ea0fd/story-03.jpg",
+        "out/4e6ea0fd/story-04.jpg",
+        "out/4e6ea0fd/story-05.jpg"
+      ]
+    },
+    "messageId": 501
   }
 ]
