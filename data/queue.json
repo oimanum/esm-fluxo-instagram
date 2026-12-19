@@ -7246,5 +7246,145 @@
       ]
     },
     "messageId": 501
+  },
+  {
+    "id": "ad6a7df1",
+    "topic": "Imagine este cenário: a fatura do seu cliente veio alta no primeiro mês após a instalação das placas solares",
+    "angle": "Apresenta a situação hipotética de um cliente assustado com a cobrança da taxa mínima e da disponibilidade da rede, mostrando o protocolo simples de pós-venda que explica a fatura e preserva a indicação de novos projetos.",
+    "pillar": "cenario",
+    "niche": "energia solar",
+    "format": "reel",
+    "post": {
+      "label": "PÓS-VENDA EM SOLAR",
+      "hook": "Imagine: seu cliente instalou energia solar e a **fatura veio alta**.",
+      "script": "Ele se assusta com a taxa de disponibilidade e acha que o sistema falhou. Sem um pós-venda claro, você perde a indicação de novos projetos. Envie um guia simples explicando o pro-rata e a taxa mínima da distribuidora. Um site sob medida da ESM Web explica como funciona a fatura e capta novas indicações no automático.",
+      "caption": "Primeiro mês após a instalação e o cliente liga preocupado porque a conta de energia não veio no valor esperado.\n\nEsse cenário é muito comum no mercado solar. Na maioria das vezes, o cliente apenas não compreende a taxa de disponibilidade da distribuidora ou o faturamento proporcional dos primeiros dias.\n\nSe você não orienta o cliente logo nesse primeiro ciclo, a dúvida vira desconfiança e você perde valiosas indicações de novos projetos.\n\nPara estruturar esse pós-venda hoje mesmo:\n\n1. Envie uma mensagem explicativa assim que a homologação for concluída.\n2. Esclareça como funciona a taxa mínima da concessionária e o período pro-rata.\n3. Mostre exatamente onde conferir o saldo de créditos na conta.\n\nQuando o cliente entende o faturamento, ele se sente seguro e indica a sua integradora para amigos e familiares.\n\nÉ por isso que o seu negócio precisa de um site sob medida desenvolvido pela ESM Web. Criamos páginas explicativas e centrais de atendimento integradas ao WhatsApp que esclarecem dúvidas frequentes do cliente e facilitam o envio de novas indicações.\n\nToque no link da bio e fale conosco no WhatsApp.",
+      "hashtags": [
+        "#energiasolar",
+        "#posvendasolar",
+        "#integradorsolar",
+        "#painelsolar",
+        "#esmweb"
+      ],
+      "cta": "Toque no **link da bio** e fale conosco",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "Por que a fatura veio alta?",
+          "who": "Cliente"
+        },
+        {
+          "type": "funnel",
+          "steps": [
+            "Pesquisa",
+            "Visita",
+            "Contato"
+          ]
+        },
+        {
+          "type": "steps",
+          "steps": [
+            "Explicar pro-rata",
+            "Mostrar taxa mínima",
+            "Pedir indicação"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 3
+        }
+      ]
+    },
+    "media": [
+      "out/ad6a7df1/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-19T14:57:15.579Z",
+    "alternatives": [
+      {
+        "topic": "Por dentro da busca rápida: o que a pessoa digita no Google às 23h quando precisa de um advogado com urgência",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Explica o comportamento de pesquisa do cliente sob estresse (buscando termos diretos sobre a resolução da dor imediata) e como a estrutura das páginas do escritório precisa responder exatamente a essa dúvida rápida.",
+        "score": 9.6
+      },
+      {
+        "topic": "Anúncio pago na advocacia: o que o Código de Ética da OAB realmente permite impulsionar e o que gera notificação",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Orienta o advogado sobre como usar tráfego pago dentro da lei: autoriza o impulsionamento de posts informativos e artigos do site, mas veda chamadas diretas com intenção mercantil como 'contrate agora' ou 'agende uma consulta'.",
+        "score": 9.5
+      },
+      {
+        "topic": "Como testar se o site da sua empresa abre rápido no celular do cliente usando a ferramenta oficial do Google",
+        "pillar": "tutorial",
+        "niche": "negócio local",
+        "angle": "Passo a passo prático para rodar o Google PageSpeed Insights gratuito, entender a pontuação mobile e identificar imagens pesadas travando o carregamento sem precisar entender de código.",
+        "score": 9.4
+      },
+      {
+        "topic": "Checklist de 3 minutos no Google Meu Negócio para evitar avaliações de 1 estrela em feriados e datas comemorativas",
+        "pillar": "checklist",
+        "niche": "negócio local",
+        "angle": "Uma lista rápida de verificação para ajustar os horários especiais de funcionamento, avisos de atendimento e links diretos antes de feriados prolongados para evitar clientes insatisfeitos na porta fechada.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mensagem automática no WhatsApp da clínica: menu de botões numéricos ou saudação humanizada rápida?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara o impacto na taxa de conversão entre usar um menu robótico com várias opções numéricas vs uma resposta inicial rápida e acolhedora com pergunta aberta para o paciente.",
+        "score": 9.2
+      },
+      {
+        "topic": "A busca por tratamentos estéticos com efeito natural disparou: como adequar a comunicação da sua clínica para acompanhar essa mudança",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Diante do crescimento da demanda por procedimentos sutis e preventivos, a clínica aprende a ajustar os textos do site e das redes sociais trocando vocabulário focado em transformação por termos de rejuvenescimento e harmonia.",
+        "score": 9.1
+      },
+      {
+        "topic": "Pare de colocar o preço da consulta particular no primeiro destaque do perfil da sua clínica",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende por que divulgar o valor isolado da consulta sem construir o valor do diagnóstico prévio reduz a percepção de autoridade do profissional e atrai apenas contatos focados em menor preço.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro de omitir a margem de variação da concessionária no contrato de energia solar",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Revela a falha comum de não explicar o prazo de homologação da concessionária antes do fechamento, o que gera ansiedade e atrito com o cliente durante a espera do parecer de acesso. Mostra como inserir esse alinhamento na proposta comercial.",
+        "score": 9
+      },
+      {
+        "topic": "Mito ou verdade: colocar fotos de certificados e diplomas técnicos no topo do perfil atrai clientes de maior poder aquisitivo?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Derruba a ideia de que o cliente final decide o agendamento com base no título do curso técnico e mostra o que ele realmente busca ver antes de escolher onde fazer um procedimento.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-ad6a7df1",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/ad6a7df1/story-01.jpg",
+        "out/ad6a7df1/story-02.jpg",
+        "out/ad6a7df1/story-03.jpg",
+        "out/ad6a7df1/story-04.jpg",
+        "out/ad6a7df1/story-05.jpg"
+      ]
+    },
+    "messageId": 509
   }
 ]
