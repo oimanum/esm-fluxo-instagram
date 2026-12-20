@@ -7386,5 +7386,118 @@
       ]
     },
     "messageId": 509
+  },
+  {
+    "id": "960145d1",
+    "topic": "Divulgar 'descontos' ou parcelamentos em procedimentos de saúde: o que os conselhos profissionais realmente proíbem na sua publicidade",
+    "angle": "Esclarece a linha ética entre facilitar a forma de pagamento e a infração por mercantilização da medicina e odontologia na divulgação de serviços.",
+    "pillar": "regras",
+    "niche": "clínicas e consultórios",
+    "format": "post",
+    "post": {
+      "label": "ALERTA ÉTICO",
+      "hook": "Anunciar promoção na clínica pode **gerar denúncia no conselho**",
+      "script": "Um site próprio organiza seus agendamentos e esclarece pagamentos com ética, sem expor sua clínica a infrações nas redes.",
+      "caption": "Divulgar 'desconto imperdível' ou 'promoção do mês' em procedimentos de saúde fere o código de ética dos conselhos de medicina e odontologia, pois caracteriza mercantilização da profissão.\n\nO que você NÃO pode fazer:\nUsar termos como 'preço popular', fazer leilão de valores ou usar descontos como o apelo principal da sua publicidade no Instagram.\n\nO que você PODE fazer:\nInformar de maneira discreta as formas de pagamento aceitas pela clínica, focando o conteúdo da postagem na orientação à saúde e no valor do tratamento.\n\nComo resolver esse impasse no dia a dia:\nEm vez de expor condições comerciais abertamente nas redes sociais, direcione o paciente para um canal oficial. Um site sob medida com agendamento online e atendimento integrado permite esclarecer dúvidas sobre pagamentos de forma ética e individualizada, sem arriscar a reputação do seu registro.\n\nLembre-se de sempre confirmar as regras atuais de comunicação com o seu próprio conselho profissional.",
+      "hashtags": [
+        "marketingmedico",
+        "publicidademedica",
+        "gestaodeclinicas",
+        "odontologia",
+        "esmweb"
+      ],
+      "cta": "Clique no link da bio e **chame no WhatsApp**"
+    },
+    "media": [
+      "out/960145d1/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-20T15:12:53.849Z",
+    "alternatives": [
+      {
+        "topic": "Pare de vender 'harmonização facial' e comece a focar em protocolos de gerenciamento de envelhecimento",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que o mercado de procedimentos imediatistas saturou a imagem das clínicas e que focar em planos de tratamento contínuo e naturalidade atrai o cliente de maior poder aquisitivo.",
+        "score": 9.4
+      },
+      {
+        "topic": "Artigo jurídico extenso no blog ou guia prático de dúvidas frequentes na landing page: qual converte o cliente urgente?",
+        "pillar": "comparacao",
+        "niche": "advocacia",
+        "angle": "Compara o comportamento de busca do cliente corporativo ou pessoa física em momento de contratação, mostrando quando o texto doutrinário funciona e quando o FAQ direto fecha o contrato.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine este cenário: o cliente liga querendo cancelar o contrato de energia solar porque leu uma notícia confusa sobre tarifação",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cria a hipótese de um comprador inseguro por desinformação sobre regras da distribuidora e entrega a explicação e os dados objetivos que a equipe comercial deve apresentar para manter o contrato.",
+        "score": 9.3
+      },
+      {
+        "topic": "Plataformas de agentes de IA para atendimento ao cliente estão se popularizando: o que muda na prática para o seu negócio local?",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Explica como a chegada de assistentes virtuais de IA acessíveis muda a triagem inicial no WhatsApp, ensinando como configurar respostas inteligentes sem parecer um robô impessoal que afasta o cliente.",
+        "score": 9.2
+      },
+      {
+        "topic": "Como clientes corporativos avaliam a saúde financeira do integrador de energia solar antes de fechar grandes projetos",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Revela os critérios de análise interna que empresários e diretores usam para escolher a empresa instaladora, indo além do preço dos módulos e focando em garantias e histórico.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: usar geradores automáticos de site por Inteligência Artificial cria uma página pronta que vende sozinha?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Desmistifica a ideia de que sites criados em segundos por IA atraem pacientes qualificados, mostrando que textos genéricos carecem de autoridade local e prova social estruturada.",
+        "score": 9.2
+      },
+      {
+        "topic": "Passo a passo para ativar o botão de agendamento direto e sincronizar serviços no seu perfil do Google Meu Negócio",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Ensina o caminho exato dentro do painel do Google para conectar links de agendamento e categorizar procedimentos sem precisar pagar softwares terceiros.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de 4 minutos: o WhatsApp Business da sua empresa está organizado para vender ou apenas para acumular conversas?",
+        "pillar": "checklist",
+        "niche": "negócio local em geral",
+        "angle": "Apresenta uma lista de verificação rápida com 5 itens fundamentais de organização interna no aplicativo (etiquetas de funil, catálogo atualizado e respostas rápidas) para não perder vendas.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro de colocar as fotos dos sócios no topo do site em vez da solução exata que o cliente pesquisou",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Mostra como dar destaque excessivo a currículos e títulos acadêmicos na primeira dobra da página aumenta a taxa de rejeição de clientes que buscam resolver um problema urgente.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-960145d1",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/960145d1/story-01.jpg",
+        "out/960145d1/story-02.jpg",
+        "out/960145d1/story-03.jpg",
+        "out/960145d1/story-04.jpg",
+        "out/960145d1/story-05.jpg"
+      ]
+    },
+    "messageId": 517
   }
 ]
