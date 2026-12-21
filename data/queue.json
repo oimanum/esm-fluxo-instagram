@@ -7499,5 +7499,143 @@
       ]
     },
     "messageId": 517
+  },
+  {
+    "id": "4d10c9ee",
+    "topic": "Como testar em segundos se o site da sua clínica está abrindo rápido no 4G do celular do seu futuro paciente",
+    "angle": "Passo a passo rápido para o dono usar uma ferramenta gratuita do Google e descobrir se o site espanta clientes por demora no carregamento mobile.",
+    "pillar": "tutorial",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "TESTE RÁPIDO",
+      "hook": "Quer **mais agendamentos**? Veja se o seu site segura o paciente.",
+      "script": "No 4G do celular, 53% das pessoas desistem de esperar mais de 3 segundos. Pesquise por PageSpeed Insights no Google e digite o link da clínica. A ferramenta mostra na hora a nota de velocidade no celular. A ESM Web cria sites ultra-rápidos com botão de WhatsApp direto para recepção. Assim seu paciente carrega a página e agenda sem desistir no caminho.",
+      "caption": "Quando um paciente em potencial procura um especialista no celular, ele quer praticidade. Se o site da sua clínica demora para abrir na rede móvel, ele simplesmente volta para a busca e clica no concorrente.\n\nSegundo um estudo do Google (The Need for Mobile Speed, 2016), 53% das visitas em dispositivos móveis são abandonadas quando a página leva mais de 3 segundos para carregar.\n\nVocê pode testar seu site agora mesmo sem pagar nada:\n1. Acesse o Google e busque por PageSpeed Insights.\n2. Cole o link do site da sua clínica.\n3. Analise o resultado na aba Celular.\n\nSe a nota for baixa ou o tempo exceder 3 segundos, você está perdendo consultas todos os dias.\n\nPara transformar visitantes em pacientes agendados, seu negócio precisa de uma estrutura feita sob medida. A ESM Web desenvolve sites otimizados para alta velocidade no mobile, com botão direto para a recepção no WhatsApp e foco total em conversão.",
+      "hashtags": [
+        "#clinicamedica",
+        "#consultorio",
+        "#gestaodeclinicas",
+        "#marketingmedico",
+        "#esmweb"
+      ],
+      "cta": "Toque no **link da bio** para melhorar seu site",
+      "visuals": [
+        {
+          "type": "stat",
+          "value": "53%",
+          "label": "Desistem em 3s no 4G"
+        },
+        {
+          "type": "search",
+          "query": "PageSpeed Insights"
+        },
+        {
+          "type": "loading",
+          "label": "Testando velocidade…",
+          "outcome": "Nota no celular"
+        },
+        {
+          "type": "site",
+          "niche": 0
+        },
+        {
+          "type": "loading",
+          "label": "Carregando…",
+          "outcome": "Cliente saiu"
+        }
+      ]
+    },
+    "media": [
+      "out/4d10c9ee/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-21T18:52:52.436Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 3 minutos: o seu contrato de prestação de serviços jurídicos protege contra inadimplência em ações de longo prazo?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista curta de autoavaliação para o advogado conferir cláusulas vitais de recebimento e rescisão no próprio modelo de contrato.",
+        "score": 9.5
+      },
+      {
+        "topic": "Por dentro da engenharia reversa: como o Google escolhe qual prestador de serviços exibe no painel de respostas rápidas antes mesmo dos links orgânicos",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica em linguagem simples a lógica técnica que eleva uma marca ao topo da página de busca sem depender de anúncios.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de focar em leads curiosos: por que atrair volume alto de contatos no WhatsApp só destrói o tempo da sua equipe comercial",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Posição contrária ao senso comum de 'quanto mais leads melhor', defendendo a qualificação rigorosa prévia no atendimento.",
+        "score": 9.3
+      },
+      {
+        "topic": "O erro na escolha do regime tributário pós-Reforma Tributária que faz escritórios de advocacia pagarem imposto a mais sem saber",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Apunta um equívoco pouco percebido na transição fiscal de sociedades uniprofissionais e mostra como recalcular com o contador.",
+        "score": 9.2
+      },
+      {
+        "topic": "Link na bio do Instagram ou página de conversão própria: qual escolher para receber o contato direto de clientes de alto padrão?",
+        "pillar": "comparacao",
+        "niche": "estética",
+        "angle": "Compara as duas opções estruturais de captação digital e define em qual cenário cada uma traz mais retorno financeiro real.",
+        "score": 9.2
+      },
+      {
+        "topic": "O que pode e o que não pode: divulgar termos de garantia estendida e contratos de performance em serviços de energia solar",
+        "pillar": "regras",
+        "niche": "energia solar",
+        "angle": "Orientações sobre limites regulatórios e comerciais na hora de prometer garantias longas de geração e equipamentos aos clientes.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: colocar o endereço completo e o CNPJ no rodapé do site melhora o posicionamento no Google Maps?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Derruba a crença de que qualquer dado no site ajuda o SEO local e explica o que o algoritmo realmente lê para validar a localização da empresa.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine que seu cliente tentou fechar um projeto de energia solar à noite e encontrou o canal de atendimento completamente mudo",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cenário hipotético do impacto de perder o horário de pico de interesse do consumidor e como estruturar uma resposta inteligente automatizada.",
+        "score": 9
+      },
+      {
+        "topic": "Agentes de IA executando tarefas: o que o avanço da automação nas PMEs exige do atendimento humano para não parecer um robô frio",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Trraduz a tendência de adoção de agentes autônomos em negócios locais para uma regra prática de equilíbrio entre automação e empatia.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-4d10c9ee",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/4d10c9ee/story-01.jpg",
+        "out/4d10c9ee/story-02.jpg",
+        "out/4d10c9ee/story-03.jpg",
+        "out/4d10c9ee/story-04.jpg",
+        "out/4d10c9ee/story-05.jpg"
+      ]
+    },
+    "messageId": 526
   }
 ]
