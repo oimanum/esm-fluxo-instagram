@@ -7750,5 +7750,118 @@
       ]
     },
     "messageId": 534
+  },
+  {
+    "id": "a5515dcf",
+    "topic": "Pare de precificar seus procedimentos estéticos por 'quantidade de ml' no Instagram",
+    "angle": "Defende que vender ml de preenchedor em vez da transformação anatômica desvaloriza o profissional, atrai clientes focados em leilão de preço e aumenta o risco de insatisfação.",
+    "pillar": "opiniao",
+    "niche": "estética",
+    "format": "post",
+    "post": {
+      "label": "ERRO DE PRECIFICAÇÃO",
+      "hook": "Pare de vender **ml de preenchedor** no seu Instagram",
+      "script": "Troque o leilão de preço no feed por um site onde o paciente entende o valor da sua avaliação e agenda a consulta.",
+      "caption": "Quando você divulga o valor por 'ml', o paciente para de avaliar a sua técnica e passa a comparar a sua seringa com a da clínica ao lado.\n\nVender quantidade de insumo desvaloriza a sua entrega anatômica, atrai contatos focados apenas em pechincha e gera frustração quando um único ml não traz o resultado que a pessoa imaginava.\n\nComo mudar essa abordagem na prática:\n\n- Explique a transformação: mostre como o procedimento trata a dor do paciente, como o aspecto de cansaço ou a perda de sustentação.\n- Valorize a consulta: posicione o diagnóstico clínico como a etapa principal para definir o plano de tratamento ideal.\n- Não passe orçamento direto na legenda: direcione o público para entender que a quantidade de produto depende de uma avaliação presencial.\n\nPara filtrar curiosos e atrair pacientes decididos, sua clínica precisa de um site sob medida com agendamento online e explicação clara dos procedimentos. Assim, o paciente chega para a consulta valorizando o seu trabalho.\n\nQuer atrair pacientes mais qualificados para sua clínica? Toque no link da bio e converse com a ESM Web pelo WhatsApp.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#clinicadeestetica",
+        "#harmonizacaofacial",
+        "#gestaodeclinica",
+        "#esmweb"
+      ],
+      "cta": "Toque no **link da bio** e fale com a ESM Web"
+    },
+    "media": [
+      "out/a5515dcf/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-23T16:30:37.793Z",
+    "alternatives": [
+      {
+        "topic": "Passo a passo para configurar o WhatsApp Business do seu escritório sem parecer um robô chato",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Ensina a criar a mensagem de saudação e as etiquetas do WhatsApp Business para triar a área jurídica do cliente e colher dados iniciais sem esfriar o contato.",
+        "score": 9.4
+      },
+      {
+        "topic": "Imagine este cenário: um paciente cancela a consulta das 17h em cima da hora via WhatsApp",
+        "pillar": "cenario",
+        "niche": "clínicas e consultórios",
+        "angle": "Apresenta a hipótese de um horário nobre vago na agenda e detalha o protocolo de lista de espera ativa no WhatsApp para reocupar a vaga sem parecer desesperado.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro de layout na proposta de energia solar que faz o cliente comparar seu projeto apenas pelo preço do concorrente",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Mostra que destacar especificações de equipamentos no início do PDF reduz o valor percebido, e ensina a reordenar a proposta focando na projeção de fluxo de caixa e garantia do serviço.",
+        "score": 9.3
+      },
+      {
+        "topic": "Checklist de 5 fotos essenciais para o perfil do seu negócio no Google gerar confiança antes do primeiro contato",
+        "pillar": "checklist",
+        "niche": "negócio local em geral",
+        "angle": "Lista as 5 imagens estratégicas (da entrada à equipe em atendimento) que comprovam que a empresa é ativa e diminuem a objeção do cliente na hora de ligar ou pedir orçamento.",
+        "score": 9.3
+      },
+      {
+        "topic": "Assistentes de IA já recomendam empresas locais: seu negócio aparece ou está invisível nas buscas por voz e chat?",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Explica como IAs (ChatGPT, Gemini) buscam dados estruturados na web para recomendar profissionais locais e ensina 3 atualizações cadastrais necessárias para ser citado.",
+        "score": 9.2
+      },
+      {
+        "topic": "Por dentro da mente do comprador de energia solar: o que ele pesquisa antes de responder ao seu orçamento",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Revela o caminho que o cliente residencial ou comercial faz entre receber a proposta, checar instalações passadas no Google Maps e validar a reputação da integradora antes de fechar.",
+        "score": 9.2
+      },
+      {
+        "topic": "Site completo da clínica ou Landing Page focada por especialidade: qual gera mais agendamentos?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a taxa de conversão de quem busca por um sintoma/tratamento específico versus a busca pela clínica em geral, mostrando a hora exata de usar um site institucional ou uma página única.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou Verdade: comprar termos de busca genéricos como 'advogado' no Google Ads traz os melhores casos",
+        "pillar": "mitos",
+        "niche": "advocacia",
+        "angle": "Desmistifica a ideia de que palavras-chave amplas geram contratos rentáveis e explica como a busca de cauda longa por teses específicas reduz o custo por clique e atrai casos qualificados.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mandar mensagem no WhatsApp de antigos clientes oferecendo novos serviços viola a LGPD?",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Explica a diferença jurídica entre comunicação de execução contratual e remarketing ativo, ensinando como incluir uma cláusula simples de consentimento no contrato inicial.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-a5515dcf",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/a5515dcf/story-01.jpg",
+        "out/a5515dcf/story-02.jpg",
+        "out/a5515dcf/story-03.jpg",
+        "out/a5515dcf/story-04.jpg",
+        "out/a5515dcf/story-05.jpg"
+      ]
+    },
+    "messageId": 542
   }
 ]
