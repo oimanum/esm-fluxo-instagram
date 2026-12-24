@@ -7863,5 +7863,154 @@
       ]
     },
     "messageId": 542
+  },
+  {
+    "id": "1c3decf9",
+    "topic": "O que acontece na mente do cliente quando ele clica no link da sua bio e vê uma lista com 10 botões",
+    "angle": "Explica o efeito psicológico da fadiga de decisão (Overchoice) em agregadores de link e por que direcionar para uma ação única aumenta os agendamentos.",
+    "pillar": "bastidor",
+    "niche": "clínicas e consultórios",
+    "format": "reel",
+    "post": {
+      "label": "DECISÃO NA BIO",
+      "hook": "Veja como conseguir **mais pacientes** ajustando o link da bio.",
+      "script": "Quando o paciente clica e vê vários botões, o cérebro dele trava com excesso de opções. Isso gera fadiga de decisão e ele fecha a página sem marcar consulta. Para converter, direcione a pessoa para um único botão claro de agendamento. Um site sob medida da ESM Web guia o paciente direto para o agendamento no WhatsApp.",
+      "caption": "Oferecer opções demais no link da bio pode parecer útil, mas atrapalha as conversões do seu consultório.\n\nQuando um paciente entra no seu perfil querendo agendar e encontra uma lista cheia de botões, acontece o efeito psicológico da fadiga de decisão. Em segundos, a mente dele tenta processar para onde ir e, em vez de escolher, ele fecha a página e deixa a consulta para depois.\n\nPara transformar cliques em atendimentos no seu consultório:\n1. Elimine links secundários e distrações no topo.\n2. Mantenha um caminho simples com foco na marcação de consulta.\n3. Facilite a conversa direta com a sua recepção.\n\nAlém da clareza, a velocidade conta muito. Segundo o Google, 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar.\n\nSe o seu consultório usa agregadores genéricos, falta uma estrutura desenhada para converter. Um site sob medida feito pela ESM Web cria um caminho direto e rápido, levando o paciente da bio direto para o seu WhatsApp.\n\nClique no link da bio para conversar com nosso time.",
+      "hashtags": [
+        "#gestionmedica",
+        "#consultoriomedico",
+        "#clinicasmedicas",
+        "#marketingmedico",
+        "#esmweb"
+      ],
+      "cta": "Clique no link para **falar no WhatsApp**",
+      "visuals": [
+        {
+          "type": "quote",
+          "text": "Em qual botão eu devo clicar agora?",
+          "who": "Paciente"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "title": "Vários botões",
+            "items": [
+              "Dúvida do paciente",
+              "Desistência alta"
+            ]
+          },
+          "right": {
+            "title": "Ação única",
+            "items": [
+              "Clareza total",
+              "Foco na consulta"
+            ]
+          }
+        },
+        {
+          "type": "funnel",
+          "steps": [
+            "Clique na bio",
+            "Ação única",
+            "Agendamento"
+          ]
+        },
+        {
+          "type": "site",
+          "niche": 0
+        }
+      ]
+    },
+    "media": [
+      "out/1c3decf9/reel.mp4"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-24T16:24:54.353Z",
+    "alternatives": [
+      {
+        "topic": "Anúncios para advocacia: o que o Provimento 205/2021 da OAB permite e proíbe no Google Ads e Meta Ads",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Detalha a diferença entre captação ativa (proibida) e presença ostensiva de busca (permitida), ensinando o advogado a configurar anúncios sem risco de processo ético.",
+        "score": 9.6
+      },
+      {
+        "topic": "Como a nova Tarifa Hora Certa altera o cálculo de payback na proposta de energia solar",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Explica como a variação da tarifa por horário impacta o cálculo de retorno financeiro e o que a integradora deve ajustar no orçamento comercial para não frustrar o cliente.",
+        "score": 9.4
+      },
+      {
+        "topic": "Imagine que um paciente relata um edema atípico 24h após um procedimento: qual é o fluxo interno da equipe?",
+        "pillar": "cenario",
+        "niche": "estética",
+        "angle": "Apresenta um cenário hipotético pós-procedimento para ensinar a criar um protocolo de acompanhamento no WhatsApp que previne pânico, reclamações e processos.",
+        "score": 9.4
+      },
+      {
+        "topic": "Botão 'Turbinar' do Instagram vs Campanha de Cadastro no Gerenciador: quando usar cada um?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara o investimento de verba entre impulsionamento direto para engajamento e campanhas estruturadas para captação de leads qualificados no negócio local.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mito ou verdade: sua empresa precisa publicar no feed do Instagram todos os dias para vender na sua cidade?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Desmistifica a obrigatoriedade da postagem diária e explica por que ter infraestrutura de conversão (Google + site rápido + resposta agilizada) traz mais caixa contínuo.",
+        "score": 9.3
+      },
+      {
+        "topic": "Passo a passo para configurar o atendimento de fim de semana no WhatsApp Business sem perder o lead de segunda",
+        "pillar": "tutorial",
+        "niche": "clínicas e consultórios",
+        "angle": "Ensina a estruturar a mensagem de ausência e triagem automática de urgência no WhatsApp Business para reter o paciente que chama fora do horário comercial.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro de omitir a adequação do padrão de entrada na proposta inicial de energia solar",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Mostra como o custo surpresa de adequação da rede da concessionária na hora da instalação gera atrito e cancelamentos, e como apresentar essa etapa com transparência.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de publicar fotos de 'antes e depois' com iluminação, ângulo e maquiagem diferentes",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende por que a falta de padronização nas fotos de procedimentos destrói a credibilidade com clientes de alto ticket e sugere um padrão simples de iluminação e enquadramento.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist do rodapé jurídico: 4 itens essenciais para o site do seu escritório estar 100% adequado",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista de checagem rápida com inscrição OAB, endereço físico, aviso de privacidade LGPD e termos de caráter informativo para validar o site do escritório em minutos.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-1c3decf9",
+      "files": [
+        "reel.mp4",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/1c3decf9/story-01.jpg",
+        "out/1c3decf9/story-02.jpg",
+        "out/1c3decf9/story-03.jpg",
+        "out/1c3decf9/story-04.jpg",
+        "out/1c3decf9/story-05.jpg"
+      ]
+    },
+    "messageId": 550
   }
 ]
