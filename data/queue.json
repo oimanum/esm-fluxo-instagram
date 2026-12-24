@@ -7924,7 +7924,7 @@
     "media": [
       "out/1c3decf9/reel.mp4"
     ],
-    "status": "publishing",
+    "status": "posted",
     "createdAt": "2026-12-24T16:24:54.353Z",
     "alternatives": [
       {
@@ -8011,6 +8011,8 @@
         "out/1c3decf9/story-05.jpg"
       ]
     },
-    "messageId": 550
+    "messageId": 550,
+    "igMediaId": "18141347236741270",
+    "postedAt": "2026-12-24T17:50:05.706Z"
   }
 ]
