@@ -8015,5 +8015,173 @@
     "igMediaId": "18141347236741270",
     "postedAt": "2026-12-24T17:50:05.706Z",
     "storiesPosted": 5
+  },
+  {
+    "id": "0a54279b",
+    "topic": "Usar o ChatGPT para redigir peças ou analisar documentos de clientes viola o sigilo profissional da OAB e a LGPD?",
+    "angle": "Explica os riscos éticos de inserir nomes, dados fiscais e detalhes sigilosos de clientes em ferramentas públicas de IA generativa, orientando como desativar o compartilhamento para treinamento de modelos ou criar diretrizes internas de anonimização no escritório.",
+    "pillar": "regras",
+    "niche": "advocacia",
+    "format": "carousel",
+    "post": {
+      "label": "ÉTICA E LGPD",
+      "hook": "Colocar dados do cliente no ChatGPT **quebra o sigilo** da OAB?",
+      "sub": "O que você precisa ajustar hoje na rotina do seu escritório",
+      "script": "Colocar dados do cliente no ChatGPT quebra o sigilo da OAB? | A ferramenta pública aprende com o que você digita | Como alimentar a IA com segurança | Medidas práticas no escritório | Segurança de ponta a ponta | Toque no link da bio",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "ALERTA NO ESCRITÓRIO",
+          "title": "A ferramenta pública **aprende com o que você digita**",
+          "body": "Ao colar petições, contratos ou extratos com nomes e valores, esses dados podem ficar armazenados nos servidores e ser usados para treinar novos modelos."
+        },
+        {
+          "kind": "versus",
+          "title": "Como alimentar a IA com segurança",
+          "bad": {
+            "label": "ARRISCADO",
+            "text": "Copiar a petição com CPF, nomes reais e segredos do cliente."
+          },
+          "good": {
+            "label": "SEGURO",
+            "text": "Substituir nomes por Autor e Réu e apagar dados sensíveis antes de enviar."
+          },
+          "why": "A anonimização prévia impede o cruzamento de informações sigilosas fora da máquina do escritório."
+        },
+        {
+          "kind": "list",
+          "title": "Medidas práticas no escritório",
+          "tag": "BLINDAGEM",
+          "items": [
+            {
+              "name": "Desative o histórico",
+              "desc": "Nas configurações da conta, desmarque o uso de conversas para treino…"
+            },
+            {
+              "name": "Diretrizes com a equipe",
+              "desc": "Alinhe com estagiários e advogados quais documentos nunca sobem para…"
+            },
+            {
+              "name": "Anonimização mandatória",
+              "desc": "Troque dados cadastrais por termos genéricos antes de solicitar revis…"
+            }
+          ]
+        }
+      ],
+      "bridge": {
+        "title": "Segurança de ponta a ponta",
+        "text": "Um sistema próprio organiza o atendimento e armazena peças com controle de acesso, evitando o vazamento de informações do cliente."
+      },
+      "caption": "Usar IA para adiantar pesquisas ou estruturar minutas ajuda na rotina jurídica, mas exige cautela com o sigilo profissional e a LGPD.\n\nQuando você cola documentos com nomes, CPFs, dados bancários ou fatos íntimos em plataformas abertas, essas informações podem ser retidas pelos servidores da ferramenta.\n\nPara não correr riscos:\n- Desative o compartilhamento de dados nas configurações da IA.\n- Estabeleça uma rotina de anonimização: trate as partes como Autor e Réu, sem dados reais.\n- Oriente toda a equipe sobre o limite de uso de ferramentas gratuitas.\n\nLembre-se: este post tem caráter meramente informativo e de boas práticas gerais. Consulte sempre as normas e provimentos atuais da OAB e a legislação de proteção de dados.",
+      "hashtags": [
+        "advocacia",
+        "gestaojuridica",
+        "lgpdnaadvocacia",
+        "eticaprofissional",
+        "esmweb"
+      ],
+      "cta": "**Toque no link da bio** para proteger seu fluxo de trabalho"
+    },
+    "media": [
+      "out/0a54279b/slide-01.jpg",
+      "out/0a54279b/slide-02.jpg",
+      "out/0a54279b/slide-03.jpg",
+      "out/0a54279b/slide-04.jpg",
+      "out/0a54279b/slide-05.jpg",
+      "out/0a54279b/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-25T16:29:42.438Z",
+    "alternatives": [
+      {
+        "topic": "Pare de esconder o valor da sua consulta particular: o que acontece quando sua equipe só responde 'depende'?",
+        "pillar": "opiniao",
+        "niche": "clínicas e consultórios",
+        "angle": "Defende que pacientes qualificados de saúde particular abandonam o atendimento diante de respostas evasivas, ensinando a contextualizar a entrega e o escopo da consulta antes de informar o preço com segurança e clareza.",
+        "score": 9.4
+      },
+      {
+        "topic": "O erro na ficha de anamnese que anula a defesa jurídica da clínica se a cliente tiver uma reação alérgica",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Identifica a falha comum de usar termos genéricos com apenas uma assinatura no final da página, demonstrando como a falta de rubricas específicas por substância e contraindicação retira o valor probatório do documento em disputas judiciais.",
+        "score": 9.3
+      },
+      {
+        "topic": "Checklist de 2 minutos no site do seu escritório: você está violando as regras do Provimento 205 da OAB sem saber?",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Apresenta 5 itens objetivos para o advogado auditar sua própria página, incluindo promessas implícitas de resultado em botões, exibição de valores e formatos de captura de contato que violam o código de ética.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como configurar as respostas rápidas no WhatsApp Business para filtrar quem tem telhado próprio de quem mora de aluguel",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Ensina a estruturar atalhos de teclado e perguntas de qualificação imediata no WhatsApp comercial para identificar se o interessado possui imóvel próprio antes de gastar horas da equipe técnica elaborando propostas inviáveis.",
+        "score": 9.2
+      },
+      {
+        "topic": "Por que o Google sugere o nome do concorrente quando alguém começa a digitar apenas o tipo de serviço?",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica o funcionamento do preenchimento automático do Google com base no histórico de buscas locais combinadas e revela como construir autoridade para que os clientes pesquisem pela sua marca em vez do serviço genérico.",
+        "score": 9.2
+      },
+      {
+        "topic": "Imagine este cenário: uma cliente antiga exige retoque gratuito de preenchimento após 8 meses dizendo que 'o produto sumiu'",
+        "pillar": "cenario",
+        "niche": "estética",
+        "angle": "Analisa uma situação rotineira de atrito e ensina o protocolo preventivo de documentação fotográfica padronizada de 30 dias e a condução no WhatsApp para alinhar expectativas biológicas sem perder o paciente nem ceder a prejuízos injustificados.",
+        "score": 9.2
+      },
+      {
+        "topic": "Agendamento 100% online direto pelo site ou confirmação manual no WhatsApp: qual modelo tem menos faltas?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara a taxa de comparecimento (no-show) entre a autonomia total de agendamento online e o fluxo assistido por atendente, mostrando em quais especialidades e faixas de ticket cada estratégia funciona melhor.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: colocar uma calculadora de economia no site da sua integradora atrai clientes prontos para fechar?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Desmistifica a ideia de que simuladores automáticos geram contratos e explica por que formulários de upload de fatura com triagem personalizada geram contatos muito mais qualificados do que ferramentas abertas que atraem curiosos.",
+        "score": 9.1
+      },
+      {
+        "topic": "Tarifa 'Hora Certa' e novas cobranças horárias: como ajustar seu argumento comercial para clientes PJ",
+        "pillar": "noticia",
+        "niche": "energia solar",
+        "angle": "Traduz os impactos das novas modalidades tarifárias e bandeiras por faixa horária em argumentos práticos para integradores mostrarem a empresas como o pico de consumo diurno valoriza ainda mais a geração própria no ponto comercial.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-0a54279b",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/0a54279b/story-01.jpg",
+        "out/0a54279b/story-02.jpg",
+        "out/0a54279b/story-03.jpg",
+        "out/0a54279b/story-04.jpg",
+        "out/0a54279b/story-05.jpg"
+      ]
+    },
+    "messageId": 564
   }
 ]
