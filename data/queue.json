@@ -8183,5 +8183,187 @@
       ]
     },
     "messageId": 564
+  },
+  {
+    "id": "5982cb98",
+    "topic": "Pesquisas por voz e assistentes de IA agora leem as 'Perguntas e Respostas' do seu Google Meu Negócio: o que você precisa preencher hoje",
+    "angle": "Mostra como os novos buscadores de IA extraem respostas diretamente da aba FAQ do perfil da empresa. O dono aprende o passo a passo para cadastrar as dúvidas mais frequentes com palavras-chave estratégicas para ser recomendado pelas IAs.",
+    "pillar": "noticia",
+    "niche": "negócio local em geral",
+    "format": "carousel",
+    "post": {
+      "label": "ALERTA NO GOOGLE",
+      "hook": "Assistentes de IA agora **recomendam sua empresa** usando o FAQ do Google",
+      "script": "Assistentes de IA recomendam sua empresa pelo FAQ do Google | A IA lê as perguntas do seu perfil | Passo a passo para cadastrar hoje | Do perfil direto para a sua agenda | Fale conosco no WhatsApp",
+      "sub": "Veja como preencher as perguntas para receber mais contatos",
+      "caption": "Quando alguém usa a busca por voz no celular pedindo a indicação de um serviço na sua cidade, os assistentes de IA buscam informações no seu Perfil da Empresa no Google.\n\nSe a sua aba de Perguntas e Respostas estiver vazia, você deixa de ser recomendado para quem está pronto para contratar.\n\nO que você pode fazer hoje mesmo:\n1. Acesse o seu Perfil da Empresa no Google.\n2. Vá até a aba de Perguntas e Respostas.\n3. Escreva você mesmo as perguntas mais frequentes que recebe no WhatsApp.\n4. Responda de forma direta, usando os termos que o seu cliente digita na busca.\n\nQuando a IA indica o seu negócio, o cliente quer agendar rápido. Se ele clicar no seu link e encontrar uma página lenta ou sem botão direto, ele volta para a busca.\n\nUm site sob medida desenvolvido pela ESM Web com agendamento online e WhatsApp integrado garante que o visitante vire um contato real na sua agenda.\n\nToque no link da bio e fale conosco no WhatsApp",
+      "hashtags": [
+        "#GoogleMeuNegocio",
+        "#NegocioLocal",
+        "#AtendimentoAoCliente",
+        "#MarketingLocal",
+        "#ESMWeb"
+      ],
+      "bridge": {
+        "title": "Do perfil direto para a sua agenda",
+        "text": "A IA indica sua empresa, mas um site sob medida com WhatsApp integrado e agendamento simples é o que transforma essa busca em contatos reais."
+      },
+      "cta": "Toque no link da bio e **fale conosco no WhatsApp**",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "MUDANÇA NA BUSCA",
+          "title": "A IA do celular **lê as perguntas** do seu perfil",
+          "body": "Buscadores por voz e assistentes inteligentes usam as respostas cadastradas no seu perfil do Google para indicar empresas aos clientes."
+        },
+        {
+          "kind": "numbered",
+          "n": 1,
+          "title": "Cadastre as dúvidas comuns",
+          "body": "Escreva as perguntas reais que seus clientes costumam fazer antes de agendar uma visita ou consulta.",
+          "card": {
+            "label": "EXEMPLO PRÁTICO",
+            "text": "Pergunte sobre **preço da consulta**, convênios ou formas de pagamento"
+          }
+        },
+        {
+          "kind": "versus",
+          "title": "Como responder",
+          "bad": {
+            "label": "RESPOSTA RUIM",
+            "text": "Informações **somente no privado** ou no balcão."
+          },
+          "good": {
+            "label": "RESPOSTA BOA",
+            "text": "Atendemos com **agendamento prévio** e aceitamos PIX e cartão."
+          },
+          "tip": {
+            "label": "POR QUE FUNCIONA",
+            "text": "Respostas diretas ajudam a IA a entender seu serviço."
+          },
+          "why": "A IA prioriza respostas objetivas com palavras-chave da sua região."
+        },
+        {
+          "kind": "list",
+          "title": "O que cadastrar hoje",
+          "tag": "CHECKLIST",
+          "items": [
+            {
+              "name": "Formas de pagamento",
+              "desc": "quais cartões e parcelas você aceita"
+            },
+            {
+              "name": "Estacionamento e acesso",
+              "desc": "como chegar e onde parar o carro"
+            },
+            {
+              "name": "Como agendar",
+              "desc": "link direto para o WhatsApp do atendimento"
+            }
+          ]
+        }
+      ]
+    },
+    "media": [
+      "out/5982cb98/slide-01.jpg",
+      "out/5982cb98/slide-02.jpg",
+      "out/5982cb98/slide-03.jpg",
+      "out/5982cb98/slide-04.jpg",
+      "out/5982cb98/slide-05.jpg",
+      "out/5982cb98/slide-06.jpg",
+      "out/5982cb98/slide-07.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-26T15:39:15.703Z",
+    "alternatives": [
+      {
+        "topic": "Divulgar o valor da consulta médica em posts ou anúncios: o que a nova resolução do CFM proíbe e o que autoriza",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Esclarece as normas atualizadas da publicidade médica sobre exposição de honorários, formas de pagamento e pacotes. O gestor aprende a comunicar o valor do serviço de forma ética, sem arriscar penalidades no conselho regional.",
+        "score": 9.5
+      },
+      {
+        "topic": "Checklist de retenção: 4 pontos que definem se o seu cliente de Botox vai agendar o retorno em 4 meses ou sumir para a concorrente",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Lista rápida de autoavaliação da régua de relacionamento pós-procedimento (lembretes automatizados de retorno, acompanhamento da evolução, pesquisa de satisfação) para aumentar a recorrência sem depender só de novos anúncios.",
+        "score": 9.4
+      },
+      {
+        "topic": "Passo a passo para configurar a mensagem de saudação do WhatsApp Business sem parecer um robô frio nem prometer consulta gratuita",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Tutorial prático para criar um fluxo de triagem inicial automatizado no WhatsApp que colhe informações básicas do caso sem ferir o código de ética da OAB e sem afastar o cliente que busca atendimento humano imediato.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mito ou verdade: quando a taxa Selic está alta, o cliente prefere deixar o dinheiro na renda fixa do que investir em painéis solares?",
+        "pillar": "mitos",
+        "niche": "energia solar",
+        "angle": "Derruba a objeção de que juros altos travam a venda de energia solar. Mostra como comparar a inflação energética com os rendimentos da renda fixa para demonstrar ao cliente que o ROI do sistema solar supera investimentos tradicionais.",
+        "score": 9.3
+      },
+      {
+        "topic": "Por que o paciente ignora a foto do seu consultório impecável e escolhe o médico que respondeu a uma dúvida simples nos comentários?",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica como a decisão do paciente é guiada pela empatia percebida e prova social em interações públicas. O profissional aprende a transformar a seção de comentários do Instagram e Google em uma vitrine de acolhimento técnico.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de criar conteúdo sobre 'leis e artigos do código civil' se você quer atrair clientes finais no Instagram",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende que o potencial cliente não pesquisa por números de artigos, mas por soluções para conflitos cotidianos. Ensina o advogado a traduzir teses jurídicas em cenários da vida real que ativam a necessidade de contratação.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro de não enviar a orientação pós-procedimento por mensagem interativa antes mesmo do paciente sair da maca",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Aponta como a falta de um protocolo visual e digital de cuidados imediatos gera mensagens de pânico à noite e insatisfação com o resultado. Mostra como criar cartões interativos no WhatsApp para passar segurança e blindar o profissional.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine que um lead qualificado enviou mensagem no seu Instagram às 21h de uma sexta-feira: o que acontece até segunda-feira de manhã?",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Apresenta o cenário hipotético de perda de contatos fora do horário comercial. Mostra como implementar um sistema simples de pré-agendamento e captação de dados para garantir que a equipe comercial assuma o atendimento na primeira hora do próximo dia útil.",
+        "score": 9.1
+      },
+      {
+        "topic": "Garantia do fabricante do inversor vs garantia da sua instalação: o que o cliente realmente cobra quando o sistema para de gerar?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara o impacto na reputação ao focar a venda apenas nas garantias de fábrica em vez da garantia do serviço prestado. O integrador aprende a estruturar a proposta comercial destacando o suporte pós-venda para evitar cancelamentos e processos.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-5982cb98",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "slide-07.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/5982cb98/story-01.jpg",
+        "out/5982cb98/story-02.jpg",
+        "out/5982cb98/story-03.jpg",
+        "out/5982cb98/story-04.jpg"
+      ]
+    },
+    "messageId": 577
   }
 ]
