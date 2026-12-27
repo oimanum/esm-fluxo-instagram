@@ -8365,5 +8365,118 @@
       ]
     },
     "messageId": 577
+  },
+  {
+    "id": "a5f9f483",
+    "topic": "Mito ou verdade: pedir para todo cliente satisfeito avaliar seu negócio no mesmo Wi-Fi da empresa ajuda a ranquear?",
+    "angle": "Derruba o hábito comum de pedir avaliações na recepção conectada à mesma rede; explica que o algoritmo do Google detecta mesmo IP e anula ou penaliza essas avaliações por suspeita de fraude.",
+    "pillar": "mitos",
+    "niche": "negócio local em geral",
+    "format": "post",
+    "post": {
+      "label": "MITO OU VERDADE",
+      "hook": "Pedir avaliação **no Wi-Fi da recepção** prejudica seu Google",
+      "script": "Avaliações no mesmo Wi-Fi são canceladas pelo Google por suspeita de fraude. Um site sob medida com WhatsApp integrado resolve essa etapa com segurança.",
+      "caption": "Se você pede para os clientes deixarem uma avaliação no Google assim que terminam a consulta ou atendimento, usando a senha do Wi-Fi da sua recepção, pare agora.\n\nQuando dezenas de pessoas enviam comentários conectadas ao mesmo sinal de Wi-Fi, o algoritmo do Google identifica o mesmo endereço de IP em todas elas. Para a plataforma, esse padrão aciona um alerta de manipulação ou avaliações falsas.\n\nA consequência direta é a remoção silenciosa desses comentários ou a perda de posições do seu perfil nas pesquisas da sua região.\n\nComo fazer da forma certa no seu dia a dia:\n- Peça a avaliação depois que o cliente sair do estabelecimento, utilizando os dados móveis dele.\n- Envie uma mensagem de agradecimento no dia seguinte com o link direto da página de avaliação.\n- Mantenha a comunicação organizada para que a solicitação chegue no momento ideal.\n\nPara gerar um fluxo constante de novos agendamentos e contatos sem arriscar sua reputação no Google, seu negócio precisa de um site sob medida com WhatsApp integrado e estrutura focada em conversão.\n\nToque no link da bio e fale com a ESM Web no WhatsApp",
+      "hashtags": [
+        "#negociolocal",
+        "#googlemeunegocio",
+        "#gestaodeclinicas",
+        "#posicionamentodigital",
+        "#esmweb"
+      ],
+      "cta": "Toque no link da bio e **fale no WhatsApp**"
+    },
+    "media": [
+      "out/a5f9f483/post-01.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-27T16:03:24.516Z",
+    "alternatives": [
+      {
+        "topic": "Como os modelos de IA (ChatGPT e Gemini) escolhem qual advogado indicar quando o usuário pergunta 'qual o melhor na minha cidade?'",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Explica de forma simples como as IAs varrem menções na web, artigos assinados, consistência de dados corporativos e autoridade de domínio para sugerir profissionais nas respostas conversacionais.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de produzir postagens ensinando 'dicas jurídicas genéricas' que só atraem outros estudantes de Direito",
+        "pillar": "opiniao",
+        "niche": "advocacia",
+        "angle": "Defende com argumentos sólidos por que falar sobre leis em tom acadêmico gera curtidas vazias de colegas, enquanto explicar as dores e consequências práticas do cliente final é o que fecha contratos.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como configurar mensagens automáticas no WhatsApp Business sem parecer um robô frio que afasta clientes",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Passo a passo prático para configurar saudação e ausência com tom humano, direcionando o lead para a triagem rápida sem travar o contato com menus intermináveis.",
+        "score": 9.2
+      },
+      {
+        "topic": "Regras da Vigilância e CRM sobre divulgar 'terapias inovadoras' ou substâncias da moda sem aprovação definitiva",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Esclarece o perigo ético e sanitário de associar o perfil da clínica a substâncias virais ou tendências antes da validação da Anvisa, detalhando o que pode ser citado como informativo sem sofrer sanções.",
+        "score": 9.1
+      },
+      {
+        "topic": "Imagine este cenário: seu cliente corporativo decide instalar energia solar e a concessionária reprova o projeto técnico na primeira análise",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cria a simulação de uma reprovação de parecer de acesso pela concessionária e apresenta o protocolo transparente de alinhamento com o cliente para reter o contrato sem quebrar a confiança.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro de enviar a proposta comercial de energia solar em PDF fechado sem uma mensagem de contexto no WhatsApp",
+        "pillar": "erros",
+        "niche": "energia solar",
+        "angle": "Analisa por que enviar direto o arquivo técnico assusta o cliente leigo e causa silêncio ('vácuo'), ensinando o roteiro exato de três mensagens de introdução para abrir o PDF.",
+        "score": 9
+      },
+      {
+        "topic": "Página única (One Page) ou site completo com páginas dedicadas por especialidade: qual escolher?",
+        "pillar": "comparacao",
+        "niche": "clínicas e consultórios",
+        "angle": "Compara conversão rápida para anúncios pontuais contra profundidade para ranqueamento de SEO no Google Maps/Orgânico, orientando exatamente o momento de transição de um modelo para outro.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 2 minutos para sua proposta de energia solar: os 4 itens que tiram o medo de prejuízo do cliente",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Autoavaliação rápida do layout da proposta: clareza na garantia do inversor, plano de homologação na concessionária, estimativa de geração em dias nublados e contato do suporte pós-obra.",
+        "score": 8.9
+      },
+      {
+        "topic": "Brasil se consolida como o 3º maior usuário de IA: o que muda para as PMEs que automatizam o primeiro contato com clientes?",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Apoia-se na constatação de mercado sobre a maturidade do consumidor brasileiro com IA para orientar como pequenas empresas devem usar agentes virtuais sem frustrar o cliente que busca empatia imediata.",
+        "score": 8.8
+      }
+    ],
+    "release": {
+      "tag": "post-a5f9f483",
+      "files": [
+        "post-01.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/a5f9f483/story-01.jpg",
+        "out/a5f9f483/story-02.jpg",
+        "out/a5f9f483/story-03.jpg",
+        "out/a5f9f483/story-04.jpg",
+        "out/a5f9f483/story-05.jpg"
+      ]
+    },
+    "messageId": 585
   }
 ]
