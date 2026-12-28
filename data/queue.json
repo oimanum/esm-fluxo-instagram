@@ -8478,5 +8478,166 @@
       ]
     },
     "messageId": 585
+  },
+  {
+    "id": "ccd49c66",
+    "topic": "Apresentar a proposta comercial de energia solar pelo 'tempo de payback' ou pelo 'retorno comparado à renda fixa (CDI)'?",
+    "angle": "Compara duas formas de apresentar a viabilidade financeira do projeto solar, mostrando por que falar apenas em anos de retorno trava negociações de tíquete alto, enquanto mostrar a rentabilidade anual frente aos investimentos bancários acelera a tomada de decisão.",
+    "pillar": "comparacao",
+    "niche": "energia solar",
+    "format": "carousel",
+    "post": {
+      "label": "PROPOSTA COMERCIAL SOLAR",
+      "hook": "Payback ou CDI: qual faz seu cliente **assinar a proposta solar**?",
+      "sub": "Entenda qual formato de apresentação acelera a decisão em projetos de maior valor",
+      "script": "Payback ou CDI: qual faz seu cliente assinar a proposta solar? | Falar só em anos de retorno esfria a negociação | Como apresentar a viabilidade financeira | Mude a conversa na proposta comercial | Propostas digitais que convertem mais contatos | Fale com a ESM Web pelo link da bio",
+      "caption": "Se você vende energia solar para projetos comerciais ou de maior valor, focar só no tempo de retorno pode estar travando seus contratos.\n\nQuando o cliente ouve sobre anos de payback, a mente dele foca na espera e no valor investido saindo do caixa.\n\nMas quem decide investimentos em empresas analisa o dinheiro de outro jeito: comparando com onde o capital já está aplicado, como a renda fixa ou CDI.\n\nAo mostrar a rentabilidade anual da energia solar frente aos rendimentos bancários tradicionais, a percepção muda. O sistema deixa de parecer um custo alto e vira um investimento de rentabilidade clara.\n\nComo aplicar no seu comercial:\n1. Pare de usar o payback em anos como único argumento de fechamento.\n2. Mostre a rentabilidade anual percentual sobre o valor total do projeto.\n3. Compare essa taxa direta com a renda fixa para mostrar a vantagem real.\n\nSeu cliente decide rápido quando enxerga o ganho financeiro no formato que ele já está acostumado a analisar.\n\nPara apresentar esses números de forma clara, a ESM Web desenvolve páginas e sistemas comerciais sob medida com simuladores interativos e WhatsApp integrado. O cliente entende o retorno e chama sua equipe na hora.",
+      "hashtags": [
+        "#energiasolar",
+        "#integradorsolar",
+        "#proposatacomercial",
+        "#vendasdesolar",
+        "#esmweb"
+      ],
+      "cta": "Fale com a nossa equipe pelo **link da bio**",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "O ERRO NA APRESENTAÇÃO",
+          "title": "Falar só em anos de retorno **esfria a negociação**",
+          "body": "Quando você foca apenas no tempo de retorno, o cliente pensa na espera e no risco do capital travado."
+        },
+        {
+          "kind": "versus",
+          "title": "Como apresentar a viabilidade financeira",
+          "bad": {
+            "label": "FOCO EM PAYBACK",
+            "text": "Destacar os **anos de espera** para recuperar o valor."
+          },
+          "good": {
+            "label": "FOCO EM CDI",
+            "text": "Comparar a **rentabilidade anual** com a renda fixa do banco."
+          },
+          "tip": {
+            "label": "MUDANÇA DE PERCEPÇÃO",
+            "text": "O cliente entende o projeto solar como investimento líquido."
+          },
+          "why": "Empresários tomam decisão comparando o retorno do projeto com o rendimento do caixa no banco."
+        },
+        {
+          "kind": "numbered",
+          "n": 1,
+          "title": "Mude a conversa na proposta comercial",
+          "body": "Apresente a economia gerada como uma taxa de rendimento anual sobre o capital investido na instalação.",
+          "card": {
+            "label": "NA PRÁTICA",
+            "text": "Mostre quanto o dinheiro **rende no telhado** comparado ao banco."
+          }
+        }
+      ],
+      "bridge": {
+        "title": "Propostas digitais que **convertem mais contatos**",
+        "text": "Criamos landing pages e sistemas sob medida com simuladores de economia solar para seu cliente entender o retorno e chamar no WhatsApp."
+      }
+    },
+    "media": [
+      "out/ccd49c66/slide-01.jpg",
+      "out/ccd49c66/slide-02.jpg",
+      "out/ccd49c66/slide-03.jpg",
+      "out/ccd49c66/slide-04.jpg",
+      "out/ccd49c66/slide-05.jpg",
+      "out/ccd49c66/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-28T19:58:21.958Z",
+    "alternatives": [
+      {
+        "topic": "Imagine este cenário: um funcionário que cuidava do seu Google e dos anúncios é desligado sem você ter o acesso master das contas",
+        "pillar": "cenario",
+        "niche": "clínicas e consultórios",
+        "angle": "Constrói a hipótese comum em clínicas em que acessos críticos de marketing e presença local ficam vinculados ao e-mail pessoal de um colaborador, ensinando como estruturar uma conta corporativa proprietária para proteger os ativos digitais da empresa.",
+        "score": 9.5
+      },
+      {
+        "topic": "Por dentro da IA: como ChatGPT e Perplexity escolhem quais empresas locais recomendar quando um usuário pede indicação",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Explica a lógica de busca generativa por trás das IAs: como elas cruzam dados do Google Perfil de Empresa, coerência de menções (nome, endereço e telefone) em portais e estrutura clara do site para decidir quais negócios locais merecem ser indicados.",
+        "score": 9.4
+      },
+      {
+        "topic": "Como configurar o fluxo de triagem no WhatsApp Business para qualificar o cliente jurídico sem parecer um robô frio",
+        "pillar": "tutorial",
+        "niche": "advocacia",
+        "angle": "Passo a passo prático para configurar mensagens automáticas e etiquetas no WhatsApp Business, ensinando o advogado a filtrar a área do direito e a urgência do caso logo no primeiro contato sem quebrar o tom humanizado da advocacia.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de fechar contratos de energia solar sem consultar antes a viabilidade técnica de inversão de fluxo na concessionária",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende uma posição forte contra a pressa de vender projetos antes de avaliar os limites da rede local, apontando como a reprovação da distribuidora após o contrato assinado queima a reputação do integrador e gera cancelamentos em série.",
+        "score": 9.2
+      },
+      {
+        "topic": "Telemedicina e atendimento online: o que a legislação exige sobre prontuário seguro e assinatura com certificado ICP-Brasil",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Esclarece em linguagem acessível as exigências legais do CFM para consultas remotas, explicando os riscos de enviar receitas e laudos em PDF comum sem certificação digital e como adequar o fluxo digital para evitar processos éticos.",
+        "score": 9.1
+      },
+      {
+        "topic": "Checklist de 4 pontos na primeira consulta estética: sua equipe vende tratamento ou apenas entrega orçamento?",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Lista rápida de conferência para a dona da clínica checar se o atendimento presencial faz escuta ativa, diagnóstico visual de valor e ancoragem de procedimento, ou se está apenas imprimindo uma folha de valores para a paciente pechinchar no concorrente.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: postar todo santo dia no Instagram é indispensável para manter a agenda da clínica estética lotada?",
+        "pillar": "mitos",
+        "niche": "estética",
+        "angle": "Derruba o mito da produção diária exaustiva de conteúdo e explica a diferença entre visualização de curiosos e demanda de quem quer comprar, ensinando a focar em prova social estruturada e páginas locais de conversão que funcionam mesmo sem posts diários.",
+        "score": 9
+      },
+      {
+        "topic": "Google aperta o cerco contra mutirões de avaliações suspeitas: o que fazer para proteger a nota do seu perfil local",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz as novas diretrizes do Google Maps de remoção de reviews artificiais ou incentivados em massa, ensinando o proprietário a solicitar avaliações de forma cadenciada, legítima e sem truques que possam causar a suspensão temporária do perfil.",
+        "score": 9
+      },
+      {
+        "topic": "O erro fatal de pedir CPF e dados excessivos no primeiro formulário do site do seu escritório",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Analisa o erro comum de transformar o formulário de contato do site em uma petição inicial com dezenas de campos, demonstrando o efeito direto no abandono da página e ensinando a coletar apenas os dados estritamente necessários para iniciar a conversa.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-ccd49c66",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/ccd49c66/story-01.jpg",
+        "out/ccd49c66/story-02.jpg",
+        "out/ccd49c66/story-03.jpg",
+        "out/ccd49c66/story-04.jpg"
+      ]
+    },
+    "messageId": 598
   }
 ]
