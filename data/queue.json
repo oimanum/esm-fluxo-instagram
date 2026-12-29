@@ -8639,5 +8639,135 @@
       ]
     },
     "messageId": 598
+  },
+  {
+    "id": "eb97bdff",
+    "topic": "Investir R$ 1.000 em Google Ads ou otimizar o Google Maps: por onde começar no escritório de advocacia?",
+    "angle": "Compara o investimento inicial em tráfego pago de intenção imediata contra o posicionamento local orgânico, orientando qual escolher segundo a área de atuação do escritório.",
+    "pillar": "comparacao",
+    "niche": "advocacia",
+    "format": "carousel",
+    "post": {
+      "label": "ESTRATÉGIA JURÍDICA",
+      "hook": "Google Ads ou Google Maps: **onde seu escritório atrai** mais clientes?",
+      "sub": "Descubra qual canal escolher para aumentar os agendamentos de consultas.",
+      "script": "Google Ads ou Google Maps: onde seu escritório atrai mais clientes? | Qual canal escolher? | O risco da demora no carregamento | A estrutura que converte o visitante | Fale conosco no WhatsApp pelo link da bio",
+      "caption": "Seu escritório precisa de contatos urgentes ou busca construir autoridade local na região? A resposta define por onde começar.\n\nSe você atua com causas de decisão imediata — como direito trabalhista, de família ou criminal —, o Google Ads posiciona seu escritório no topo das buscas exatamente quando o potencial cliente procura um advogado.\n\nPor outro lado, para quem atende demandas corporativas ou depende de atendimentos presenciais no bairro, otimizar a ficha no Google Maps constrói reputação orgânica e atrai contatos sem custo por clique.\n\nO erro principal é investir em qualquer um desses canais e enviar o visitante para um link lento. Um estudo do Google (The Need for Mobile Speed) mostra que 53% das visitas em celular são abandonadas quando a página demora mais de 3 segundos para carregar.\n\nSe o site não abre rápido, você gasta orçamento e perde potenciais contratos antes mesmo da primeira mensagem no WhatsApp.\n\nNa ESM Web, desenvolvemos landing pages sob medida para escritórios de advocacia, com carregamento instantâneo e foco total em converter o clique em agendamento.\n\nFale conosco no WhatsApp pelo link da bio.",
+      "hashtags": [
+        "#advocacia",
+        "#marketingjuridico",
+        "#escritoriodeadvocacia",
+        "#direito",
+        "#esmweb"
+      ],
+      "cta": "Fale conosco no WhatsApp pelo **link da bio**",
+      "bridge": {
+        "title": "A estrutura que converte o visitante",
+        "text": "Não adianta atrair a busca se a página demora. Desenvolvemos landing pages rápidas para escritórios de advocacia transformarem cliques em atendimentos no WhatsApp."
+      }
+    },
+    "media": [
+      "out/eb97bdff/slide-01.jpg",
+      "out/eb97bdff/slide-02.jpg",
+      "out/eb97bdff/slide-03.jpg",
+      "out/eb97bdff/slide-04.jpg",
+      "out/eb97bdff/slide-05.jpg",
+      "out/eb97bdff/slide-06.jpg",
+      "out/eb97bdff/slide-07.jpg",
+      "out/eb97bdff/slide-08.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-29T17:10:10.606Z",
+    "alternatives": [
+      {
+        "topic": "O formulário com 6 campos no site que faz 80% dos pacientes desistirem do agendamento",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Mostra o erro de colocar formulários longos na primeira dobra da página de celular e como substituir por um fluxo direto que aumenta os contatos de novos pacientes.",
+        "score": 9.5
+      },
+      {
+        "topic": "'Clique aqui e fale com o advogado': o botão no seu anúncio do Instagram pode violar o Provimento da OAB?",
+        "pillar": "regras",
+        "niche": "advocacia",
+        "angle": "Esclarece como o Provimento 205/2021 da OAB regulamenta chamadas para ação (CTAs) em anúncios pagos, ensinando termos permitidos para captação ética.",
+        "score": 9.5
+      },
+      {
+        "topic": "WhatsApp Business bloqueado por spam: o que mudou na política da Meta e como evitar a perda do número",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Explica as novas diretrizes da Meta sobre envio de mensagens automáticas e como configurar a saudação inicial do WhatsApp sem acionar o filtro anti-spam da plataforma.",
+        "score": 9.4
+      },
+      {
+        "topic": "Checklist de 4 pontos: o protocolo de acompanhamento no WhatsApp para não deixar orçamentos 'frios' sumirem",
+        "pillar": "checklist",
+        "niche": "estética",
+        "angle": "Apresenta uma lista curta de verificação diária para o gestor auditar se a recepção faz os retornos de 24h, 48h e 7 dias com clientes que não fecharam de primeira.",
+        "score": 9.4
+      },
+      {
+        "topic": "Atende em várias cidades? O passo a passo para cadastrar a área de cobertura no Google sem ter a conta suspensa",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Ensina integradores solares a configurar corretamente o raio de atendimento no Perfil da Empresa sem precisar cadastrar endereços falsos em cada município.",
+        "score": 9.3
+      },
+      {
+        "topic": "Por que a proposta da sua empresa não aparece nas buscas por 'quanto custa energia solar em [sua cidade]'?",
+        "pillar": "bastidor",
+        "niche": "energia solar",
+        "angle": "Revela como o algoritmo do Google interpreta pesquisas de intenção comercial por preços de projetos solares e o que a página precisa conter para ser exibida no topo.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine este cenário: um cliente posta nas redes sociais que a instalação das placas solares atrasou 15 dias",
+        "pillar": "cenario",
+        "niche": "energia solar",
+        "angle": "Cria uma situação hipotética de crise de imagem online e apresenta o protocolo interno de resposta rápida da diretoria para conter o dano à reputação da marca.",
+        "score": 9.3
+      },
+      {
+        "topic": "Pare de publicar fotos de banco de imagens de modelos no Instagram da sua clínica estética",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende que imagens genéricas de bancos de fotos diminuem a percepção de valor do procedimento e orienta quais fotos reais da equipe e espaço geram mais agendamentos.",
+        "score": 9.2
+      },
+      {
+        "topic": "Mito ou verdade: é preciso investir pelo menos R$ 3.000 por mês para ter resultado com anúncios no Google?",
+        "pillar": "mitos",
+        "niche": "negócio local em geral",
+        "angle": "Derruba o mito do orçamento mínimo alto para negócios locais, explicando como campanhas com foco em raio de quilometragem curto funcionam com verbas menores.",
+        "score": 9.1
+      }
+    ],
+    "release": {
+      "tag": "post-eb97bdff",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "slide-07.jpg",
+        "slide-08.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/eb97bdff/story-01.jpg",
+        "out/eb97bdff/story-02.jpg",
+        "out/eb97bdff/story-03.jpg",
+        "out/eb97bdff/story-04.jpg"
+      ]
+    },
+    "messageId": 612
   }
 ]
