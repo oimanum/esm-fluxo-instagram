@@ -8769,5 +8769,173 @@
       ]
     },
     "messageId": 612
+  },
+  {
+    "id": "9c877d10",
+    "topic": "Seu paciente consome Ozempic ou Mounjaro? A alteração na anamnese estética que evita complicações e perda de clientes",
+    "angle": "Com o avanço dos medicamentos GLP-1, a rápida perda de gordura facial e flacidez alteram os resultados de bioestimuladores e preenchedores. O dono aprende 3 perguntas obrigatórias para incluir na ficha de avaliação e evitar procedimentos inadequados.",
+    "pillar": "noticia",
+    "niche": "clínicas e estética",
+    "format": "carousel",
+    "post": {
+      "label": "ESTÉTICA E GESTÃO",
+      "hook": "Evite **perder pacientes de estética** atualizando sua anamnese hoje",
+      "sub": "Perguntas simples na avaliação evitam retrabalho e queixas na clínica",
+      "script": "O uso de GLP-1 muda o resultado | Pergunta sobre uso recente | Mapeie o ritmo da perda | Ajuste a expectativa",
+      "caption": "O aumento no uso de medicamentos GLP-1 trouxe um desafio novo para as clínicas de estética.\n\nA perda rápida de gordura facial muda a sustentação do rosto. Se você aplica bioestimulador ou preenchedor sem saber que o paciente usa essa medicação, o resultado pode durar menos ou parecer insatisfatório em poucas semanas.\n\nPara proteger a reputação da sua clínica e evitar insatisfação, inclua estas orientações na anamnese:\n\n1. Pergunte diretamente sobre o uso recente de medicamentos para emagrecimento.\n2. Avalie se o peso do paciente já estabilizou antes de definir o volume da aplicação.\n3. Alinhe que a perda de gordura contínua pode exigir retoques em prazos diferentes.\n\nQuando o atendimento é organizado, sua equipe não perde tempo e o paciente confia no seu trabalho.\n\nSe a sua clínica ainda sofre com fichas em papel ou faltas na agenda, a ESM Web desenvolve sites e sistemas com agendamento online e ficha digital integrada ao WhatsApp.",
+      "hashtags": [
+        "#esteticaavancada",
+        "#gestaodeclinicas",
+        "#anamneseestetica",
+        "#biomedicinaestetica",
+        "#harmonizacaofacial"
+      ],
+      "cta": "Fale conosco **pelo link da bio**",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "ALERTA DE ANAMNESE",
+          "title": "O uso de GLP-1 **muda o resultado** dos preenchedores",
+          "body": "A perda rápida de gordura facial altera a sustentação do rosto e exige recalcular o plano da clínica."
+        },
+        {
+          "kind": "numbered",
+          "n": 1,
+          "title": "Pergunta sobre uso recente",
+          "body": "Inclua na ficha se o paciente usou medicamentos para emagrecer nos últimos meses.",
+          "card": {
+            "label": "O QUE MUDA",
+            "text": "Identifica a causa da perda súbita de volume facial"
+          }
+        },
+        {
+          "kind": "numbered",
+          "n": 2,
+          "title": "Mapeie o ritmo da perda",
+          "body": "Confira se o peso corporal já estabilizou antes de planejar a sustentação.",
+          "card": {
+            "label": "O QUE MUDA",
+            "text": "Evita aplicar produto enquanto a face ainda perde gordura"
+          }
+        },
+        {
+          "kind": "numbered",
+          "n": 3,
+          "title": "Ajuste a expectativa",
+          "body": "Explique que a variação de peso pode exigir manutenção em prazos menores.",
+          "card": {
+            "label": "O QUE MUDA",
+            "text": "Impede que o paciente atribua a perda de volume a uma falha técnica"
+          }
+        }
+      ],
+      "bridge": {
+        "title": "Ficha no papel gera falhas",
+        "text": "Um sistema sob medida com ficha digital e WhatsApp integrado organiza as avaliações da sua clínica."
+      }
+    },
+    "media": [
+      "out/9c877d10/slide-01.jpg",
+      "out/9c877d10/slide-02.jpg",
+      "out/9c877d10/slide-03.jpg",
+      "out/9c877d10/slide-04.jpg",
+      "out/9c877d10/slide-05.jpg",
+      "out/9c877d10/slide-06.jpg",
+      "out/9c877d10/slide-07.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-30T16:57:00.916Z",
+    "alternatives": [
+      {
+        "topic": "Você manda 'Confirmado?' na véspera? O erro na mensagem do WhatsApp que aumenta a taxa de faltas na clínica",
+        "pillar": "erros",
+        "niche": "clínicas e consultórios",
+        "angle": "Enviar confirmação binária (sim/não) facilita o cancelamento impulsivo. O post ensina a reescrever a mensagem incluindo instrução de preparo e link para reagendamento antecipado, reduzindo o no-show na agenda.",
+        "score": 9.5
+      },
+      {
+        "topic": "Checklist de fechamento pós-consulta jurídica: 4 passos no WhatsApp para o cliente assinar o contrato antes de procurar outro escritório",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Quando o cliente diz 'vou pensar' e some pós-atendimento. Uma lista de 4 itens (resumo dos direitos discutidos, proposta com validade, link direto de assinatura e canal rápido de dúvidas) para a recepção aplicar logo após a reunião.",
+        "score": 9.4
+      },
+      {
+        "topic": "Imagine este cenário: a conta de anúncios da sua empresa é bloqueada por denúncia bem na semana de maior volume de agendamentos",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Cenário hipotético de contingência. Mostra o impacto da dependência de um único canal de anúncios e ensina 2 medidas preventivas (gerenciador reserva e backup da base de contatos) para a empresa não parar de vender.",
+        "score": 9.4
+      },
+      {
+        "topic": "Mito ou verdade: criar um novo perfil no Google para 'esconder' avaliações negativas antigas recupera a reputação da clínica?",
+        "pillar": "mitos",
+        "niche": "clínicas e estética",
+        "angle": "Desmistifica a ideia de apagar a ficha antiga e recriar do zero. Mostra que o algoritmo detecta duplicidade de endereço/CNPJ, suspende a conta nova e ensina o protocolo correto para diluir e contestar avaliações injustas.",
+        "score": 9.3
+      },
+      {
+        "topic": "Tutorial passo a passo: como ativar a 'Reserva de Vaga Direta' no perfil do Google para não perder clientes fora do horário comercial",
+        "pillar": "tutorial",
+        "niche": "negócio local em geral",
+        "angle": "Passo a passo simples e gratuito para configurar o link prioritário de agendamento no perfil do Google Meu Negócio, capturando novos contatos de madrugada ou nos finais de semana sem depender de atendente humano.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de enviar propostas comerciais de energia solar com 15 páginas técnicas no primeiro contato pelo WhatsApp",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Propostas carregadas de gráficos e termos técnicos no primeiro atendimento assustam o comprador. Defende o uso de um resumo executivo de 1 página com foco em economia financeira e garantias antes do envio do projeto completo.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pagar comissão por cliente ou paciente indicado: o que o conselho de ética do seu nicho proíbe e como criar parcerias legais",
+        "pillar": "regras",
+        "niche": "advocacia e clínicas",
+        "angle": "Esclarece de forma simples por que repassar porcentagem de honorários ou procedimentos a terceiros pode gerar processo ético no conselho profissional e ensina a formatar parcerias interdisciplinares dentro da lei.",
+        "score": 9.1
+      },
+      {
+        "topic": "Por dentro da mente do cliente: por que 70% das pessoas desistem de preencher formulários em sites e como o botão do WhatsApp resolve isso",
+        "pillar": "bastidor",
+        "niche": "advocacia",
+        "angle": "Explica o comportamento de urgência do cliente que busca serviços jurídicos no celular e mostra como configurar uma mensagem inicial pré-preenchida no botão do WhatsApp para dobrar a taxa de conversão do site.",
+        "score": 9.1
+      },
+      {
+        "topic": "Sistema solar Híbrido (com bateria) vs On-Grid tradicional: quando vale a pena propor a solução mais dispendiosa para o cliente comercial?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Com as mudanças na tarifação de energia, compara quando a proposta comercial deve incluir armazenamento para evitar concorrência focada apenas em preço por Watt pico, aumentando a margem do projeto.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-9c877d10",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "slide-07.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/9c877d10/story-01.jpg",
+        "out/9c877d10/story-02.jpg",
+        "out/9c877d10/story-03.jpg",
+        "out/9c877d10/story-04.jpg",
+        "out/9c877d10/story-05.jpg"
+      ]
+    },
+    "messageId": 626
   }
 ]
