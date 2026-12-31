@@ -8937,5 +8937,175 @@
       ]
     },
     "messageId": 626
+  },
+  {
+    "id": "d5ec0981",
+    "topic": "Como configurar uma régua de mensagem pós-instalação no WhatsApp para evitar surpresas com a primeira fatura da concessionária",
+    "angle": "Ensina o integrador solar a criar um passo a passo automatizado de acompanhamento que explica a transição do primeiro boleto da distribuidora ao cliente, zerando chamados de reclamação e inadimplência pós-venda.",
+    "pillar": "tutorial",
+    "niche": "energia solar",
+    "format": "carousel",
+    "post": {
+      "label": "PÓS-VENDA SOLAR",
+      "hook": "Como **evitar reclamações** na primeira conta de luz do seu cliente solar",
+      "sub": "Monte uma régua no WhatsApp hoje para zerar chamados no pós-venda",
+      "script": "Como evitar reclamações na primeira conta de luz do seu cliente solar | O cliente acha que a fatura vai zerar no primeiro mês | Como avisar o cliente | As 3 mensagens do seu pós-venda | Mensagens manuais ficam pelo caminho quando a empresa cresce | Chame a ESM Web no WhatsApp pelo link da bio",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "O ERRO MAIS COMUM",
+          "title": "O cliente acha que a **fatura vai zerar** no primeiro mês",
+          "body": "A distribuidora cobra o período proporcional e a taxa mínima. Se você não avisa antes, o cliente acha que a usina está com defeito e trava o pagamento."
+        },
+        {
+          "kind": "versus",
+          "title": "Como avisar o cliente",
+          "bad": {
+            "label": "ERRO COMUM",
+            "text": "Esperar o cliente reclamar da conta para tentar explicar como funciona a distri…"
+          },
+          "good": {
+            "label": "JEITO CERTO",
+            "text": "Enviar avisos **antes da fatura chegar** alinhando a transição da leitura."
+          },
+          "tip": {
+            "label": "COMO FAZER HOJE",
+            "text": "Deixe as respostas rápidas salvas no WhatsApp Business da sua empresa."
+          },
+          "why": "Avisar antes transforma um cliente assustado em um cliente que indica seu trabalho."
+        },
+        {
+          "kind": "list",
+          "title": "As 3 mensagens do seu pós-venda",
+          "tag": "PASSO A PASSO",
+          "items": [
+            {
+              "name": "Dia do troco do medidor",
+              "desc": "Explica que a usina começou a gerar, mas que o ciclo da distribuidora…"
+            },
+            {
+              "name": "15 dias pós-ligação",
+              "desc": "Lembra que a primeira fatura ainda pode vir com consumo anterior à tr…"
+            },
+            {
+              "name": "Dia da primeira fatura",
+              "desc": "Envia um modelo visual mostrando onde fica o saldo de créditos e a ta…"
+            }
+          ]
+        }
+      ],
+      "bridge": {
+        "title": "Mensagens manuais **ficam pelo caminho** quando a empresa cresce",
+        "text": "Um sistema com WhatsApp integrado dispara a régua pós-instalação no momento exato da homologação, sem depender da memória do seu integrador."
+      },
+      "cta": "Chame a ESM Web no **WhatsApp pelo link da bio**",
+      "caption": "O cliente assina o contrato solar esperando economia imediata. Só que a primeira fatura da distribuidora quase nunca vem zerada.\n\nEla traz dias de consumo antes da troca do relógio medidor, o custo de disponibilidade e a taxa de iluminação pública. Quando o cliente abre o boleto sem saber disso, a reação é imediata: liga bravo para a sua empresa ou segura a última parcela do projeto.\n\nPara evitar esse desgaste, crie uma régua de aviso simples no WhatsApp Business:\n\n1. No dia da vistoria e troca do medidor: mande uma mensagem comemorando a ligação da usina e avisando que a distribuidora tem um ciclo de leitura próprio.\n2. No meio do primeiro mês: envie um lembrete curto dizendo que a primeira fatura será proporcional e não cobrirá os 30 dias cheios de geração.\n3. Na semana de vencimento: mande um guia rápido mostrando onde olhar o saldo de energia injetada no boleto da concessionária.\n\nQuando sua operação cresce, fazer esse envio manual para cada homologação toma tempo e gera esquecimentos.\n\nÉ aí que entra um sistema sob medida: sua empresa conecta o fluxo de atendimento ao WhatsApp para automatizar o acompanhamento pós-instalação, garantindo que todo cliente receba a orientação certa no momento exato.\n\nQuer organizar o atendimento e o pós-venda da sua empresa de energia solar?\n\nChame a ESM Web no WhatsApp pelo link da bio.",
+      "hashtags": [
+        "energiasolar",
+        "integradorsolar",
+        "posvendasolar",
+        "automação",
+        "esmweb"
+      ]
+    },
+    "media": [
+      "out/d5ec0981/slide-01.jpg",
+      "out/d5ec0981/slide-02.jpg",
+      "out/d5ec0981/slide-03.jpg",
+      "out/d5ec0981/slide-04.jpg",
+      "out/d5ec0981/slide-05.jpg",
+      "out/d5ec0981/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2026-12-31T17:07:33.657Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de proteção digital: 4 verificações rápidas para evitar o sequestro do WhatsApp e da conta comercial do escritório",
+        "pillar": "checklist",
+        "niche": "advocacia",
+        "angle": "Lista prática de auditoria de segurança (autenticação de dois fatores, PIN de transferência de chip, e-mail de recuperação e checagem de sessões ativas) para o advogado garantir a blindagem das contas da bancada.",
+        "score": 9.6
+      },
+      {
+        "topic": "O paciente solicitou a cópia do prontuário por e-mail: o que a LGPD exige para não expor seu consultório a multas",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Orienta o passo a passo seguro para envio digital de dados sensíveis de saúde, incluindo autenticação do solicitante e termo de ciência de envio, protegendo o médico e o consultório contra sanções de vazamento de dados.",
+        "score": 9.5
+      },
+      {
+        "topic": "Meta libera assistentes de IA nativos para automação no WhatsApp Business: como configurar sem deixar o atendimento frio ou robotizado",
+        "pillar": "noticia",
+        "niche": "negócio local em geral",
+        "angle": "Traduz a liberação das novas ferramentas de automação nativa da Meta, mostrando quais etapas do atendimento devem ser automatizadas pela IA e onde o atendente humano deve obrigatoriamente assumir a conversa para garantir vendas.",
+        "score": 9.4
+      },
+      {
+        "topic": "Como a Inteligência Artificial do Google seleciona as empresas indicadas quando o cliente pesquisa por voz 'onde encontrar um serviço perto de mim'",
+        "pillar": "bastidor",
+        "niche": "negócio local em geral",
+        "angle": "Desvenda o funcionamento da busca semântica por voz e assistentes de IA, mostrando como a consistência do NAP (Nome, Endereço e Telefone) em diferentes diretórios faz sua empresa ser a resposta recomendada.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mito ou verdade: assinar contratos e procurações de clientes por aplicativo sem certificado ICP-Brasil pode ser anulado na Justiça?",
+        "pillar": "mitos",
+        "niche": "advocacia",
+        "angle": "Desmistifica a validade jurídica de plataformas de assinatura eletrônica simples (como ZapSign e Clicksign) frente ao Gov.br e ICP-Brasil para contratos honorários, mostrando qual modelo garante execução sem riscos de contestação.",
+        "score": 9.2
+      },
+      {
+        "topic": "Imagine que sua secretária principal faltou hoje e a pessoa substituta não sabe como responder às dúvidas dos contatos recebidos",
+        "pillar": "cenario",
+        "niche": "clínicas e consultórios",
+        "angle": "Cria a hipótese de um gargalo no atendimento para demonstrar a falta de padronização, ensinando o dono a estruturar um script básico com respostas prontas e fluxo de triagem salvo no próprio WhatsApp Business.",
+        "score": 9.2
+      },
+      {
+        "topic": "O erro de cadastrar o nome da sua clínica no Google Maps sem incluir a especialidade ou a região principal",
+        "pillar": "erros",
+        "niche": "estética",
+        "angle": "Explica como usar apenas o nome fantasia no perfil do Google impede que o algoritmo conecte seu negócio às buscas por procedimentos no raio local, e mostra a forma correta de ajustar a razão/nome de exibição dentro das diretrizes.",
+        "score": 9.1
+      },
+      {
+        "topic": "Pare de tentar vender sistemas de energia solar postando fotos técnicas de inversores e cabos no Instagram",
+        "pillar": "opiniao",
+        "niche": "energia solar",
+        "angle": "Defende que postar especificações técnicas afasta o cliente leigo que busca previsibilidade financeira, e ensina a substituir imagens de equipamentos por estudos de caso visuais de faturas reais antes e depois.",
+        "score": 9.1
+      },
+      {
+        "topic": "Avaliação presencial paga vs consulta gratuita: qual modelo reduz faltas e atrai clientes realmente dispostos a fechar?",
+        "pillar": "comparacao",
+        "niche": "estética",
+        "angle": "Compara o impacto na taxa de comparecimento e na conversão ao cobrar um valor de consulta que abata no tratamento versus oferecer avaliação sem custo, indicando o momento certo de transição para cada clínica.",
+        "score": 9
+      }
+    ],
+    "release": {
+      "tag": "post-d5ec0981",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/d5ec0981/story-01.jpg",
+        "out/d5ec0981/story-02.jpg",
+        "out/d5ec0981/story-03.jpg",
+        "out/d5ec0981/story-04.jpg"
+      ]
+    },
+    "messageId": 638
   }
 ]
