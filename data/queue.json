@@ -9107,5 +9107,135 @@
       ]
     },
     "messageId": 638
+  },
+  {
+    "id": "85aca77d",
+    "topic": "Como usar a inteligência artificial para triar mensagens no WhatsApp sem perder o toque humano",
+    "angle": "Passo a passo prático para configurar respostas automáticas inteligentes que separam dúvidas simples de orçamentos complexos, garantindo que o gestor atenda só o que importa sem deixar o cliente sem resposta.",
+    "pillar": "tutorial",
+    "niche": "negócio local em geral",
+    "format": "carousel",
+    "post": {
+      "label": "ATENDIMENTO NO WHATSAPP",
+      "hook": "Como **atender mais clientes** no WhatsApp sem passar o dia respondendo preço",
+      "sub": "Passo a passo para filtrar dúvidas e focar no que dá lucro.",
+      "script": "Como atender mais clientes no WhatsApp sem passar o dia respondendo preço | Crie 3 opções no menu inicial | Triagem na prática | Quando a demanda cresce, o filtro manual não basta | Clique no link da bio para ajustar seu atendimento",
+      "caption": "Você passa boa parte do dia respondendo 'qual o valor?' no WhatsApp e quase não tem tempo para fechar negócios?\n\nSe o cliente espera muito por uma resposta, ele chama o concorrente. Por outro lado, se você passa horas digitando as mesmas informações simples, o atendimento de quem quer comprar perde qualidade.\n\nA solução é estruturar uma triagem rápida para separar dúvidas simples de conversas de fechamento:\n\n1. Ative a saudação automática com menu numérico (1. Agendamento, 2. Dúvidas frequentes, 3. Orçamento).\n2. Cadastre respostas rápidas para dúvidas repetitivas (como endereço, horários e formas de pagamento).\n3. Deixe a automação responder o básico e entre na conversa pessoalmente só para negociar e agendar.\n\nDessa forma, o cliente recebe atendimento imediato e você dedica seu tempo ao que traz faturamento.\n\nConforme o volume de mensagens aumenta, as funções básicas do aplicativo não dão conta. Um site ou sistema sob medida criado pela ESM Web organiza essa entrada de contatos, integrando formulários de agendamento e triagem automática ao seu WhatsApp para você não perder oportunidades.\n\nFale com a ESM Web no link da bio para organizar seu atendimento.",
+      "hashtags": [
+        "#atendimentowhatsapp",
+        "#negocioslocais",
+        "#gestaodenegocios",
+        "#whatsappbusiness",
+        "#esmweb"
+      ],
+      "cta": "Clique no link da bio para **transformar seu atendimento**",
+      "bridge": {
+        "title": "Quando a demanda cresce, o filtro manual não basta",
+        "text": "Um sistema ou site sob medida integra seu WhatsApp ao CRM, agendando consultas e triando orçamentos automaticamente sem você perder nenhum cliente."
+      }
+    },
+    "media": [
+      "out/85aca77d/slide-01.jpg",
+      "out/85aca77d/slide-02.jpg",
+      "out/85aca77d/slide-03.jpg",
+      "out/85aca77d/slide-04.jpg",
+      "out/85aca77d/slide-05.jpg",
+      "out/85aca77d/slide-06.jpg",
+      "out/85aca77d/slide-07.jpg",
+      "out/85aca77d/slide-08.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2027-01-01T17:18:03.647Z",
+    "alternatives": [
+      {
+        "topic": "Checklist de 4 minutos para auditar se a página de contato do seu site está pronta para converter acessos em leads",
+        "pillar": "checklist",
+        "niche": "negócio local em geral",
+        "angle": "Lista curta de autoavaliação com os elementos essenciais que precisam estar visíveis na primeira dobra da página para evitar a fuga do visitante.",
+        "score": 9.6
+      },
+      {
+        "topic": "O que pode e o que não pode na divulgação de parcerias com influenciadores para profissionais de saúde",
+        "pillar": "regras",
+        "niche": "clínicas e consultórios",
+        "angle": "Orientações claras sobre os limites éticos impostos pelos conselhos profissionais ao presentear criadores de conteúdo em troca de divulgação na área médica.",
+        "score": 9.5
+      },
+      {
+        "topic": "Como as ferramentas de inteligência artificial analisam os sites de serviços antes de recomendá-los aos usuários",
+        "pillar": "bastidor",
+        "niche": "estética",
+        "angle": "Explica em linguagem simples os critérios invisíveis que os novos assistentes de busca baseados em IA usam para selecionar quais clínicas exibir quando o usuário pede indicações.",
+        "score": 9.3
+      },
+      {
+        "topic": "Imagine que o seu principal concorrente alterou o nome fantasia no Google para aparecer na sua região",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Cenário hipotético de concorrência desleal no mapa digital que ensina o gestor a identificar práticas irregulares e proteger o posicionamento da própria marca.",
+        "score": 9.3
+      },
+      {
+        "topic": "Mito ou verdade: postar todo dia nos Reels do Instagram atrai mais clientes locais do que manter o perfil do Google atualizado",
+        "pillar": "mitos",
+        "niche": "clínicas e consultórios",
+        "angle": "Derruba a crença de que volume de vídeos no Instagram substitui a presença de busca ativa, mostrando por que o Google traz quem já tem intenção de compra imediata.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de focar sua comunicação no preço do procedimento: o argumento que faz o cliente valorizar o seu serviço técnico",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende uma postura firme contra a guerra de preços nas redes sociais, mostrando como estruturar a narrativa em torno de segurança e personalização.",
+        "score": 9.2
+      },
+      {
+        "topic": "Orçamento em PDF detalhado ou reunião presencial de fechamento: qual converte mais projetos de energia solar?",
+        "pillar": "comparacao",
+        "niche": "energia solar",
+        "angle": "Compara dois formatos clássicos de entrega de proposta comercial e define em qual cenário o PDF técnico afasta o cliente e quando a reunião é indispensável.",
+        "score": 9.1
+      },
+      {
+        "topic": "O erro invisível no contrato de prestação de serviços que afasta clientes indecisos",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Aponta termos jurídicos arcaicos e excessivamente defensivos colocados na proposta inicial que geram insegurança no contratante, e mostra como reescrever de forma clara.",
+        "score": 9
+      },
+      {
+        "topic": "O boom do mercado estético e o que muda na sua exigência de posicionamento digital para atrair o público de maior poder aquisitivo",
+        "pillar": "noticia",
+        "niche": "estética",
+        "angle": "Traduz o crescimento recente do setor estético para uma mudança prática na comunicação visual e na autoridade digital que o negócio precisa adotar hoje.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-85aca77d",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "slide-07.jpg",
+        "slide-08.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/85aca77d/story-01.jpg",
+        "out/85aca77d/story-02.jpg",
+        "out/85aca77d/story-03.jpg",
+        "out/85aca77d/story-04.jpg"
+      ]
+    },
+    "messageId": 652
   }
 ]
