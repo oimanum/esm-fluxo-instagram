@@ -9237,5 +9237,177 @@
       ]
     },
     "messageId": 652
+  },
+  {
+    "id": "65d0f389",
+    "topic": "Juízes estão notificando advogados por 'comandos ocultos' e petições geradas por IA: o risco para seu escritório",
+    "angle": "Explica o caso recente de magistrados identificando prompts e resumos automáticos sem revisão em peças, o risco de sanção no processo e o protocolo seguro para usar IA internamente sem comprometer a peça nem expor dados.",
+    "pillar": "noticia",
+    "niche": "advocacia",
+    "format": "carousel",
+    "post": {
+      "label": "ALERTA NA ADVOCACIA",
+      "hook": "Juízes começaram a **notificar advogados** por petições com IA",
+      "sub": "O risco processual da IA sem revisão e como proteger sua banca",
+      "script": "Juízes notificam advogados por petições geradas por IA | O que está ocorrendo nos tribunais | O jeito certo de usar IA na advocacia | Sistema sob medida para seu escritório | Clique no link da bio e fale conosco",
+      "slides": [
+        {
+          "kind": "statement",
+          "kicker": "ALERTA PROCESSUAL",
+          "title": "Magistrados identificaram **prompts e erros** em petições",
+          "body": "Comandos de IA esquecidos no texto e citações inexistentes estão gerando intimações e sanções nos tribunais."
+        },
+        {
+          "kind": "versus",
+          "title": "Como lidar com a IA na peça",
+          "bad": {
+            "label": "ERRO COMUM",
+            "text": "Copiar o texto **direto para a petição** sem checar"
+          },
+          "good": {
+            "label": "JEITO CERTO",
+            "text": "Usar a IA **como rascunho inicial** e conferir cada citação"
+          },
+          "tip": {
+            "label": "SIGILO OAB",
+            "text": "Jamais insira dados confidenciais de clientes em IAs abertas"
+          },
+          "why": "Evita punições disciplinares e protege o segredo de justiça."
+        },
+        {
+          "kind": "list",
+          "title": "Checklist de segurança",
+          "tag": "NO ESCRITÓRIO",
+          "items": [
+            {
+              "name": "Anonimização",
+              "desc": "remova nomes e documentos do prompt antes do envio"
+            },
+            {
+              "name": "Validação",
+              "desc": "confirme nos sistemas dos tribunais se a súmula existe"
+            },
+            {
+              "name": "Assinatura",
+              "desc": "o advogado revisa e valida o texto final da peça"
+            }
+          ]
+        }
+      ],
+      "bridge": {
+        "title": "Sua banca precisa de segurança e eficiência",
+        "text": "Um sistema sob medida organiza o atendimento de clientes via WhatsApp e centraliza documentos sem expor dados confidenciais."
+      },
+      "cta": "Clique no **link da bio** e fale com a ESM Web no WhatsApp",
+      "caption": "Magistrados estão identificando comandos de inteligência artificial esquecidos dentro de petições e jurisprudências que nunca existiram.\n\nO problema não é usar tecnologia para agilizar o trabalho no escritório. O risco real está em usar ferramentas abertas sem revisão humana ou inserir informações confidenciais de clientes.\n\nPara manter a segurança do seu escritório e agir de acordo com as normas éticas da OAB, adote três medidas simples hoje:\n\n1. Anonimize os dados: Retire nomes, CPFs e dados do processo antes de pedir análises para qualquer IA.\n2. Cheque a jurisprudência: Nunca envie uma peça sem confirmar a existência dos precedentes diretamente no tribunal.\n3. Defina a IA apenas como apoio: Utilize a ferramenta para estruturar ideias, mantendo a redação final sob responsabilidade do advogado.\n\nPara otimizar o fluxo da sua banca sem colocar dados em risco, o caminho é ter uma estrutura própria.\n\nUm sistema sob medida desenvolvido pela ESM Web organiza o atendimento inicial de clientes no WhatsApp, centraliza os documentos recebidos e direciona cada caso com total privacidade.\n\nQuer estruturar a tecnologia do seu escritório com segurança? Clique no link da bio e fale conosco no WhatsApp",
+      "hashtags": [
+        "#advocacia",
+        "#direito",
+        "#gestaojuridica",
+        "#tecnologiajuridica",
+        "#esmweb"
+      ]
+    },
+    "media": [
+      "out/65d0f389/slide-01.jpg",
+      "out/65d0f389/slide-02.jpg",
+      "out/65d0f389/slide-03.jpg",
+      "out/65d0f389/slide-04.jpg",
+      "out/65d0f389/slide-05.jpg",
+      "out/65d0f389/slide-06.jpg"
+    ],
+    "status": "pending",
+    "createdAt": "2027-01-02T16:10:53.781Z",
+    "alternatives": [
+      {
+        "topic": "Por dentro do Instagram: como o algoritmo decide se mostra seu vídeo para clientes da cidade ou para concorrentes",
+        "pillar": "bastidor",
+        "niche": "clínicas e consultórios",
+        "angle": "Explica o funcionamento prático da entrega geográfica de Reels e publicações orgânicas, mostrando como marcações de local, legenda e termos falados no áudio treinam a IA da rede para focar na população local.",
+        "score": 9.5
+      },
+      {
+        "topic": "O formulário 'Fale Conosco' no seu site está lotando a agenda de consultas gratuitas e sem perfil",
+        "pillar": "erros",
+        "niche": "advocacia",
+        "angle": "Identifica o erro de usar campos genéricos no site que atraem contatos fora da área de atuação do escritório, e ensina a implementar 3 perguntas de triagem prévia para filtrar apenas casos rentáveis.",
+        "score": 9.3
+      },
+      {
+        "topic": "Como checar em 5 passos se o inversor do seu cliente solar está desligando sozinho no pico de geração",
+        "pillar": "tutorial",
+        "niche": "energia solar",
+        "angle": "Passo a passo prático para a equipe comercial ou técnica ensinar o cliente a identificar códigos de erro de sobretensão da rede elétrica no aplicativo do inversor, resolvendo chamados antes do cliente achar que o sistema falhou.",
+        "score": 9.2
+      },
+      {
+        "topic": "Pare de postar fotos dos aparelhos e equipamentos da sua clínica no feed",
+        "pillar": "opiniao",
+        "niche": "estética",
+        "angle": "Defende a posição de que divulgar marcas e fotos de máquinas induz o cliente a comparar preços no concorrente, enquanto focar na queixa e na transformação pessoal eleva a percepção de valor da consulta.",
+        "score": 9.2
+      },
+      {
+        "topic": "Divulgar 'reposição de testosterona' ou 'chip da beleza' no Instagram: o que a fiscalização dos conselhos proíbe",
+        "pillar": "regras",
+        "niche": "estética",
+        "angle": "Apresenta os termos e promessas comerciais em tratamentos injetáveis que geram denúncias éticas e suspensão de divulgação, mostrando a forma correta de comunicar os benefícios do procedimento dentro da norma.",
+        "score": 9.1
+      },
+      {
+        "topic": "Mito ou verdade: copiar notícias jurídicas atualizadas para o blog do escritório ajuda o site a subir no Google?",
+        "pillar": "mitos",
+        "niche": "advocacia",
+        "angle": "Desmistifica a prática de colar matérias jornalísticas no site, explicando que o Google penaliza conteúdo replicado e que potenciais clientes buscam a solução do problema pessoal, não o texto da notícia.",
+        "score": 9.1
+      },
+      {
+        "topic": "Exibir o endereço exato ou configurar apenas 'Área de Atendimento' no Google Meu Negócio?",
+        "pillar": "comparacao",
+        "niche": "negócio local em geral",
+        "angle": "Compara em quais cenários esconder a rua (atendimento domiciliar ou consultorias) faz sentido e em quais casos ocultar a localização física derruba drasticamente a exibição do negócio nas buscas da região.",
+        "score": 9
+      },
+      {
+        "topic": "Imagine este cenário: um cliente antigo precisa refazer o serviço mas fecha com o concorrente por falta de contato da sua equipe",
+        "pillar": "cenario",
+        "niche": "negócio local em geral",
+        "angle": "Apresenta a hipótese do vazamento de faturamento recorrente quando não há acompanhamento pós-atendimento, mostrando como estruturar uma mensagem de lembrete de manutenção na data certa de forma natural.",
+        "score": 9
+      },
+      {
+        "topic": "Checklist de 4 pontos para revisar na proposta de energia solar antes de enviar para um cliente corporativo",
+        "pillar": "checklist",
+        "niche": "energia solar",
+        "angle": "Lista de verificação rápida para o integrador confirmar se a proposta B2B aborda variação de demanda, tipo de estrutura de fixação e garantia sem poluir a apresentação com excesso de termos técnicos.",
+        "score": 8.9
+      }
+    ],
+    "release": {
+      "tag": "post-65d0f389",
+      "files": [
+        "slide-01.jpg",
+        "slide-02.jpg",
+        "slide-03.jpg",
+        "slide-04.jpg",
+        "slide-05.jpg",
+        "slide-06.jpg",
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg",
+        "story-05.jpg"
+      ]
+    },
+    "story": {
+      "media": [
+        "out/65d0f389/story-01.jpg",
+        "out/65d0f389/story-02.jpg",
+        "out/65d0f389/story-03.jpg",
+        "out/65d0f389/story-04.jpg",
+        "out/65d0f389/story-05.jpg"
+      ]
+    },
+    "messageId": 665
   }
 ]
